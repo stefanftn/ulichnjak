@@ -1,1 +1,45 @@
-{}
+{
+  "osm": {
+    "title": "OpenStreetMap — ознака name:etymology:wikidata",
+    "url": "https://www.openstreetmap.org/copyright",
+    "type": "osm"
+  },
+  "osm-naziv": {
+    "title": "OpenStreetMap — назив улице",
+    "url": "https://www.openstreetmap.org/copyright",
+    "type": "osm"
+  },
+  "wikidata": {
+    "title": "Wikidata — поклапање назива улице са особом/појмом (проверено ручно)",
+    "url": "https://www.wikidata.org",
+    "type": "wikidata"
+  },
+  "wp-lista": {
+    "title": "Списак улица у Панчеву",
+    "author": "Википедија (CC BY-SA 4.0)",
+    "year": 2026,
+    "url": "https://sr.wikipedia.org/w/index.php?title=%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D1%83_%D0%9F%D0%B0%D0%BD%D1%87%D0%B5%D0%B2%D1%83&oldid=31603342",
+    "type": "wikipedia",
+    "revision": 31603342
+  },
+  "013info-2019": {
+    "title": "Znate li gde će biti „Ulica plavog čuperka“ u Pančevu? Evo gde će se nalaziti novoimenovane ulice",
+    "author": "013info",
+    "year": 2019,
+    "url": "https://013info.rs/pancevo/drustvo/evo-gde-ce-se-nalaziti-nove-ulice-u-pancevu/",
+    "type": "clanak"
+  },
+  "021-margelov": {
+    "title": "Pančevo: Trg dobija naziv po generalu Vasiliju Filipoviču Margelovu",
+    "author": "021.rs",
+    "url": "https://www.021.rs/story/Info/Vojvodina/234689/Pancevo-Trg-dobija-naziv-po-generalu-Vasiliju-Filipovicu-Margelovu.html",
+    "type": "clanak"
+  },
+  "pancevocity-2017": {
+    "title": "Ulične table i nazivi trgova na meti diletanata i revizionista",
+    "author": "Dalibor Mergel, Pančevo.city",
+    "year": 2017,
+    "url": "https://www.pancevo.city/na-granici/ulicne-table-nazivi-trgova-na-meti-diletanata-revizionista/",
+    "type": "clanak"
+  }
+}

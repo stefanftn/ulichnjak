@@ -1,6 +1,6 @@
 # Pančevo — research progress
 
-Status: **batch 0 (source discovery) done, no data written to `names.json` yet.**
+Status: **batch 1 done** — current-name origin for all 393 streets (168 confirmed, 225 unconfirmed). Next: batch 2.
 
 ## Sources found (usable)
 
@@ -35,11 +35,14 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | # | Scope | Status | Commit |
 |---|---|---|---|
 | 0 | source discovery | done | |
-| 1 | current-name origin for all 393 streets | todo | |
+| 1 | current-name origin for all 393 streets (`batch1.py`); 87 streets get `from: 2019` from the 2019 decision | done | see git log |
 | 2 | former names: wp-lista, OSM old_name, 2019 decisions, staropancevo | todo | |
 | 3+ | local personalities (list above), ~20 per batch | todo | |
 
 ## Notes for next batches
+
+- Batch 1 notes: 2019 list names not found in OSM: „Banatskih vetrenjača“, „Đorđa Vlajića“ (maybe outside the boundary or not yet mapped).
+- Kranjčevićeva: poet Silvije Strahimir Kranjčević or Pančevo violinist Dragomir Krančević? (2019 list, Pančevo-themed batch → probably the violinist; needs a source).
 
 1. **Batch 1** – write current-name origin for all 393 streets (OSM + Wikidata matches + descriptive names), status `nepotvrdjeno` where only inferred.
 2. **Batch 2** – former names from `wp-lista` (38 streets) + OSM old_name + 2019 decisions + staropancevo.
