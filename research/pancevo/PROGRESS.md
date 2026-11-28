@@ -38,7 +38,7 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | 1 | current-name origin for all 393 streets (`batch1.py`); 87 streets get `from: 2019` from the 2019 decision | done | see git log |
 | 2 | former names: wp-lista (38), OSM old_name (6), 2017–2019 renamings, staropancevo (`batch2.py`) | done | see git log |
 | 3 | local personalities via sr.wikipedia (`batch3.py`): Браца Петров, Милекер, Ђурковић, Милосављевић, Жестић, Максин, Барајевац, Драгичевићи, Јанкулов, Фогараш, Параушић, Флора, Ранков?; Губец→Илкић 1946–2018 | done | see git log |
-| 4 | still unknown: Божидар Вујић, Бора Радић, Борислав Шипош, Витомир Сударски, Ђура Николајевић, Зоран Душковић, Зоран Петровић, Иво Курјачки, Јовица Безуљевић, Коста Милутиновић, Миливоје Ђорђевић, Мита Петровић, Светозар Шемић, Стојан Ристић Нерон, „Мира Маре“, Крањчевићева (песник или виолиниста?) | todo | |
+| 4 | still unknown (web search 28 Nov 2026 found nothing usable for Шемић, Сударски, Шипош, Николајевић; next: Pančevac archive, Narodni muzej, Gradska biblioteka): Божидар Вујић, Бора Радић, Борислав Шипош, Витомир Сударски, Ђура Николајевић, Зоран Душковић, Зоран Петровић, Иво Курјачки, Јовица Безуљевић, Коста Милутиновић, Миливоје Ђорђевић, Мита Петровић, Светозар Шемић, Стојан Ристић Нерон, „Мира Маре“, Крањчевићева (песник или виолиниста?) | todo | |
 | 5 | rest of staropancevo.rs (offset 100000), more 19th/20th c. names | todo | |
 
 ## Notes for next batches
