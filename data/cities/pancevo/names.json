@@ -467,19 +467,21 @@
   ]
  },
  "pancevo/borislava-petrova-brace": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
     "name": "Борислава Петрова Браце",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q12749349"
+    ],
     "sources": [
-     "osm-naziv"
+     "wp-braca"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Борислав Петров Браца; ко је била ова особа још није истражено."
+    "note": "По његовом имену названа је и основна школа у Панчеву."
    }
   ]
  },
@@ -1405,7 +1407,7 @@
   ]
  },
  "pancevo/dr-borislava-jankulova": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -1414,11 +1416,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "wp-okovano"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи др Борислав Јанкулов; ко је била ова особа још није истражено."
+    "note": "Вероватно по историчару Бориславу Јанкулову, некадашњем директору Народног музеја у Панчеву."
    }
   ]
  },
@@ -1578,7 +1580,7 @@
   ]
  },
  "pancevo/dr-zarka-fogarasa": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -1587,10 +1589,10 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv"
+     "wp-banjica"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи др Жарко Фогараш; ко је била ова особа још није истражено."
+    "note": "Вероватно по лекару др Жарку Фогарашу, присталици НОП-а и логорашу Бањице у Другом светском рату."
    }
   ]
  },
@@ -1625,35 +1627,36 @@
   ]
  },
  "pancevo/dragutina-ilkica-birte": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
     "name": "Драгутина Илкића Бирте",
-    "from": null,
+    "from": 2018,
     "to": null,
     "named_after": [],
     "sources": [
      "osm-naziv",
      "pancevocity-2017",
-     "tportal-2019"
+     "tportal-2019",
+     "wp-gubec"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Драгутин Илкић Бирта; ко је била ова особа још није истражено. Према изворима, улица је добила ово име уместо Улице Матије Гупца (одлука комисије из 2017, у поступку 2019)."
+    "note": "Улица је 2018. преименована из Улице Матије Гупца."
    },
    {
     "name": "Матије Гупца",
-    "from": null,
-    "to": null,
+    "from": 1946,
+    "to": 2018,
     "named_after": [
      "Q715968"
     ],
     "sources": [
+     "wp-gubec",
      "pancevocity-2017",
      "tportal-2019"
     ],
-    "status": "potvrdjeno",
-    "note": "Година промене није сигурна (2017–2019)."
+    "status": "potvrdjeno"
    }
   ]
  },
@@ -1732,20 +1735,21 @@
   ]
  },
  "pancevo/feliksa-milekera": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
     "name": "Феликса Милекера",
     "from": 2019,
     "to": null,
-    "named_after": [],
-    "sources": [
-     "osm-naziv",
-     "013info-2019"
+    "named_after": [
+     "Q12745243"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Назив по особи Феликс Милекер; ко је била ова особа још није истражено."
+    "sources": [
+     "013info-2019",
+     "wp-mileker"
+    ],
+    "status": "nepotvrdjeno"
    }
   ]
  },
@@ -2204,7 +2208,7 @@
   ]
  },
  "pancevo/ignjata-barajevca": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -2213,10 +2217,10 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv"
+     "wp-gimnazija"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Игњат Барајевац; ко је била ова особа још није истражено."
+    "note": "Вероватно по Игњату Барајевцу, панчевачком трговцу житом који је завештао имање за оснивање гимназије."
    }
   ]
  },
@@ -2591,7 +2595,7 @@
   ]
  },
  "pancevo/joana-flore": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -2600,11 +2604,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "wp-nolit"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Јоан Флора; ко је била ова особа још није истражено."
+    "note": "Вероватно по песнику Јоану Флори, добитнику Нолитове награде (1989)."
    }
   ]
  },
@@ -2784,7 +2788,7 @@
   ]
  },
  "pancevo/jove-maksina": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -2793,10 +2797,10 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv"
+     "wp-pokolj"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Јова Максин; ко је била ова особа још није истражено."
+    "note": "Вероватно по Јовану Максину, једној од жртава немачког покоља у Панчеву у априлу 1941."
    }
   ]
  },
@@ -3932,7 +3936,7 @@
   ]
  },
  "pancevo/marije-i-lazara-dragicevica": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -3941,10 +3945,10 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv"
+     "wp-kapela"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Назив по особи Марија и Лазар Драгичевић; ко је била ова особа још није истражено."
+    "status": "potvrdjeno",
+    "note": "Марија и Лазар Драгичевић, угледни панчевачки добротвори и мецене из 19. века."
    }
   ]
  },
@@ -4624,7 +4628,7 @@
   ]
  },
  "pancevo/mite-rankova": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -4633,11 +4637,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Мита Ранков; ко је била ова особа још није истражено."
+    "note": "Можда по Димитрију Ранкову, аутору књиге „Улице и тргови Панчева“ (1982); треба потврдити."
    }
   ]
  },
@@ -4779,7 +4783,7 @@
   ]
  },
  "pancevo/momcila-parausica": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -4788,11 +4792,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "wp-nagrada-gbp"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Момчило Параушић; ко је била ова особа још није истражено."
+    "note": "Вероватно по песнику Момчилу Параушићу, добитнику Награде Градске библиотеке Панчево (1994)."
    }
   ]
  },
@@ -4907,19 +4911,21 @@
   ]
  },
  "pancevo/nikole-djurkovica": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
     "name": "Николе Ђурковића",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q16085440"
+    ],
     "sources": [
-     "osm-naziv"
+     "wp-rado-ide"
     ],
     "status": "nepotvrdjeno",
-    "note": "Вероватно по композитору Николи Ђурковићу (1812–1876); треба потврдити."
+    "note": "Никола Ђурковић је предводио панчевачко Дилетантско позоришно друштво."
    }
   ]
  },
@@ -6675,20 +6681,22 @@
   ]
  },
  "pancevo/stevana-milosavljevica": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
     "name": "Стевана Милосављевића",
     "from": 2019,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q94911365"
+    ],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "wp-milosavljevic"
     ],
     "status": "nepotvrdjeno",
-    "note": "На Wikidata постоје лекар и сликар овог имена; није утврђено по коме је улица названа."
+    "note": "Вероватно по сликару Стевану Милосављевићу, коме је Народни музеј Панчево посветио изложбе."
    }
   ]
  },
@@ -7618,7 +7626,7 @@
   ]
  },
  "pancevo/vladimira-zestica": {
-  "batch": 1,
+  "batch": 3,
   "history_status": "todo",
   "periods": [
    {
@@ -7627,10 +7635,10 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv"
+     "wp-pokolj"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Владимир Жестић; ко је била ова особа још није истражено."
+    "note": "Вероватно по Владимиру Жестићу, једној од жртава немачког покоља у Панчеву у априлу 1941."
    }
   ]
  },
