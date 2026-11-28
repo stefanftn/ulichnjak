@@ -614,6 +614,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE_%D0%92%D1%83%D0%BA%D0%BE%D1%82%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q12745243": {
+    "label_sr": "Feliks Mileker",
+    "label_en": "Felix Milleker",
+    "description_sr": "srpski učitelj, kustos, istraživač i publicista",
+    "description_en": "historiographer, archeologist (1858-1942)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1858,
+    "died": 1942,
+    "gender": "m",
+    "image": "Felix Milleker.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/Feliks_Mileker",
+    "fetched": "2026-11-28"
+  },
   "Q12747717": {
     "label_sr": "Јован Гавриловић",
     "label_en": "Jovan Gavrilović",
@@ -657,6 +672,21 @@
     "gender": "m",
     "image": "Aćim Čumić.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D1%9B%D0%B8%D0%BC_%D0%A7%D1%83%D0%BC%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q12749349": {
+    "label_sr": "Браца Петров",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1921,
+    "died": 1942,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%86%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2",
     "fetched": "2026-11-28"
   },
   "Q12750730": {
@@ -1484,6 +1514,21 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%91%D1%83%D1%82%D0%BE%D0%B7%D0%B0%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q16085440": {
+    "label_sr": "Никола Ђурковић",
+    "label_en": "Nikola Djurkovic",
+    "description_sr": null,
+    "description_en": "Serbian musician (1812-1876)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1812,
+    "died": 1876,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%82%D1%83%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%B0%D1%80)",
     "fetched": "2026-11-28"
   },
   "Q16087399": {
@@ -4382,6 +4427,21 @@
     "gender": null,
     "image": "Mk-spc.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BA%D1%80%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q94911365": {
+    "label_sr": "Стеван Милосављевић (сликар)",
+    "label_en": "Stevan Milosavljević",
+    "description_sr": "српски сликар",
+    "description_en": "Serbian painter",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1881,
+    "died": 1926,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D0%B0%D0%B2%D1%99%D0%B5%D0%B2%D0%B8%D1%9B_(%D1%81%D0%BB%D0%B8%D0%BA%D0%B0%D1%80)",
     "fetched": "2026-11-28"
   },
   "Q953591": {
