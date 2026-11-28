@@ -78,7 +78,7 @@ area(${areaId})->.a;
   way(area.a)["place"="square"]["name"];
 );
 out tags geom;
-rel(${areaId});out geom;`;
+rel(${relId});out geom;`;
   return overpass(q);
 }
 

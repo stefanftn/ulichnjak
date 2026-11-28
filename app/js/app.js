@@ -114,7 +114,11 @@ function addStreetLayers() {
       paint: { 'line-color': '#1d3f72', 'line-opacity': 0.35, 'line-width': 1.5, 'line-dasharray': [3, 2] } }, firstSymbol);
   }
   map.addSource('streets', { type: 'geojson', data: state.streets, promoteId: 'street_id' });
-  const width = (base) => ['interpolate', ['linear'], ['zoom'], 12, base * 0.6, 14, base * 1.2, 16, base * 2.6, 18, base * 6];
+  // Zum mora biti spolja (MapLibre dozvoljava samo jedan "interpolate" po zumu), a stanje ulice unutra
+  const mult = ['case',
+    ['boolean', ['feature-state', 'selected'], false], 3,
+    ['boolean', ['feature-state', 'hover'], false], 2.6,
+    ['match', ['get', 'st'], 'history', 2, 'current', 1.7, 1.2]];
   map.addLayer({
     id: 'streets-line', type: 'line', source: 'streets',
     layout: { 'line-cap': 'round', 'line-join': 'round' },
@@ -122,10 +126,7 @@ function addStreetLayers() {
       'line-color': ['case',
         ['boolean', ['feature-state', 'selected'], false], COLORS.selected,
         ['match', ['get', 'st'], 'history', COLORS.history, 'current', COLORS.current, COLORS.none]],
-      'line-width': ['case',
-        ['boolean', ['feature-state', 'selected'], false], width(3),
-        ['boolean', ['feature-state', 'hover'], false], width(2.6),
-        ['match', ['get', 'st'], 'history', width(2), 'current', width(1.7), width(1.2)]],
+      'line-width': ['interpolate', ['linear'], ['zoom'], 12, ['*', mult, 0.6], 14, ['*', mult, 1.2], 16, ['*', mult, 2.6], 18, ['*', mult, 6]],
       'line-opacity': ['match', ['get', 'st'], 'none', 0.75, 0.95],
     },
   }, firstSymbol);
