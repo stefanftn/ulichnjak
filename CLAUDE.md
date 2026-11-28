@@ -3,6 +3,30 @@
 Ovaj fajl je namenjen svakom Claude chatu (ili čoveku) koji nastavlja rad na projektu.
 **Pročitaj ga ceo pre bilo kakve izmene.** Ako promeniš strukturu, šemu ili postupak, ažuriraj i ovaj fajl u istom commitu.
 
+## Obavezna pravila
+
+### Commitovi
+- Autor commita je Claude (`git config user.name "Claude"`, `user.email "noreply@anthropic.com"`).
+- **Svaki commit mora imati Stefana kao koautora** — poslednji red poruke:
+  ```
+  Co-Authored-By: Stefan <stefanilic3001@gmail.com>
+  ```
+- **Bez linka ka sesiji** (`Claude-Session: ...`) i bez drugih trailera.
+- Commit poruke su **na engleskom**, u obliku `type: summary` (`feat`, `fix`, `data`, `docs`, `test`, `ci`, `refactor`).
+  Za istraživanje: `data(<grad>): batch N – <opis>`.
+
+### Jezik
+- **Kod, komentari u kodu, poruke skripti, commit poruke: engleski.**
+- Tekst koji vidi korisnik aplikacije i podaci (`names.json`, `people/`): srpski, na ćirilici.
+- Ovaj fajl i `research/*/PROGRESS.md`: srpski (uputstva za rad).
+
+### Grane
+- **`main` je samo stabilna verzija** i jedina ide na pravi sajt. Na `main` se ne commituje direktno.
+- Svaki grad, funkcionalnost ili batch istraživanja radi se na posebnoj grani:
+  `city/<id>` (novi grad i njegovo istraživanje), `feature/<ime>` (nova funkcionalnost), `fix/<ime>`.
+- **Stefan ručno merguje** granu u `main` kada vidi da sve radi. Claude ne merguje u `main` i ne pravi PR osim ako to traži.
+- Pre nego što kažeš da je grana spremna: CI mora biti zelen i preview mora da radi (vidi „Provera“).
+
 ## O projektu
 
 Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisnik vidi:
@@ -10,132 +34,178 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 - kako se ranije zvala (sa periodima od–do),
 - ko su bile osobe po kojima je nosila ranija imena.
 
-- Sajt: https://stefanftn.github.io/ulichnjak/ (GitHub Pages, automatski deploy na svaki push na `main`)
-- Mapa: MapLibre GL JS + OpenStreetMap podaci
-- Nema servera: sve je u statičkim JSON/GeoJSON fajlovima u `data/`
-- Pismo: podaci se čuvaju na **ćirilici**, a latinica se dobija automatskim preslovljavanjem
-  (ćirilica → latinica je jednoznačno, obrnuto nije). U aplikaciji postoji prekidač.
+- Sajt: https://stefanftn.github.io/ulichnjak/ (grana `main`)
+- Preview grana: https://stefanftn.github.io/ulichnjak/preview/ (spisak), npr. `/preview/city-zrenjanin/`
+- Mapa: MapLibre GL JS + OpenStreetMap; podloga OpenFreeMap (positron)
+- Nema servera: sve je u statičkim fajlovima u `data/`
+- Pismo: podaci se čuvaju na **ćirilici**, latinica se dobija automatskim preslovljavanjem (`app/js/translit.js`). U aplikaciji postoji prekidač.
+- Više gradova: izbor grada u gornjoj traci (prikazuje se kad ima više od jednog grada). URL: `#city=<id>&street=<street_id>`.
 
 ## Faze (svaka sledeća tek kada prethodna radi)
 
 | # | Funkcionalnost | Status |
 |---|----------------|--------|
-| 1 | Mapa grada + klik na ulicu → kartica sa poreklom i istorijom naziva | u izradi |
+| 1 | Mapa grada + klik na ulicu → kartica sa poreklom i istorijom naziva | tehnička osnova gotova, istraživanje Pančeva u toku |
 | 2 | Kartica osobe (biografija, slika, sve ulice po toj osobi u svim gradovima) | — |
 | 3 | Vremenski klizač (mapa prikazuje nazive važeće u izabranoj godini) | — |
 | 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | — |
 | 5 | Tematske šetnje (ruta na mapi + tekst) | — |
 | 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | — |
 
-Gradovi: Pančevo (prvi, samo gradsko područje bez okolnih naselja).
+## Gradovi
+
+| Grad | Grana | Ulica | Istraženo | Napredak |
+|------|-------|-------|-----------|----------|
+| Pančevo (samo gradsko naselje) | `main` / `city/pancevo` | 393 | 0 | `research/pancevo/PROGRESS.md` |
+
+## Struktura repoa
+
+```
+index.html, manifest.webmanifest, sw.js   aplikacija (PWA)
+app/js/app.js, app/js/translit.js         logika aplikacije
+app/css/app.css                           izgled
+app/vendor/                               MapLibre GL, pmtiles (vendorovano, bez CDN-a)
+scripts/fetch-city.mjs                    OSM + Wikidata → data/ (pokreće GitHub Actions)
+scripts/build.mjs                         sastavlja sajt u _site/ + izvedeni fajlovi
+scripts/validate.mjs                      provera podataka
+scripts/add-city.mjs                      novi grad (kostur fajlova)
+tests/smoke.mjs                           test u pravom browseru (Playwright)
+research/<grad>/PROGRESS.md               dokle se stiglo sa istraživanjem
+.github/workflows/                        ci.yml, deploy.yml, fetch-city.yml
+```
 
 ## Struktura podataka
 
 ```
 data/
-  cities.json                 spisak gradova koje aplikacija nudi
+  cities.json                 spisak gradova [{id, name}]
   people/<id>.json            osobe i pojmovi, ZAJEDNIČKI za sve gradove
   categories.json             zatvoren spisak kategorija (ne izmišljaj nove bez potrebe)
+  wikidata_cache.json         GENERISANO — Wikidata podaci za sve pomenute Q-ID-jeve
   cities/<grad>/
     city.json                 podešavanja grada
     streets.geojson           GENERISANO iz OSM-a — ne menjaj ručno
+    boundary.geojson          GENERISANO — granica grada
+    streets_list.tsv          GENERISANO — čitljiv spisak ulica za istraživanje
     street_overrides.json     ručne ispravke grupisanja OSM segmenata u ulice
     names.json                ISTRAŽIVANJE — istorija naziva svake ulice
     sources.json              izvori korišćeni za ovaj grad
 ```
 
-**Osnovno pravilo:** generisani fajlovi (`streets.geojson`) i istraživanje (`names.json`, `people/`, `sources.json`) su odvojeni.
+Pri build-u (ne commituje se) nastaju i `streets_index.json` (nazivi + bbox za pretragu i zum) i, za `pmtiles` gradove, `streets.pmtiles`.
+
+**Osnovno pravilo:** generisani fajlovi i istraživanje (`names.json`, `people/`, `sources.json`) su odvojeni.
 Ponovno povlačenje OSM-a nikada ne sme da pregazi istraživanje.
 
 ### Format geometrije: zavisi od grada
 
-U `city.json` polje `geometry_format` je `"geojson"` ili `"pmtiles"`. Aplikacija podržava oba.
-- `geojson`: za manje gradove (otprilike do ~3000 ulica / ~10 MB). Jednostavno.
-- `pmtiles`: vektorske pločice za velike gradove (npr. Beograd). Istraživanje (`names.json`) ostaje isto, menja se samo kako se crta geometrija.
+`city.json` → `geometry_format`: `"geojson"` ili `"pmtiles"`. Aplikacija podržava oba.
+- `geojson`: manji gradovi (otprilike do ~3000 ulica / ~10 MB). Aplikacija učitava ceo fajl.
+- `pmtiles`: veliki gradovi (Beograd, Novi Sad). `streets.geojson` se i dalje commituje (izvor),
+  a build ga pretvara u vektorske pločice pomoću `tippecanoe`. Istraživanje je isto.
+- CI testira **svaki grad u oba formata** (`FORCE_PMTILES`), pa promena formata ne sme ništa da pokvari.
 
 ### `city.json`
 ```json
-{
-  "id": "pancevo",
-  "name": "Панчево",
-  "osm_relation_id": 0,
-  "center": [20.64, 44.87],
-  "zoom": 13,
-  "geometry_format": "geojson",
-  "scope_note": "Само градско подручје, без околних насеља"
-}
+{ "id": "pancevo", "name": "Панчево", "osm_relation_id": 9797238, "center": [20.64, 44.87], "zoom": 13.5,
+  "geometry_format": "geojson", "scope_note": "Само градско подручје, без околних насеља" }
 ```
+Ako `osm_relation_id` je `null`, fetch skripta sama traži granicu po imenu (najviši `admin_level` = samo naselje) i upisuje je.
 
 ### `streets.geojson` (generisano)
 Svaki feature je jedna **logička ulica** (više OSM segmenata spojenih u MultiLineString).
-```json
-{ "type": "Feature",
-  "properties": { "street_id": "pancevo/vojvode-radomira-putnika", "osm_name": "Војводе Радомира Путника", "osm_way_ids": [123, 456],
-                  "osm_etymology_wikidata": "Q312345" },
-  "geometry": { "type": "MultiLineString", "coordinates": [] } }
-```
+Svojstva: `street_id`, `osm_name`, `osm_name_latn`, `osm_way_ids`, `highway`, `osm_etymology_wikidata`, `osm_etymology`, `osm_old_names`.
 `street_id` = `<grad>/<slug današnjeg naziva latinicom>`. **Kad se jednom dodeli, ne menja se**, čak ni kad se ulica preimenuje.
 
 ### `names.json` (istraživanje)
 Primer ispod je izmišljen i služi samo da pokaže format.
 ```json
 {
-  "pancevo/vojvode-radomira-putnika": {
+  "pancevo/primer-ulice": {
+    "batch": 2,
+    "history_status": "partial",
     "periods": [
-      { "name": "Војводе Радомира Путника", "from": 1997, "to": null,
-        "named_after": ["Q312345"], "sources": ["s3"], "status": "potvrdjeno" },
+      { "name": "Пример Улице", "from": 1997, "to": null,
+        "named_after": ["Q000"], "sources": ["s3"], "status": "potvrdjeno" },
       { "name": "Пример Старог Назива", "from": 1946, "to": 1997,
-        "named_after": ["Q000"], "sources": ["s1", "s2"], "status": "nepotvrdjeno",
-        "note": "Година промене није сигурна, могуће 1996." }
+        "named_after": [], "sources": ["s1", "s2"], "status": "nepotvrdjeno",
+        "note": "Година промене није сигурна." }
     ]
   }
 }
 ```
 - `periods` idu od najnovijeg ka najstarijem. `to: null` znači da je naziv i danas važeći.
-- `from`/`to` su godine (celi brojevi). Ako je godina nepoznata, stavi `null` i objasni u `note`.
-- `named_after`: Wikidata ID (`Q...`) ili lokalni ID (`L-<grad>-<slug>`) za ono što nema Wikidata stavku. Prazan niz ako je naziv opisni (npr. „Улица поред реке“).
-- `status`: `potvrdjeno` (bar jedan pouzdan izvor) ili `nepotvrdjeno` (indicija, jedan slab izvor, ili zaključak iz naziva).
+- `from`/`to` su godine. Ako je godina nepoznata, `null` i objašnjenje u `note`.
+- `named_after`: Wikidata ID (`Q...`) ili lokalni ID (`L-<grad>-<slug>`) za ono što nema Wikidata stavku. Prazan niz za opisne nazive.
+- `status`: `potvrdjeno` (bar jedan pouzdan izvor) ili `nepotvrdjeno` (indicija, slab izvor, zaključak iz naziva).
+- `batch`: u kom batch-u je ulica obrađena (za praćenje napretka).
+- `history_status`: `todo` (stara imena još nisu traženа), `partial`, `complete`, `none_found` (traženo, ništa nađeno).
 
 ### `people/<id>.json`
 ```json
-{ "id": "Q312345", "type": "osoba", "name": "Радомир Путник",
-  "born": 1847, "died": 1917, "gender": "m",
-  "categories": ["vojskovodja"],
-  "short_bio": "Кратак опис СВОЈИМ РЕЧИМА, 1–3 реченице.",
-  "wikipedia_sr": "https://sr.wikipedia.org/wiki/...",
-  "image": { "commons_file": "...", "license": "...", "author": "..." } }
+{ "id": "Q312345", "type": "osoba", "name": "Име Презиме", "born": 1847, "died": 1917, "gender": "m",
+  "categories": ["vojskovodja"], "short_bio": "Кратак опис СВОЈИМ РЕЧИМА, 1–3 реченице.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/...", "image": { "commons_file": "...", "license": "...", "author": "..." } }
 ```
-`type` je `osoba`, `mesto`, `dogadjaj` ili `pojam`. `gender` samo za osobe (`m`/`z`).
+`type`: `osoba`, `mesto`, `dogadjaj`, `pojam`. `gender` samo za osobe (`m`/`z`).
+Ako za Q-ID ne postoji fajl, aplikacija koristi `wikidata_cache.json` (naziv, opis, godine, slika).
 
 ### `sources.json`
 ```json
-{ "s1": { "title": "...", "author": "...", "year": 2005, "url": "...", "type": "knjiga|clanak|odluka|web|osm|wikidata" } }
+{ "s1": { "title": "...", "author": "...", "year": 2005, "url": "...", "type": "knjiga|clanak|odluka|web|osm|wikidata|wikipedia" } }
 ```
+Za Wikipediju navedi i reviziju (`"revision": 31603342`) jer je licenca CC BY-SA.
 
-## Postupak: dodavanje novog grada
+## Postupak: novi grad
 
-1. Napravi `data/cities/<grad>/city.json` (pronađi OSM relation ID granice grada) i dodaj grad u `data/cities.json`.
-2. Pokreni GitHub Action **„Fetch city data“** (Actions → Run workflow → id grada). On povlači ulice iz OSM-a (Overpass) i Wikidata podatke, generiše `streets.geojson` i commituje ih.
-   (Lokalno okruženje u kom Claude radi obično NEMA pristup OSM-u/Wikidata-i, zato to radi GitHub.)
-3. `git pull`, pa pregledaj spisak ulica. Spajanja i razdvajanja segmenata upiši u `street_overrides.json`.
-4. Istraživanje, u grupama od 20–50 ulica:
-   a. prvo ono što već postoji (OSM `name:etymology:wikidata`, Wikidata P138 „named after“),
-   b. zatim web pretraga: lokalne knjige i članci o ulicama, odluke skupštine grada o nazivima (službeni listovi), spiskovi na Vikipediji, gradski arhiv, muzej, lokalni portali,
-   c. upiši periode u `names.json`, osobe u `people/`, izvore u `sources.json`.
-5. Pokreni validaciju (`npm run validate`): proverava da svaki `street_id` postoji, da su ID-jevi osoba i izvora ispravni i da se periodi ne preklapaju.
-6. Commit sa porukom tipa `data(<grad>): ulice A–D` i push. Sajt se sam ažurira.
-7. Ažuriraj tabelu gradova u ovom fajlu (koliko je ulica pokriveno).
+1. Napravi granu: `git checkout -b city/<id>`.
+2. `node scripts/add-city.mjs <id> "<Назив ћирилицом>"` (dodaj `--pmtiles` za velike gradove).
+3. Commit + push. Workflow **„Fetch city data“** sam povlači ulice i commituje ih na istu granu (sačekaj ga, pa `git pull`).
+4. Pregledaj `streets_list.tsv`; spajanja/isključenja upiši u `street_overrides.json` (push ponovo pokreće fetch).
+5. Istraživanje u batch-evima (sledeći odeljak).
+6. Kad je grad spreman: CI zelen, preview proveren → javi Stefanu da može da merguje.
+
+## Istraživanje u batch-evima (obavezno)
+
+Tokeni mogu da nestanu usred rada, zato se radi u malim, odmah sačuvanim koracima:
+1. Pre početka pročitaj `research/<grad>/PROGRESS.md` i nastavi od prvog batch-a koji nije `done`.
+2. Jedan batch = 20–40 ulica ili jedan izvor. Na kraju svakog batch-a:
+   - upiši podatke (`names.json`, `people/`, `sources.json`), sa `batch` i `history_status` za svaku obrađenu ulicu,
+   - `node scripts/validate.mjs` mora proći,
+   - ažuriraj `PROGRESS.md` (tabela batch-eva, novi izvori, otvorena pitanja),
+   - **commit + push odmah** (`data(<grad>): batch N – ...`).
+3. Sirove beleške koje vredi sačuvati (rezultati pretraga, kandidati) idu u `research/<grad>/` kao male datoteke.
+4. Push na `names.json` pokreće fetch koji osvežava `wikidata_cache.json` za nove Q-ID-jeve — posle toga `git pull`.
+
+Redosled batch-eva za grad:
+1. poreklo današnjeg naziva za sve ulice (OSM etimologija → Wikidata pretraga → opisni nazivi);
+2. stari nazivi iz najboljeg javnog spiska (npr. Vikipedija);
+3. lokalne ličnosti i ostale ulice, deo po deo;
+4. dublji izvori (arhivi, službeni listovi, digitalizovane knjige).
 
 ## Pravila istraživanja
 
 - **Nikad ne izmišljaj.** Ako nešto nije pronađeno, ostavi prazno ili `nepotvrdjeno` sa objašnjenjem u `note`.
-- Svaki period mora imati bar jedan izvor. Zaključak samo iz naziva (npr. „Његошева“ → Petar II Petrović Njegoš) je dozvoljen, ali sa statusom `nepotvrdjeno`, osim ako ga potvrđuje OSM/Wikidata ili drugi izvor.
-- Biografije piši **svojim rečima**, kratko. Ne kopiraj tekst iz izvora (autorska prava).
+- Svaki period mora imati bar jedan izvor. Zaključak samo iz naziva je dozvoljen, ali sa statusom `nepotvrdjeno`, osim ako ga potvrđuje OSM/Wikidata/drugi izvor.
+- Ne preuzimaj podatke sa sajtova čiji uslovi to zabranjuju (spisak je u `PROGRESS.md` grada, odeljak „Sources NOT to use“).
+- Biografije piši **svojim rečima**, kratko. Ne kopiraj tekst iz izvora.
 - Slike samo sa Wikimedia Commons, uz licencu i autora.
 - Ista osoba se upisuje jednom u `people/`. Pre dodavanja proveri da li već postoji.
-- Nazivi se pišu onako kako su zvanično glasili u tom periodu (npr. „Улица Краља Петра I“), na ćirilici.
+- Nazivi se pišu onako kako su zvanično glasili u tom periodu, na ćirilici (strani nazivi iz prošlosti, npr. `Herrengasse`, ostaju u originalu).
+- Lokalno okruženje u kom Claude radi obično **nema pristup** OSM-u, Wikidata-i ni sajtu. Za Wikidata/Wikipedia API može da posluži browser (fetch iz stranice na wikidata.org), a OSM radi GitHub Actions.
+
+## Provera (pre nego što se grana proglasi spremnom)
+
+- **CI** (`.github/workflows/ci.yml`, na svaki push): validacija podataka, build, `tests/smoke.mjs` u Chromium-u
+  za svaki grad (desktop + telefon, geojson + pmtiles): mapa se učita, ulice se iscrtaju, izbor ulice otvara karticu,
+  prekidač pisma radi, pretraga radi, nema grešaka u konzoli. Screenshotovi su u artefaktu „screenshots“.
+- **Preview**: posle zelenog CI-ja grana je na `https://stefanftn.github.io/ulichnjak/preview/<grana-sa-crticama>/`.
+- Lokalno: `npm install` pa `npm test` (sa `CHROME_PATH=/usr/bin/google-chrome` ako Playwright nema svoj browser).
 
 ## Tehničke napomene
 
-- Git u ovom okruženju traži dozvolu za brisanje fajlova u folderu (zbog `.lock` fajlova). Ako `git commit` javi „File exists“ za `.lock`, dozvola nije data.
-- Deploy: `.github/workflows/deploy.yml`. Pages mora biti podešen na Source = GitHub Actions.
+- Deploy (`deploy.yml`) se pokreće na push na `main` i posle svakog CI/fetch run-a na bilo kojoj grani; uvek
+  sastavlja `main` u koren i sve ostale grane u `/preview/`. Obrisana grana nestaje sa sledećim deploy-em.
+- Service worker iz korena ne dira `/preview/` putanje.
+- `tippecanoe` se u Actions instalira skriptom `.github/scripts/install-tippecanoe.sh`.
+- Podloga mape je spoljni servis (OpenFreeMap); testovi je zamenjuju praznim stilom.

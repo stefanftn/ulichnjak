@@ -17,6 +17,7 @@
     <div class="brand">
       <span class="brand-plate" data-t="Уличњак">Уличњак</span>
       <span class="brand-city" id="cityName"></span>
+      <select id="cityPicker" class="city-picker" aria-label="Grad" hidden></select>
     </div>
     <div class="search">
       <input id="search" type="search" autocomplete="off" spellcheck="false" data-tp="Пронађи улицу…" placeholder="Пронађи улицу…" aria-label="Pretraga ulica">
@@ -42,9 +43,24 @@
     <div id="cardBody"></div>
   </aside>
 
+  <dialog id="about" class="about">
+    <button class="card-close" id="aboutClose" type="button" aria-label="Zatvori">×</button>
+    <h2>О пројекту</h2>
+    <p>Уличњак показује по коме се улице зову и како су се раније звале. Подаци се прикупљају из јавних извора и уз сваки назив наводи се извор.</p>
+    <h3>Извори података</h3>
+    <ul>
+      <li>Геометрија улица: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> (ODbL)</li>
+      <li>Подлога мапе: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a></li>
+      <li>Подаци о особама: <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0), слике са <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>Делови историје назива преузети су са Википедије (CC BY-SA 4.0); тачан чланак наведен је у извору сваког назива.</li>
+    </ul>
+    <p class="about-version" id="aboutVersion"></p>
+  </dialog>
+
   <div id="loading" class="loading"><span data-t="Учитавам мапу…">Учитавам мапу…</span></div>
 
   <script src="app/vendor/maplibre-gl.js"></script>
+  <script src="app/vendor/pmtiles.js"></script>
   <script type="module" src="app/js/app.js"></script>
 </body>
 </html>

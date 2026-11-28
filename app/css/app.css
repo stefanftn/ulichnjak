@@ -1,5 +1,5 @@
 :root {
-  --plate: #1d3f72;        /* plava tabla sa nazivom ulice */
+  --plate: #1d3f72;        /* blue street-name plate */
   --plate-ink: #ffffff;
   --paper: #fbf8f2;
   --ink: #1f2329;
@@ -20,7 +20,7 @@ html, body { margin: 0; height: 100%; }
 body { font-family: var(--sans); color: var(--ink); background: var(--paper); overflow: hidden; }
 #map { position: fixed; inset: var(--topbar-h) 0 0 0; }
 
-/* Gornja traka */
+/* Top bar */
 .topbar {
   position: fixed; top: 0; left: 0; right: 0; height: var(--topbar-h); z-index: 10;
   display: flex; align-items: center; gap: 12px; padding: 0 12px;
@@ -57,7 +57,7 @@ body { font-family: var(--sans); color: var(--ink); background: var(--paper); ov
 body[data-script="cyr"] .script-toggle [data-script="cyr"],
 body[data-script="lat"] .script-toggle [data-script="lat"] { background: var(--plate); color: #fff; }
 
-/* Legenda */
+/* Legend */
 .legend {
   position: fixed; left: 12px; bottom: 28px; z-index: 5; background: rgba(251,248,242,.95);
   border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; line-height: 1.7;
@@ -68,7 +68,7 @@ body[data-script="lat"] .script-toggle [data-script="lat"] { background: var(--p
 .sw-none { background: var(--none); }
 .legend-stats { color: var(--muted); border-top: 1px solid var(--line); margin-top: 4px; padding-top: 4px; }
 
-/* Kartica ulice */
+/* Street card */
 .card {
   position: fixed; z-index: 20; top: calc(var(--topbar-h) + 12px); right: 12px; bottom: 12px; width: 400px;
   background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: auto;
@@ -120,7 +120,7 @@ body[data-script="lat"] .script-toggle [data-script="lat"] { background: var(--p
 .loading[hidden] { display: none; }
 .maplibregl-ctrl-attrib { font-size: 11px; }
 
-/* Telefon: kartica kao donji list */
+/* Phone: the card becomes a bottom sheet */
 @media (max-width: 700px) {
   :root { --topbar-h: 52px; }
   .brand-city { display: none; }
@@ -135,3 +135,22 @@ body[data-script="lat"] .script-toggle [data-script="lat"] { background: var(--p
   .street-plate { font-size: 19px; }
   body.card-open .legend { display: none; }
 }
+
+/* City picker (shown when there is more than one city) */
+.city-picker {
+  height: 34px; padding: 0 8px; font: 16px var(--serif); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 8px; background: #fff;
+}
+.city-picker[hidden], .brand-city[hidden] { display: none; }
+
+/* About dialog */
+.about {
+  max-width: 520px; width: calc(100% - 32px); border: 1px solid var(--line); border-radius: 12px;
+  background: var(--paper); color: var(--ink); padding: 20px 22px; font-size: 14.5px; line-height: 1.55;
+}
+.about::backdrop { background: rgba(0,0,0,.35); }
+.about h2 { font-family: var(--serif); margin: 0 0 8px; }
+.about h3 { font-family: var(--serif); font-size: 15px; margin: 16px 0 6px; }
+.about ul { padding-left: 18px; margin: 0; }
+.about a { color: var(--plate); }
+.about-version { color: var(--muted); font-size: 12px; margin: 16px 0 0; }

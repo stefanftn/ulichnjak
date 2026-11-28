@@ -1,2 +1,4 @@
 _site/
+_site_pmtiles/
 node_modules/
+test-results/

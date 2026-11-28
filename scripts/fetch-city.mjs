@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Povlači ulice grada iz OpenStreetMap-a (Overpass) i pomoćne podatke sa Wikidata-e.
-// Upotreba: node scripts/fetch-city.mjs <id-grada>
-// Pokreće se u GitHub Actions (lokalno okruženje obično nema pristup OSM-u).
+// Fetches a city's streets from OpenStreetMap (Overpass) and helper data from Wikidata.
+// Usage: node scripts/fetch-city.mjs <city-id> [--only=wikidata]
+// Runs in GitHub Actions (Claude's sandbox usually has no access to OSM/Wikidata).
 import fs from 'node:fs';
 import path from 'node:path';
 import { slugify } from '../app/js/translit.js';
@@ -15,12 +15,13 @@ const OVERPASS = [
 const HIGHWAYS = 'primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|service|road|trunk|primary_link|secondary_link|tertiary_link';
 
 const cityId = process.argv[2];
-if (!cityId) { console.error('Upotreba: node scripts/fetch-city.mjs <id-grada>'); process.exit(1); }
+const onlyWikidata = process.argv.includes('--only=wikidata');
+if (!cityId) { console.error('Usage: node scripts/fetch-city.mjs <city-id> [--only=wikidata]'); process.exit(1); }
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const cityDir = path.join(root, 'data', 'cities', cityId);
 const cityFile = path.join(cityDir, 'city.json');
 const city = readJson(cityFile);
-if (!city) { console.error(`Nema ${cityFile}`); process.exit(1); }
+if (!city) { console.error(`Missing ${cityFile}`); process.exit(1); }
 
 function readJson(p, fallback = null) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return fallback; }
@@ -42,33 +43,33 @@ async function overpass(query) {
         });
         if (!res.ok) throw new Error(`${url} → HTTP ${res.status}`);
         return await res.json();
-      } catch (e) { lastErr = e; console.warn('Overpass greška:', e.message); }
+      } catch (e) { lastErr = e; console.warn('Overpass error:', e.message); }
     }
     await sleep(10000);
   }
   throw lastErr;
 }
 
-// 1) Granica grada
+// 1) City boundary
 async function resolveRelation() {
   if (city.osm_relation_id) return city.osm_relation_id;
   const q = `[out:json][timeout:60];rel["boundary"="administrative"]["name"="${city.name}"];out tags;`;
   const data = await overpass(q);
   const rels = data.elements.map((e) => ({ id: e.id, admin_level: Number(e.tags.admin_level || 0), tags: e.tags }));
-  console.log('Kandidati za granicu:');
+  console.log('Boundary candidates:');
   for (const r of rels) console.log(`  rel ${r.id} admin_level=${r.admin_level} ${r.tags['name:sr-Latn'] || ''} ${r.tags.place || ''}`);
-  if (!rels.length) throw new Error('Nije pronađena granica grada; upiši osm_relation_id ručno u city.json');
-  // Najviši admin_level = najmanja jedinica (naselje, ne opština/grad sa selima)
+  if (!rels.length) throw new Error('No city boundary found; set osm_relation_id in city.json manually');
+  // Highest admin_level = smallest unit (the settlement itself, not the municipality with villages)
   rels.sort((a, b) => b.admin_level - a.admin_level);
   const chosen = rels[0];
-  console.log(`Izabrana granica: rel ${chosen.id} (admin_level=${chosen.admin_level})`);
+  console.log(`Chosen boundary: rel ${chosen.id} (admin_level=${chosen.admin_level})`);
   city.osm_relation_id = chosen.id;
   city.osm_relation_candidates = rels.map((r) => ({ id: r.id, admin_level: r.admin_level }));
   writeJson(cityFile, city);
   return chosen.id;
 }
 
-// 2) Ulice
+// 2) Streets
 async function fetchStreets(relId) {
   const areaId = 3600000000 + Number(relId);
   const q = `[out:json][timeout:180];
@@ -91,7 +92,7 @@ const mostCommon = (arr) => {
 
 function buildStreets(data, previous, overrides) {
   const exclude = new Set(overrides.exclude_names || []);
-  const mergeInto = new Map(); // ime → ime cilja
+  const mergeInto = new Map(); // name -> target name
   for (const [target, others] of Object.entries(overrides.merge || {})) for (const o of others) mergeInto.set(o, target);
 
   const groups = new Map();
@@ -104,7 +105,7 @@ function buildStreets(data, previous, overrides) {
     groups.get(name).push(el);
   }
 
-  // Stabilni ID-jevi: prvo po preklapanju OSM way-eva, pa po imenu, pa novi slug
+  // Stable IDs: first by overlapping OSM ways, then by name, then a new slug
   const prevByWay = new Map();
   const prevByName = new Map();
   for (const f of previous?.features || []) {
@@ -154,7 +155,7 @@ function buildBoundary(data, relId) {
   return { type: 'Feature', properties: { osm_relation_id: rel.id, name: rel.tags?.name }, geometry: { type: 'MultiLineString', coordinates: lines } };
 }
 
-// 3) Wikidata: pomoćni podaci za sve pomenute Q-ID-jeve (etimologija iz OSM-a + names.json)
+// 3) Wikidata: helper data for every referenced QID (OSM etymology + names.json)
 async function fetchWikidata(qids) {
   const cacheFile = path.join(root, 'data', 'wikidata_cache.json');
   const cache = readJson(cacheFile, {});
@@ -186,24 +187,27 @@ async function fetchWikidata(qids) {
     await sleep(500);
   }
   writeJson(cacheFile, Object.fromEntries(Object.entries(cache).sort()));
-  console.log(`Wikidata: ${Object.keys(cache).length} stavki u kešu`);
+  console.log(`Wikidata: ${Object.keys(cache).length} items in cache`);
 }
 
-const relId = await resolveRelation();
-const data = await fetchStreets(relId);
-const streetsFile = path.join(cityDir, 'streets.geojson');
-const overrides = readJson(path.join(cityDir, 'street_overrides.json'), {});
-const streets = buildStreets(data, readJson(streetsFile), overrides);
-writeJson(streetsFile, streets, true);
-const boundary = buildBoundary(data, relId);
-if (boundary) writeJson(path.join(cityDir, 'boundary.geojson'), boundary, true);
-console.log(`Ulica: ${streets.features.length}`);
-
-const qids = new Set(streets.features.map((f) => f.properties.osm_etymology_wikidata).filter(Boolean).flatMap((v) => v.split(';')));
 const names = readJson(path.join(cityDir, 'names.json'), {});
+const streetsFile = path.join(cityDir, 'streets.geojson');
+let streets = readJson(streetsFile);
+
+if (!onlyWikidata) {
+  const relId = await resolveRelation();
+  const data = await fetchStreets(relId);
+  const overrides = readJson(path.join(cityDir, 'street_overrides.json'), {});
+  streets = buildStreets(data, streets, overrides);
+  writeJson(streetsFile, streets, true);
+  const boundary = buildBoundary(data, relId);
+  if (boundary) writeJson(path.join(cityDir, 'boundary.geojson'), boundary, true);
+  // Human-readable list for research (generated)
+  const list = streets.features.map((f) => [f.properties.street_id, f.properties.osm_name, f.properties.osm_etymology_wikidata || '', (f.properties.osm_old_names || []).join(' / ')].join('\t'));
+  fs.writeFileSync(path.join(cityDir, 'streets_list.tsv'), 'street_id\tosm_name\tetymology_wikidata\told_names\n' + list.join('\n') + '\n');
+  console.log(`Streets: ${streets.features.length}`);
+}
+
+const qids = new Set((streets?.features || []).map((f) => f.properties.osm_etymology_wikidata).filter(Boolean).flatMap((v) => v.split(';')));
 for (const s of Object.values(names)) for (const p of s.periods || []) for (const q of p.named_after || []) qids.add(q);
 await fetchWikidata(qids);
-
-// Spisak za istraživanje (čitljiv, generisan)
-const list = streets.features.map((f) => [f.properties.street_id, f.properties.osm_name, f.properties.osm_etymology_wikidata || '', (f.properties.osm_old_names || []).join(' / ')].join('\t'));
-fs.writeFileSync(path.join(cityDir, 'streets_list.tsv'), 'street_id\tosm_name\tetymology_wikidata\told_names\n' + list.join('\n') + '\n');

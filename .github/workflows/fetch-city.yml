@@ -1,26 +1,31 @@
 name: Fetch city data
 
+# Pulls streets from OpenStreetMap and helper data from Wikidata and commits the result
+# to the branch that triggered the run.
+#  - city.json / street_overrides.json / fetch script changed -> full fetch for those cities
+#  - names.json changed                                      -> only refresh the Wikidata cache
+#  - manual run or monthly schedule                          -> full fetch (one city or all)
+
 on:
   workflow_dispatch:
     inputs:
       city:
-        description: "ID grada (npr. pancevo). Prazno = svi gradovi iz data/cities.json"
+        description: "City id (e.g. pancevo). Empty = all cities in data/cities.json"
         required: false
   push:
-    branches: [main]
     paths:
       - "data/cities/*/city.json"
       - "data/cities/*/names.json"
       - "data/cities/*/street_overrides.json"
       - "scripts/fetch-city.mjs"
   schedule:
-    - cron: "17 3 1 * *" # jednom mesečno osvežavanje iz OSM-a
+    - cron: "17 3 1 * *" # monthly OSM refresh (runs on main)
 
 permissions:
   contents: write
 
 concurrency:
-  group: fetch-city
+  group: fetch-city-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -28,29 +33,49 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Povuci podatke
+      - name: Decide what to fetch
+        id: plan
         run: |
-          if [ -n "${{ github.event.inputs.city }}" ]; then
-            CITIES="${{ github.event.inputs.city }}"
+          ALL=$(node -e "console.log(require('./data/cities.json').map(c=>c.id).join(' '))")
+          FULL=""; WD=""
+          if [ "${{ github.event_name }}" = "push" ]; then
+            BEFORE="${{ github.event.before }}"
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+              CHANGED=$(git diff-tree --no-commit-id --name-only -r HEAD)
+            else
+              CHANGED=$(git diff --name-only "$BEFORE" HEAD)
+            fi
+            if echo "$CHANGED" | grep -q '^scripts/fetch-city.mjs$'; then FULL="$ALL"; fi
+            for c in $ALL; do
+              if echo "$CHANGED" | grep -Eq "^data/cities/$c/(city|street_overrides)\.json$"; then FULL="$FULL $c";
+              elif echo "$CHANGED" | grep -q "^data/cities/$c/names\.json$"; then WD="$WD $c"; fi
+            done
+          elif [ -n "${{ github.event.inputs.city }}" ]; then
+            FULL="${{ github.event.inputs.city }}"
           else
-            CITIES=$(node -e "console.log(require('./data/cities.json').map(c=>c.id).join(' '))")
+            FULL="$ALL"
           fi
-          for c in $CITIES; do
-            echo "::group::$c"
-            node scripts/fetch-city.mjs "$c"
-            echo "::endgroup::"
-          done
-      - name: Validacija
+          FULL=$(echo $FULL | tr ' ' '\n' | sort -u | xargs)
+          echo "full=$FULL" >> "$GITHUB_OUTPUT"
+          echo "wd=$WD" >> "$GITHUB_OUTPUT"
+          echo "Full fetch: $FULL / Wikidata only: $WD"
+      - name: Fetch
+        run: |
+          for c in ${{ steps.plan.outputs.full }}; do echo "::group::$c (full)"; node scripts/fetch-city.mjs "$c"; echo "::endgroup::"; done
+          for c in ${{ steps.plan.outputs.wd }}; do echo "::group::$c (wikidata)"; node scripts/fetch-city.mjs "$c" --only=wikidata; echo "::endgroup::"; done
+      - name: Validate
         run: node scripts/validate.mjs
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898183+github-actions[bot]@users.noreply.github.com"
           git add data
-          if git diff --cached --quiet; then echo "Nema promena"; exit 0; fi
-          git commit -m "data: osveženi OSM i Wikidata podaci"
-          git pull --rebase origin main
-          git push
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "data: refresh OSM and Wikidata data"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

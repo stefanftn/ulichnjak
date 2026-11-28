@@ -1,0 +1,38 @@
+name: CI
+
+# Runs on every push: validates the data, builds the site and runs the browser smoke tests.
+# A green run on a branch means it is safe to merge into main.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Install tippecanoe
+        run: .github/scripts/install-tippecanoe.sh
+      - name: Validate data
+        run: node scripts/validate.mjs
+      - name: Build site
+        run: node scripts/build.mjs _site
+      - name: Smoke test (cities as configured)
+        run: node tests/smoke.mjs _site
+      - name: Smoke test (every city forced to pmtiles)
+        run: |
+          FORCE_PMTILES=$(node -e "console.log(require('./data/cities.json').map(c=>c.id).join(','))") node scripts/build.mjs _site_pmtiles
+          node tests/smoke.mjs _site_pmtiles
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: test-results/
+          if-no-files-found: ignore

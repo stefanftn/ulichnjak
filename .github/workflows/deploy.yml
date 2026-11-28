@@ -1,11 +1,15 @@
 name: Deploy to GitHub Pages
 
+# main is published at the site root, every other branch at /preview/<branch>/.
+# Runs on pushes to main and after CI or data fetches finish on any branch
+# (workflow_run always runs in the context of main, which the Pages environment requires).
 on:
   push:
     branches: [main]
   workflow_run:
-    workflows: ["Fetch city data"]
+    workflows: ["CI", "Fetch city data"]
     types: [completed]
+  delete:
   workflow_dispatch:
 
 permissions:
@@ -27,11 +31,34 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Build
-        run: node scripts/build.mjs
+      - name: Install tippecanoe
+        run: .github/scripts/install-tippecanoe.sh
+      - name: Build main
+        run: node scripts/build.mjs _site
+      - name: Build branch previews
+        run: |
+          mkdir -p _site/preview
+          LIST=""
+          for ref in $(git for-each-ref --format='%(refname:short)' refs/remotes/origin); do
+            branch="${ref#origin/}"
+            [ "$branch" = "main" ] || [ "$branch" = "HEAD" ] || [ "$branch" = "origin" ] && continue
+            slug=$(echo "$branch" | tr '/' '-' | tr -cd 'A-Za-z0-9._-')
+            git worktree add -q "/tmp/wt-$slug" "$ref"
+            if node "/tmp/wt-$slug/scripts/build.mjs" "_site/preview/$slug"; then
+              LIST="$LIST<li><a href=\"$slug/\">$branch</a> <small>$(git log -1 --format='%h %cs %s' "$ref" | sed 's/[<>&]//g')</small></li>"
+            else
+              echo "::warning::Preview build failed for $branch"
+            fi
+          done
+          cat > _site/preview/index.html <<HTML
+          <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>Uličnjak previews</title><style>body{font:16px system-ui;margin:2rem;line-height:1.8}</style>
+          <h1>Branch previews</h1><p><a href="../">main (production)</a></p><ul>$LIST</ul>
+          HTML
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

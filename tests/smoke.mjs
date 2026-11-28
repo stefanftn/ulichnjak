@@ -1,0 +1,110 @@
+#!/usr/bin/env node
+// Browser smoke test for a built site.
+// Usage: node tests/smoke.mjs <siteDir>
+//
+// For every city it checks that the map loads, streets are rendered, clicking (selecting) a street opens the card,
+// switching Cyrillic/Latin works and nothing is logged to the console as an error.
+// The external basemap is replaced by an empty style so the test does not depend on third-party servers.
+// Env: CHROME_PATH to use an installed Chrome instead of Playwright's Chromium.
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { chromium } from 'playwright';
+
+const siteDir = path.resolve(process.argv[2] || '_site');
+const outDir = path.resolve('test-results');
+fs.mkdirSync(outDir, { recursive: true });
+
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+  '.geojson': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png',
+  '.pmtiles': 'application/octet-stream', '.txt': 'text/plain' };
+
+// Minimal static server with Range support (pmtiles needs it)
+const server = http.createServer((req, res) => {
+  const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  let file = path.join(siteDir, urlPath);
+  if (!file.startsWith(siteDir)) { res.writeHead(403).end(); return; }
+  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
+  if (!fs.existsSync(file)) { res.writeHead(404).end(); return; }
+  const size = fs.statSync(file).size;
+  const type = TYPES[path.extname(file)] || 'application/octet-stream';
+  const range = req.headers.range?.match(/bytes=(\d*)-(\d*)/);
+  if (range) {
+    const start = range[1] ? Number(range[1]) : size - Number(range[2]);
+    const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+    res.writeHead(206, { 'Content-Type': type, 'Content-Range': `bytes ${start}-${end}/${size}`, 'Content-Length': end - start + 1, 'Accept-Ranges': 'bytes' });
+    fs.createReadStream(file, { start, end }).pipe(res);
+  } else {
+    res.writeHead(200, { 'Content-Type': type, 'Content-Length': size, 'Accept-Ranges': 'bytes' });
+    fs.createReadStream(file).pipe(res);
+  }
+});
+await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const base = `http://127.0.0.1:${server.address().port}/`;
+
+const EMPTY_STYLE = { version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#f4f1ea' } }] };
+const cities = JSON.parse(fs.readFileSync(path.join(siteDir, 'data/cities.json'), 'utf8')).map((c) => c.id);
+
+const browser = await chromium.launch({
+  executablePath: process.env.CHROME_PATH || undefined,
+  args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
+});
+let failures = 0;
+const fail = (msg) => { failures++; console.error('FAIL:', msg); };
+
+for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 390, height: 844, name: 'mobile' }]) {
+  for (const city of cities) {
+    const label = `${city} (${viewport.name})`;
+    const context = await browser.newContext({ viewport });
+    const page = await context.newPage();
+    const errors = [];
+    page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+    page.on('pageerror', (e) => errors.push(String(e)));
+    await page.route('https://tiles.openfreemap.org/**', (route) => route.fulfill({ json: EMPTY_STYLE }));
+    // Wikimedia images are not needed for the test
+    await page.route('https://commons.wikimedia.org/**', (route) => route.fulfill({ status: 204 }));
+    try {
+      await page.goto(`${base}#city=${city}`);
+      await page.waitForFunction(() => window.__ulichnjak?.ready === true && window.__ulichnjak.city, null, { timeout: 30000 });
+      const count = await page.evaluate(() => window.__ulichnjak.streetCount);
+      if (!count) fail(`${label}: no streets in index`);
+      await page.waitForFunction(() => window.__ulichnjak.renderedStreetCount() > 0, null, { timeout: 30000 })
+        .catch(() => fail(`${label}: streets are not rendered on the map`));
+
+      const first = await page.evaluate(() => window.__ulichnjak.firstStreetId());
+      await page.evaluate((id) => window.__ulichnjak.select(id), first);
+      await page.waitForSelector('#card:not([hidden]) .street-plate', { timeout: 10000 });
+      const plate = (await page.textContent('#card .street-plate')).trim();
+      if (!plate) fail(`${label}: empty street plate`);
+      if (!page.url().includes('street=')) fail(`${label}: URL does not contain the selected street`);
+
+      // Script toggle: Latin must contain no Cyrillic letters, Cyrillic view must
+      const script = await page.evaluate(() => document.body.dataset.script);
+      await page.click('#scriptToggle');
+      const plate2 = (await page.textContent('#card .street-plate')).trim();
+      const hasCyr = /[Ѐ-ӿ]/.test(plate2);
+      if (script === 'lat' && !hasCyr) fail(`${label}: switching to Cyrillic did not change the card`);
+      if (script === 'cyr' && hasCyr) fail(`${label}: switching to Latin left Cyrillic in the card`);
+
+      // Search finds the selected street
+      await page.click('#card .card-close');
+      await page.fill('#search', plate2.slice(0, 4));
+      await page.waitForSelector('#searchResults li[data-id]', { timeout: 5000 }).catch(() => fail(`${label}: search returned nothing for "${plate2.slice(0, 4)}"`));
+
+      await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}.png`) });
+      const relevant = errors.filter((e) => !/favicon|Failed to load resource.*(204|commons)/i.test(e));
+      if (relevant.length) fail(`${label}: console errors:\n  ${relevant.join('\n  ')}`);
+      console.log(`ok  ${label}: ${count} streets, first "${plate}"`);
+    } catch (e) {
+      fail(`${label}: ${e.message}`);
+      await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-error.png`) }).catch(() => {});
+      if (errors.length) console.error('  console:', errors.join('\n  '));
+    }
+    await context.close();
+  }
+}
+
+await browser.close();
+server.close();
+console.log(failures ? `${failures} failure(s)` : 'All smoke tests passed');
+process.exit(failures ? 1 : 0);

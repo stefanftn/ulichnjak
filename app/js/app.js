@@ -1,31 +1,36 @@
 import { toLatin } from './translit.js';
 
-/* global maplibregl */
+/* global maplibregl, pmtiles */
 const BASEMAP = 'https://tiles.openfreemap.org/styles/positron';
 const COLORS = { history: '#1d5fbf', current: '#d08a12', none: '#a3a9b1', selected: '#e4472b' };
+const MOBILE_MAX = 700;
 
 const state = {
   script: loadPref('script', 'lat'),
-  city: null,
-  streets: null,
-  byId: new Map(),
+  cities: [],
+  city: null,          // city.json of the active city
+  index: null,         // streets_index.json: { bbox, streets: [{ id, name, bbox, old? }] }
+  byId: new Map(),     // street id -> index entry
   names: {},
   sources: {},
   wd: {},
   people: new Map(),
   selected: null,
+  hovered: null,
   searchIndex: [],
+  ready: false,
 };
 
-// ---------- pomoćne ----------
+// ---------- helpers ----------
 function loadPref(k, fb) { try { return localStorage.getItem('ulichnjak:' + k) || fb; } catch { return fb; } }
-function savePref(k, v) { try { localStorage.setItem('ulichnjak:' + k, v); } catch { /* nema skladišta */ } }
+function savePref(k, v) { try { localStorage.setItem('ulichnjak:' + k, v); } catch { /* storage unavailable */ } }
+// All UI strings and data are stored in Cyrillic; t() transliterates when Latin is selected
 const t = (s) => (s == null ? '' : state.script === 'lat' ? toLatin(String(s)) : String(s));
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const T = (s) => esc(t(s));
 const norm = (s) => toLatin(s || '').toLowerCase().replace(/đ/g, 'dj').normalize('NFD').replace(/[̀-ͯ]/g, '');
 async function getJson(url, fallback) {
-  try { const r = await fetch(url); if (!r.ok) throw new Error(r.status); return await r.json(); }
+  try { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return await r.json(); }
   catch (e) { if (fallback !== undefined) return fallback; throw e; }
 }
 
@@ -44,23 +49,30 @@ function years(p) {
   return `${p.from ?? '?'} – ${p.to ?? 'данас'}`;
 }
 
-// ---------- podaci ----------
-async function loadCity(cityId) {
+// ---------- URL state: #city=<id>&street=<street_id> ----------
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  return { city: p.get('city'), street: p.get('street') };
+}
+function writeHash() {
+  const p = new URLSearchParams();
+  if (state.city) p.set('city', state.city.id);
+  if (state.selected) p.set('street', state.selected);
+  history.replaceState(null, '', '#' + p.toString());
+}
+
+// ---------- data ----------
+async function loadCityData(cityId) {
   const base = `data/cities/${cityId}`;
-  const [city, streets, names, sources, wd, boundary] = await Promise.all([
+  const [city, index, names, sources, boundary] = await Promise.all([
     getJson(`${base}/city.json`),
-    getJson(`${base}/streets.geojson`, { type: 'FeatureCollection', features: [] }),
+    getJson(`${base}/streets_index.json`, { bbox: null, streets: [] }),
     getJson(`${base}/names.json`, {}),
     getJson(`${base}/sources.json`, {}),
-    getJson('data/wikidata_cache.json', {}),
     getJson(`${base}/boundary.geojson`, null),
   ]);
-  Object.assign(state, { city, streets, names, sources, wd, boundary });
-  state.byId.clear();
-  for (const f of streets.features) {
-    f.properties.st = streetStatus(f.properties.street_id);
-    state.byId.set(f.properties.street_id, f);
-  }
+  Object.assign(state, { city, index, names, sources, boundary });
+  state.byId = new Map(index.streets.map((s) => [s.id, s]));
   buildSearchIndex();
 }
 
@@ -79,14 +91,16 @@ async function getPerson(id) {
   return p;
 }
 
-// ---------- mapa ----------
+// ---------- map ----------
+const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol('pmtiles', protocol.tile);
+
 const map = new maplibregl.Map({
   container: 'map',
   style: BASEMAP,
-  center: [20.6403, 44.8708],
-  zoom: 13,
-  attributionControl: { compact: true },
-  hash: false,
+  center: [20.64, 44.87],
+  zoom: 12,
+  attributionControl: { compact: true, customAttribution: '<a href="#" id="aboutLink">О пројекту и изворима</a>' },
 });
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
 map.addControl(new maplibregl.GeolocateControl({ trackUserLocation: false }), 'top-right');
@@ -106,128 +120,143 @@ function applyBaseLabels() {
   for (const id of baseLabelLayers) map.setLayoutProperty(id, 'text-field', expr);
 }
 
-function addStreetLayers() {
+const isVector = () => state.city?.geometry_format === 'pmtiles';
+const featureRef = (id) => (isVector() ? { source: 'streets', sourceLayer: 'streets', id } : { source: 'streets', id });
+
+// Street status ("st") comes from names.json, so it is applied as feature-state for both source types
+function applyStatusStates() {
+  for (const s of state.index.streets) map.setFeatureState(featureRef(s.id), { st: streetStatus(s.id) });
+}
+
+function removeCityLayers() {
+  for (const id of ['streets-hit', 'streets-line', 'boundary']) if (map.getLayer(id)) map.removeLayer(id);
+  for (const id of ['streets', 'boundary']) if (map.getSource(id)) map.removeSource(id);
+}
+
+function addCityLayers() {
   const firstSymbol = map.getStyle().layers.find((l) => l.type === 'symbol')?.id;
   if (state.boundary) {
     map.addSource('boundary', { type: 'geojson', data: state.boundary });
     map.addLayer({ id: 'boundary', type: 'line', source: 'boundary',
       paint: { 'line-color': '#1d3f72', 'line-opacity': 0.35, 'line-width': 1.5, 'line-dasharray': [3, 2] } }, firstSymbol);
   }
-  map.addSource('streets', { type: 'geojson', data: state.streets, promoteId: 'street_id' });
-  // Zum mora biti spolja (MapLibre dozvoljava samo jedan "interpolate" po zumu), a stanje ulice unutra
+  if (!state.index.streets.length) return; // streets not fetched yet
+  const base = new URL(`data/cities/${state.city.id}/`, location.href).href;
+  if (isVector()) {
+    map.addSource('streets', { type: 'vector', url: `pmtiles://${base}streets.pmtiles`, promoteId: { streets: 'street_id' } });
+  } else {
+    map.addSource('streets', { type: 'geojson', data: `${base}streets.geojson`, promoteId: 'street_id' });
+  }
+  const layerSrc = isVector() ? { source: 'streets', 'source-layer': 'streets' } : { source: 'streets' };
+  const st = ['coalesce', ['feature-state', 'st'], 'none'];
+  // Zoom must be the outermost interpolate (MapLibre allows only one), state goes inside
   const mult = ['case',
     ['boolean', ['feature-state', 'selected'], false], 3,
     ['boolean', ['feature-state', 'hover'], false], 2.6,
-    ['match', ['get', 'st'], 'history', 2, 'current', 1.7, 1.2]];
+    ['match', st, 'history', 2, 'current', 1.7, 1.2]];
   map.addLayer({
-    id: 'streets-line', type: 'line', source: 'streets',
+    id: 'streets-line', type: 'line', ...layerSrc,
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: {
       'line-color': ['case',
         ['boolean', ['feature-state', 'selected'], false], COLORS.selected,
-        ['match', ['get', 'st'], 'history', COLORS.history, 'current', COLORS.current, COLORS.none]],
+        ['match', st, 'history', COLORS.history, 'current', COLORS.current, COLORS.none]],
       'line-width': ['interpolate', ['linear'], ['zoom'], 12, ['*', mult, 0.6], 14, ['*', mult, 1.2], 16, ['*', mult, 2.6], 18, ['*', mult, 6]],
-      'line-opacity': ['match', ['get', 'st'], 'none', 0.75, 0.95],
+      'line-opacity': ['match', st, 'none', 0.75, 0.95],
     },
   }, firstSymbol);
-  // Široki nevidljivi sloj da se lakše pogodi ulica prstom
-  map.addLayer({ id: 'streets-hit', type: 'line', source: 'streets',
+  // Wide invisible layer so streets are easy to hit with a finger
+  map.addLayer({ id: 'streets-hit', type: 'line', ...layerSrc,
     paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 8, 16, 18, 18, 28] } });
-
-  let hovered = null;
-  map.on('mousemove', 'streets-hit', (e) => {
-    const id = e.features[0]?.properties.street_id;
-    if (id === hovered) return;
-    if (hovered) map.setFeatureState({ source: 'streets', id: hovered }, { hover: false });
-    hovered = id;
-    if (id) map.setFeatureState({ source: 'streets', id }, { hover: true });
-    map.getCanvas().style.cursor = 'pointer';
-  });
-  map.on('mouseleave', 'streets-hit', () => {
-    if (hovered) map.setFeatureState({ source: 'streets', id: hovered }, { hover: false });
-    hovered = null;
-    map.getCanvas().style.cursor = '';
-  });
-  map.on('click', (e) => {
-    const f = map.queryRenderedFeatures(e.point, { layers: ['streets-hit'] })[0];
-    if (f) selectStreet(f.properties.street_id, { fly: false });
-    else closeCard();
-  });
+  applyStatusStates();
 }
 
-function fitCity() {
-  const b = new maplibregl.LngLatBounds();
-  for (const f of state.streets.features) for (const line of f.geometry.coordinates) for (const c of line) b.extend(c);
-  if (!b.isEmpty()) map.fitBounds(b, { padding: 40, duration: 0 });
-  else map.jumpTo({ center: state.city.center, zoom: state.city.zoom });
+map.on('mousemove', 'streets-hit', (e) => {
+  const id = e.features[0]?.properties.street_id;
+  if (id === state.hovered) return;
+  if (state.hovered) map.setFeatureState(featureRef(state.hovered), { hover: false });
+  state.hovered = id;
+  if (id) map.setFeatureState(featureRef(id), { hover: true });
+  map.getCanvas().style.cursor = 'pointer';
+});
+map.on('mouseleave', 'streets-hit', () => {
+  if (state.hovered) map.setFeatureState(featureRef(state.hovered), { hover: false });
+  state.hovered = null;
+  map.getCanvas().style.cursor = '';
+});
+map.on('click', (e) => {
+  if (!map.getLayer('streets-hit')) return;
+  const f = map.queryRenderedFeatures(e.point, { layers: ['streets-hit'] })[0];
+  if (f) selectStreet(f.properties.street_id, { fly: false });
+  else closeCard();
+});
+
+function fitCity({ animate = false } = {}) {
+  const b = state.index.bbox;
+  if (b) map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: 40, duration: animate ? 600 : 0 });
+  else if (state.city.center) map.jumpTo({ center: state.city.center, zoom: state.city.zoom || 13 });
 }
 
-function streetBounds(f) {
-  const b = new maplibregl.LngLatBounds();
-  for (const line of f.geometry.coordinates) for (const c of line) b.extend(c);
-  return b;
-}
-
-// ---------- izbor ulice i kartica ----------
+// ---------- street selection and card ----------
 function selectStreet(id, { fly = true } = {}) {
-  const f = state.byId.get(id);
-  if (!f) return;
-  if (state.selected) map.setFeatureState({ source: 'streets', id: state.selected }, { selected: false });
+  const s = state.byId.get(id);
+  if (!s) return;
+  if (state.selected) map.setFeatureState(featureRef(state.selected), { selected: false });
   state.selected = id;
-  map.setFeatureState({ source: 'streets', id }, { selected: true });
+  map.setFeatureState(featureRef(id), { selected: true });
   if (fly) {
-    const mobile = window.innerWidth <= 700;
-    map.fitBounds(streetBounds(f), {
+    const mobile = window.innerWidth <= MOBILE_MAX;
+    map.fitBounds([[s.bbox[0], s.bbox[1]], [s.bbox[2], s.bbox[3]]], {
       padding: mobile ? { top: 40, bottom: window.innerHeight * 0.55, left: 30, right: 30 } : { top: 60, bottom: 60, left: 60, right: 440 },
       maxZoom: 17, duration: 700,
     });
   }
-  history.replaceState(null, '', '#u=' + encodeURIComponent(id));
+  writeHash();
   renderCard();
 }
 
 function closeCard() {
-  if (state.selected) map.setFeatureState({ source: 'streets', id: state.selected }, { selected: false });
+  if (state.selected) map.setFeatureState(featureRef(state.selected), { selected: false });
   state.selected = null;
   document.getElementById('card').hidden = true;
   document.body.classList.remove('card-open');
-  history.replaceState(null, '', location.pathname + location.search);
+  writeHash();
 }
 
+// Feature properties (highway type, OSM etymology) are taken from a small per-city lookup built from the index
+// so the card does not depend on which tiles are currently loaded.
 async function renderCard() {
   const id = state.selected;
   if (!id) return;
-  const f = state.byId.get(id);
-  const p = f.properties;
+  const s = state.byId.get(id);
+  const props = s;
   const entry = state.names[id];
   const periods = entry?.periods || [];
   const current = periods[0];
   const card = document.getElementById('card');
   const body = document.getElementById('cardBody');
 
-  // izvori: redni brojevi po redosledu pojavljivanja
+  // Sources get numbers in order of first appearance
   const srcOrder = [];
-  for (const per of periods) for (const s of per.sources || []) if (!srcOrder.includes(s)) srcOrder.push(s);
-  const refs = (list) => (list || []).map((s) => {
-    const n = srcOrder.indexOf(s) + 1;
-    return `<a href="#izvor-${n}" title="${esc(t(state.sources[s]?.title || s))}">[${n}]</a>`;
+  for (const per of periods) for (const src of per.sources || []) if (!srcOrder.includes(src)) srcOrder.push(src);
+  const refs = (list) => (list || []).map((src) => {
+    const n = srcOrder.indexOf(src) + 1;
+    return `<a href="#" data-src="${n}" title="${esc(t(state.sources[src]?.title || src))}">[${n}]</a>`;
   }).join('');
   const badge = (per) => per.status === 'potvrdjeno'
     ? `<span class="badge ok">${T('потврђено')}</span>`
     : `<span class="badge unsure">${T('непотврђено')}</span>`;
 
-  let html = `<div class="street-plate">${T(current?.name || p.osm_name)}</div>
-    <p class="street-kind">${T(kindOf(p))} · ${T(state.city.name)}</p>`;
+  let html = `<div class="street-plate">${T(current?.name || s.name)}</div>
+    <p class="street-kind">${T(kindOf(props))} · ${T(state.city.name)}</p>`;
 
   if (!entry) {
     html += `<h3>${T('Порекло назива')}</h3><div class="empty-state">${T('За ову улицу још немамо истражене податке.')}`;
-    const q = p.osm_etymology_wikidata?.split(';')[0];
+    const q = props.etym?.split(';')[0];
     if (q && state.wd[q]) {
       html += `<div class="osm-hint">${T('Према OpenStreetMap-у, назив је по:')} <b>${T(state.wd[q].label_sr || state.wd[q].label_en)}</b>${state.wd[q].description_sr ? ' — ' + T(state.wd[q].description_sr) : ''} <span class="badge unsure">${T('непотврђено')}</span></div>`;
-    } else if (p.osm_etymology) {
-      html += `<div class="osm-hint">${T('Према OpenStreetMap-у:')} ${T(p.osm_etymology)} <span class="badge unsure">${T('непотврђено')}</span></div>`;
     }
-    if (p.osm_old_names?.length) html += `<div class="osm-hint">${T('Ранији назив према OpenStreetMap-у:')} ${T(p.osm_old_names.join(', '))}</div>`;
+    if (s.old?.length) html += `<div class="osm-hint">${T('Ранији назив према OpenStreetMap-у:')} ${T(s.old.join(', '))}</div>`;
     html += `</div>`;
     body.innerHTML = html;
   } else {
@@ -244,16 +273,16 @@ async function renderCard() {
     });
     html += `</ol>`;
     if (srcOrder.length) {
-      html += `<h3>${T('Извори')}</h3><ol class="sources">` + srcOrder.map((s, i) => {
-        const src = state.sources[s] || { title: s };
-        const meta = [src.author, src.year].filter(Boolean).join(', ');
-        const title = src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${T(src.title)}</a>` : T(src.title);
-        return `<li id="izvor-${i + 1}">${title}${meta ? ' — ' + T(meta) : ''}</li>`;
+      html += `<h3>${T('Извори')}</h3><ol class="sources">` + srcOrder.map((src, i) => {
+        const x = state.sources[src] || { title: src };
+        const meta = [x.author, x.year].filter(Boolean).join(', ');
+        const title = x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${T(x.title)}</a>` : T(x.title);
+        return `<li id="src-${i + 1}">${title}${meta ? ' — ' + T(meta) : ''}</li>`;
       }).join('') + `</ol>`;
     }
     body.innerHTML = html;
 
-    // osobe za trenutni naziv
+    // People behind the current name
     const box = body.querySelector('#namesakes');
     const ids = current.named_after || [];
     if (!ids.length) {
@@ -263,7 +292,7 @@ async function renderCard() {
       if (state.selected !== id) return;
       box.innerHTML = persons.map(namesakeHtml).join('');
     }
-    // imena osoba u vremenskoj liniji
+    // People behind former names
     for (const el of body.querySelectorAll('.tl-after')) {
       const list = el.dataset.after ? el.dataset.after.split(',') : [];
       if (!list.length) continue;
@@ -289,14 +318,20 @@ function namesakeHtml(p) {
   </div></div>`;
 }
 
-// ---------- pretraga ----------
+document.getElementById('cardBody').addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-src]');
+  if (!a) return;
+  e.preventDefault();
+  document.getElementById('src-' + a.dataset.src)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+
+// ---------- search ----------
 function buildSearchIndex() {
-  state.searchIndex = state.streets.features.map((f) => {
-    const id = f.properties.street_id;
-    const periods = state.names[id]?.periods || [];
-    const current = periods[0]?.name || f.properties.osm_name;
-    const older = periods.slice(1).map((p) => p.name).concat(f.properties.osm_old_names || []);
-    return { id, current, older, key: norm(current), keyOld: older.map(norm), st: f.properties.st };
+  state.searchIndex = state.index.streets.map((s) => {
+    const periods = state.names[s.id]?.periods || [];
+    const current = periods[0]?.name || s.name;
+    const older = periods.slice(1).map((p) => p.name).concat(s.old || []);
+    return { id: s.id, current, older, key: norm(current), keyOld: older.map(norm) };
   }).sort((a, b) => a.current.localeCompare(b.current, 'sr'));
 }
 
@@ -319,7 +354,7 @@ function runSearch() {
   activeIdx = top.length ? 0 : -1;
   resultsEl.innerHTML = top.length
     ? top.map((h, i) => `<li role="option" data-id="${esc(h.it.id)}" aria-selected="${i === 0}">
-        <span class="dot" style="background:${COLORS[h.it.st]}"></span>
+        <span class="dot" style="background:${COLORS[streetStatus(h.it.id)]}"></span>
         <span>${T(h.it.current)}${h.old ? ` <small style="color:var(--muted)">(${T('раније')}: ${T(h.old)})</small>` : ''}</span></li>`).join('')
     : `<li class="empty">${T('Нема резултата')}</li>`;
   resultsEl.hidden = false;
@@ -345,13 +380,44 @@ searchEl.addEventListener('keydown', (e) => {
 resultsEl.addEventListener('click', (e) => { const li = e.target.closest('li[data-id]'); if (li) pickResult(li.dataset.id); });
 document.addEventListener('click', (e) => { if (!e.target.closest('.search')) resultsEl.hidden = true; });
 
-// ---------- pismo ----------
+// ---------- city picker ----------
+const cityPicker = document.getElementById('cityPicker');
+function renderCityPicker() {
+  cityPicker.innerHTML = state.cities.map((c) => `<option value="${esc(c.id)}">${T(c.name)}</option>`).join('');
+  cityPicker.value = state.city?.id || '';
+  cityPicker.hidden = state.cities.length < 2;
+  document.getElementById('cityName').hidden = state.cities.length >= 2;
+}
+cityPicker.addEventListener('change', () => switchCity(cityPicker.value, { animate: true }));
+
+async function switchCity(cityId, { animate = false, street = null } = {}) {
+  if (state.selected) closeCard();
+  state.ready = false;
+  await loadCityData(cityId);
+  savePref('city', cityId);
+  removeCityLayers();
+  addCityLayers();
+  fitCity({ animate });
+  applyScript();
+  writeHash();
+  if (street && state.byId.has(street)) selectStreet(street);
+  state.ready = true;
+}
+
+// ---------- script (Cyrillic / Latin) ----------
 function applyScript() {
   document.body.dataset.script = state.script;
   document.documentElement.lang = state.script === 'lat' ? 'sr-Latn' : 'sr-Cyrl';
   for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
   for (const el of document.querySelectorAll('[data-tp]')) el.placeholder = t(el.dataset.tp);
-  if (state.city) document.getElementById('cityName').textContent = t(state.city.name);
+  translitTree(document.getElementById('about'));
+  const aboutLink = document.getElementById('aboutLink');
+  if (aboutLink) aboutLink.textContent = t('О пројекту и изворима');
+  if (state.city) {
+    document.getElementById('cityName').textContent = t(state.city.name);
+    document.title = `${t('Уличњак')} — ${t(state.city.name)}`;
+  }
+  renderCityPicker();
   if (map.isStyleLoaded() && baseLabelLayers.length) applyBaseLabels();
   updateStats();
   if (state.selected) renderCard();
@@ -366,31 +432,59 @@ document.getElementById('cardClose').addEventListener('click', closeCard);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.activeElement !== searchEl) closeCard(); });
 
 function updateStats() {
-  if (!state.streets) return;
-  const total = state.streets.features.length;
-  const done = state.streets.features.filter((f) => f.properties.st !== 'none').length;
+  if (!state.index) return;
+  const total = state.index.streets.length;
+  const done = state.index.streets.filter((s) => streetStatus(s.id) !== 'none').length;
   document.getElementById('stats').textContent = t(`${done} од ${total} улица истражено`);
 }
 
-// ---------- pokretanje ----------
+// Transliterates every text node under el, remembering the Cyrillic original
+function translitTree(el) {
+  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+    if (n.__orig === undefined) n.__orig = n.nodeValue;
+    n.nodeValue = t(n.__orig);
+  }
+}
+
+// ---------- about dialog ----------
+document.addEventListener('click', (e) => {
+  if (e.target.id !== 'aboutLink') return;
+  e.preventDefault();
+  document.getElementById('about').showModal();
+  fetch('version.txt').then((r) => (r.ok ? r.text() : '')).then((v) => {
+    document.getElementById('aboutVersion').textContent = v ? 'v ' + v.trim() : '';
+  }).catch(() => {});
+});
+document.getElementById('aboutClose').addEventListener('click', () => document.getElementById('about').close());
+
+// ---------- start ----------
 (async function start() {
   applyScript();
-  const cities = await getJson('data/cities.json');
-  const cityId = cities[0].id; // za sada jedan grad; izbor grada dolazi kad ih bude više
-  await loadCity(cityId);
-  document.title = `${t('Уличњак')} — ${t(state.city.name)}`;
+  state.cities = await getJson('data/cities.json');
+  const fromHash = readHash();
+  const wanted = [fromHash.city, loadPref('city', null)].find((id) => id && state.cities.some((c) => c.id === id)) || state.cities[0].id;
+  state.wd = await getJson('data/wikidata_cache.json', {});
   if (!map.loaded()) await new Promise((r) => map.once('load', r));
   rememberBaseLabels();
-  addStreetLayers();
-  applyScript();
-  fitCity();
+  await switchCity(wanted, { street: fromHash.street });
   document.getElementById('loading').hidden = true;
-  const m = location.hash.match(/^#u=(.+)$/);
-  if (m) selectStreet(decodeURIComponent(m[1]));
 })().catch((e) => {
   console.error(e);
   document.getElementById('loading').textContent = 'Greška pri učitavanju: ' + e.message;
 });
+
+// Hooks for automated tests (tests/smoke.mjs)
+window.__ulichnjak = {
+  get ready() { return state.ready; },
+  get city() { return state.city?.id; },
+  get cities() { return state.cities.map((c) => c.id); },
+  get streetCount() { return state.index?.streets.length || 0; },
+  renderedStreetCount: () => new Set(map.queryRenderedFeatures({ layers: ['streets-line'] }).map((f) => f.properties.street_id)).size,
+  select: (id) => selectStreet(id),
+  switchCity: (id) => switchCity(id),
+  firstStreetId: () => state.index?.streets[0]?.id,
+};
 
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});

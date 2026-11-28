@@ -1,4 +1,4 @@
-// Preslovljavanje ćirilica → latinica (jednoznačno). Deli se između aplikacije i skripti.
+// Serbian Cyrillic -> Latin transliteration (unambiguous). Shared by the app and the scripts.
 const MAP = {
   а:'a',б:'b',в:'v',г:'g',д:'d',ђ:'đ',е:'e',ж:'ž',з:'z',и:'i',ј:'j',к:'k',л:'l',љ:'lj',м:'m',
   н:'n',њ:'nj',о:'o',п:'p',р:'r',с:'s',т:'t',ћ:'ć',у:'u',ф:'f',х:'h',ц:'c',ч:'č',џ:'dž',ш:'š'
@@ -13,7 +13,7 @@ export function toLatin(str) {
     const lat = MAP[lower];
     if (lat === undefined) { out += ch; continue; }
     if (ch === lower) { out += lat; continue; }
-    // veliko slovo: Љ → Lj, ali u reči pisanoj velikim slovima → LJ
+    // Uppercase: Љ -> Lj, but LJ inside an all-caps word
     const next = chars[i + 1];
     const nextUpper = next && next !== next.toLowerCase();
     out += (lat.length > 1 && !nextUpper) ? lat[0].toUpperCase() + lat.slice(1) : lat.toUpperCase();
