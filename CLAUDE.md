@@ -205,8 +205,9 @@ Redosled batch-eva za grad:
 
 ## Tehničke napomene
 
-- Deploy (`deploy.yml`) se pokreće na push na `main` i posle svakog CI/fetch run-a na bilo kojoj grani; uvek
+- Deploy (`deploy.yml`) se pokreće posle svakog CI/fetch run-a na bilo kojoj grani (i na `main`) i kad se grana obriše; uvek
   sastavlja `main` u koren i sve ostale grane u `/preview/`. Obrisana grana nestaje sa sledećim deploy-em.
 - Service worker iz korena ne dira `/preview/` putanje.
+- „Fetch city data“ ne radi na push na `main` (podaci se povlače na grani pre merge-a); na `main` radi samo jednom mesečno po rasporedu.
 - `tippecanoe` se u Actions instalira skriptom `.github/scripts/install-tippecanoe.sh`.
 - Podloga mape je spoljni servis (OpenFreeMap); testovi je zamenjuju praznim stilom.

@@ -1,11 +1,11 @@
 name: Deploy to GitHub Pages
 
 # main is published at the site root, every other branch at /preview/<branch>/.
-# Runs on pushes to main and after CI or data fetches finish on any branch
-# (workflow_run always runs in the context of main, which the Pages environment requires).
+# Runs after CI or a data fetch finishes on any branch (including main), and when a branch is deleted.
+# There is no push trigger: every push already runs CI, which then triggers this workflow, so a push
+# trigger would only start a duplicate run that gets cancelled.
+# (workflow_run always runs in the context of main, which the Pages environment requires.)
 on:
-  push:
-    branches: [main]
   workflow_run:
     workflows: ["CI", "Fetch city data"]
     types: [completed]

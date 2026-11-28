@@ -13,6 +13,8 @@ on:
         description: "City id (e.g. pancevo). Empty = all cities in data/cities.json"
         required: false
   push:
+    # Not on main: data is fetched on the branch before it is merged, so merging must not add bot commits to main
+    branches-ignore: [main]
     paths:
       - "data/cities/*/city.json"
       - "data/cities/*/names.json"
