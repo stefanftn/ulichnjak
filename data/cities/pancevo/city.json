@@ -1,9 +1,18 @@
 {
   "id": "pancevo",
   "name": "Панчево",
-  "osm_relation_id": null,
-  "center": [20.6403, 44.8708],
+  "osm_relation_id": 9797238,
+  "center": [
+    20.6403,
+    44.8708
+  ],
   "zoom": 13.5,
   "geometry_format": "geojson",
-  "scope_note": "Само градско подручје, без околних насеља"
+  "scope_note": "Само градско подручје, без околних насеља",
+  "osm_relation_candidates": [
+    {
+      "id": 9797238,
+      "admin_level": 9
+    }
+  ]
 }
