@@ -6,7 +6,6 @@ const COLORS = { history: '#1d5fbf', current: '#d08a12', none: '#a3a9b1', select
 const MOBILE_MAX = 700;
 
 const state = {
-  script: loadPref('script', 'lat'),
   cities: [],
   city: null,          // city.json of the active city
   index: null,         // streets_index.json: { bbox, streets: [{ id, name, bbox, old? }] }
@@ -24,8 +23,8 @@ const state = {
 // ---------- helpers ----------
 function loadPref(k, fb) { try { return localStorage.getItem('ulichnjak:' + k) || fb; } catch { return fb; } }
 function savePref(k, v) { try { localStorage.setItem('ulichnjak:' + k, v); } catch { /* storage unavailable */ } }
-// All UI strings and data are stored in Cyrillic; t() transliterates when Latin is selected
-const t = (s) => (s == null ? '' : state.script === 'lat' ? toLatin(String(s)) : String(s));
+// UI strings and data are stored in Cyrillic and always shown in Latin script
+const t = (s) => (s == null ? '' : toLatin(String(s)));
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const T = (s) => esc(t(s));
 const norm = (s) => toLatin(s || '').toLowerCase().replace(/đ/g, 'dj').normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -100,7 +99,7 @@ const map = new maplibregl.Map({
   style: BASEMAP,
   center: [20.64, 44.87],
   zoom: 12,
-  attributionControl: { compact: true, customAttribution: '<a href="#" id="aboutLink">О пројекту и изворима</a>' },
+  attributionControl: { compact: true, customAttribution: `<a href="#" id="aboutLink">${toLatin('О пројекту и изворима')}</a>` },
 });
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
 map.addControl(new maplibregl.GeolocateControl({ trackUserLocation: false }), 'top-right');
@@ -114,9 +113,7 @@ function rememberBaseLabels() {
   }
 }
 function applyBaseLabels() {
-  const expr = state.script === 'lat'
-    ? ['coalesce', ['get', 'name:sr-Latn'], ['get', 'name:latin'], ['get', 'name']]
-    : ['coalesce', ['get', 'name:sr'], ['get', 'name'], ['get', 'name:latin']];
+  const expr = ['coalesce', ['get', 'name:sr-Latn'], ['get', 'name:latin'], ['get', 'name']];
   for (const id of baseLabelLayers) map.setLayoutProperty(id, 'text-field', expr);
 }
 
@@ -404,15 +401,11 @@ async function switchCity(cityId, { animate = false, street = null } = {}) {
   state.ready = true;
 }
 
-// ---------- script (Cyrillic / Latin) ----------
+// ---------- static texts (transliterated to Latin) ----------
 function applyScript() {
-  document.body.dataset.script = state.script;
-  document.documentElement.lang = state.script === 'lat' ? 'sr-Latn' : 'sr-Cyrl';
   for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
   for (const el of document.querySelectorAll('[data-tp]')) el.placeholder = t(el.dataset.tp);
   translitTree(document.getElementById('about'));
-  const aboutLink = document.getElementById('aboutLink');
-  if (aboutLink) aboutLink.textContent = t('О пројекту и изворима');
   if (state.city) {
     document.getElementById('cityName').textContent = t(state.city.name);
     document.title = `${t('Уличњак')} — ${t(state.city.name)}`;
@@ -423,11 +416,6 @@ function applyScript() {
   if (state.selected) renderCard();
   if (!resultsEl.hidden) runSearch();
 }
-document.getElementById('scriptToggle').addEventListener('click', () => {
-  state.script = state.script === 'lat' ? 'cyr' : 'lat';
-  savePref('script', state.script);
-  applyScript();
-});
 document.getElementById('cardClose').addEventListener('click', closeCard);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.activeElement !== searchEl) closeCard(); });
 

@@ -49,13 +49,6 @@ body { font-family: var(--sans); color: var(--ink); background: var(--paper); ov
 .search-results li[aria-selected="true"], .search-results li:hover { background: #f1ede4; }
 .search-results .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
 .search-results .empty { color: var(--muted); cursor: default; }
-.script-toggle {
-  flex: none; height: 38px; padding: 0 4px; border: 1px solid var(--line); border-radius: 8px; background: #fff;
-  font: 600 15px var(--serif); cursor: pointer; display: flex; gap: 2px; align-items: center;
-}
-.script-toggle span { padding: 4px 8px; border-radius: 5px; color: var(--muted); }
-body[data-script="cyr"] .script-toggle [data-script="cyr"],
-body[data-script="lat"] .script-toggle [data-script="lat"] { background: var(--plate); color: #fff; }
 
 /* Legend */
 .legend {

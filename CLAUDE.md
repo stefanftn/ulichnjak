@@ -17,7 +17,8 @@ Ovaj fajl je namenjen svakom Claude chatu (ili čoveku) koji nastavlja rad na pr
 
 ### Jezik
 - **Kod, komentari u kodu, poruke skripti, commit poruke: engleski.**
-- Tekst koji vidi korisnik aplikacije i podaci (`names.json`, `people/`): srpski, na ćirilici.
+- Podaci (`names.json`, `people/`) i UI stringovi u kodu: srpski, **čuvaju se na ćirilici**.
+- **Aplikacija prikazuje sve samo na latinici** (automatsko preslovljavanje, `t()` u `app.js`). Nema prekidača pisma.
 - Ovaj fajl i `research/*/PROGRESS.md`: srpski (uputstva za rad).
 
 ### Grane
@@ -38,7 +39,7 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 - Preview grana: https://stefanftn.github.io/ulichnjak/preview/ (spisak), npr. `/preview/city-zrenjanin/`
 - Mapa: MapLibre GL JS + OpenStreetMap; podloga OpenFreeMap (positron)
 - Nema servera: sve je u statičkim fajlovima u `data/`
-- Pismo: podaci se čuvaju na **ćirilici**, latinica se dobija automatskim preslovljavanjem (`app/js/translit.js`). U aplikaciji postoji prekidač.
+- Pismo: podaci se čuvaju na **ćirilici** (preslovljavanje ćirilica → latinica je jednoznačno, obrnuto nije), a aplikacija sve prikazuje **na latinici** (`app/js/translit.js`). Prekidača nema; test proverava da nijedno ćirilično slovo ne stigne do ekrana.
 - Više gradova: izbor grada u gornjoj traci (prikazuje se kad ima više od jednog grada). URL: `#city=<id>&street=<street_id>`.
 
 ## Faze (svaka sledeća tek kada prethodna radi)
@@ -198,7 +199,7 @@ Redosled batch-eva za grad:
 
 - **CI** (`.github/workflows/ci.yml`, na svaki push): validacija podataka, build, `tests/smoke.mjs` u Chromium-u
   za svaki grad (desktop + telefon, geojson + pmtiles): mapa se učita, ulice se iscrtaju, izbor ulice otvara karticu,
-  prekidač pisma radi, pretraga radi, nema grešaka u konzoli. Screenshotovi su u artefaktu „screenshots“.
+  na ekranu nema ćirilice, pretraga radi, nema grešaka u konzoli. Screenshotovi su u artefaktu „screenshots“.
 - **Preview**: posle zelenog CI-ja grana je na `https://stefanftn.github.io/ulichnjak/preview/<grana-sa-crticama>/`.
 - Lokalno: `npm install` pa `npm test` (sa `CHROME_PATH=/usr/bin/google-chrome` ako Playwright nema svoj browser).
 

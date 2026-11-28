@@ -78,13 +78,11 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       if (!plate) fail(`${label}: empty street plate`);
       if (!page.url().includes('street=')) fail(`${label}: URL does not contain the selected street`);
 
-      // Script toggle: Latin must contain no Cyrillic letters, Cyrillic view must
-      const script = await page.evaluate(() => document.body.dataset.script);
-      await page.click('#scriptToggle');
-      const plate2 = (await page.textContent('#card .street-plate')).trim();
-      const hasCyr = /[Ѐ-ӿ]/.test(plate2);
-      if (script === 'lat' && !hasCyr) fail(`${label}: switching to Cyrillic did not change the card`);
-      if (script === 'cyr' && hasCyr) fail(`${label}: switching to Latin left Cyrillic in the card`);
+      // The app is Latin-only: no Cyrillic letters may reach the visible UI
+      const CYRILLIC = /[Ѐ-ӿ]/;
+      const visible = await page.evaluate(() => document.body.innerText);
+      if (CYRILLIC.test(visible)) fail(`${label}: Cyrillic text in the UI near "${visible.match(/\S*[Ѐ-ӿ]\S*/)[0]}"`);
+      const plate2 = plate;
 
       // Search finds the selected street
       await page.click('#card .card-close');
