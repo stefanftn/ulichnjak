@@ -1,4 +1,35 @@
 {
+  "Q1010089": {
+    "label_sr": "Осогово",
+    "label_en": "Osogovo",
+    "description_sr": null,
+    "description_en": "mountain range",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Ruen IMG 4742.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D1%81%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE",
+    "fetched": "2026-11-28"
+  },
+  "Q1018639": {
+    "label_sr": "Таково",
+    "label_en": "Takovo",
+    "description_sr": "насеље у Србији у Горњем Милановацу, у Моравичком округу",
+    "description_en": "village in Serbia (Gornji Milanovac)",
+    "instance_of": [
+      "Q532",
+      "Q28822032"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "MuzejTakovo.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE",
+    "fetched": "2026-11-28"
+  },
   "Q1031": {
     "label_sr": "Франце Прешерен",
     "label_en": "France Prešeren",
@@ -14,6 +45,22 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B5_%D0%9F%D1%80%D0%B5%D1%88%D0%B5%D1%80%D0%B5%D0%BD",
     "fetched": "2026-11-28"
   },
+  "Q103251": {
+    "label_sr": "Македонија",
+    "label_en": "Macedonia",
+    "description_sr": "географска и историјска област",
+    "description_en": "geographical and historical region in southeastern Europe, today forming parts of the Republics of Greece, North Macedonia and Bulgaria",
+    "instance_of": [
+      "Q1620908",
+      "Q82794"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q1038203": {
     "label_sr": "Баваниште",
     "label_en": "Bavanište",
@@ -27,6 +74,21 @@
     "gender": null,
     "image": "Bavanište02.JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%B2%D0%B0%D0%BD%D0%B8%D1%88%D1%82%D0%B5",
+    "fetched": "2026-11-28"
+  },
+  "Q104259": {
+    "label_sr": "Милан Младеновић",
+    "label_en": "Milan Mladenović",
+    "description_sr": "српски музичар",
+    "description_en": "Serbian musician (1958–1994)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1958,
+    "died": 1994,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9C%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q10459578": {
@@ -57,6 +119,111 @@
     "gender": null,
     "image": "Starcevo orthodox church.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%87%D0%B5%D0%B2%D0%BE",
+    "fetched": "2026-11-28"
+  },
+  "Q10858587": {
+    "label_sr": "Синиша Станковић",
+    "label_en": "Siniša Stanković",
+    "description_sr": "српски биолог, професор и академик",
+    "description_en": "Serbian and Yugoslav biologist",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1892,
+    "died": 1974,
+    "gender": "m",
+    "image": "Siniša Stanković (1969).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B8%D1%88%D0%B0_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q109916601": {
+    "label_sr": "Љубица Хаџи Павловић",
+    "label_en": "Ljubica Hadži Pavlović",
+    "description_sr": "српска добротворка",
+    "description_en": "Serbian philanthropist (1878–1959)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1878,
+    "died": 1959,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%B8%D1%86%D0%B0_%D0%A5%D0%B0%D1%9F%D0%B8_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q109916693": {
+    "label_sr": "Бранко Ановић",
+    "label_en": "Branko Anović",
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1865,
+    "died": 1895,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%90%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q10992018": {
+    "label_sr": "Миладин Поповић",
+    "label_en": "Miladin Popović",
+    "description_sr": "комунистички револуционар, партизански командант и народни херој",
+    "description_en": "Yugoslav Partisan",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1910,
+    "died": 1945,
+    "gender": "m",
+    "image": "Miladin Popović 1985 Yugoslavia stamp.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q110136821": {
+    "label_sr": "Vladimir Stojšin",
+    "label_en": "Vladimir Stojšin",
+    "description_sr": "1935-1994; Владимир Стојшин; Стојшин, В.",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1935,
+    "died": 1994,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": null,
+    "fetched": "2026-11-28"
+  },
+  "Q11120867": {
+    "label_sr": "Младен Марков",
+    "label_en": "Mladen Markov",
+    "description_sr": "српски књижевник.",
+    "description_en": "Serbian writer (1934-2015)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1934,
+    "died": 2015,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2",
+    "fetched": "2026-11-28"
+  },
+  "Q11158833": {
+    "label_sr": "Рифат Бурџевић",
+    "label_en": null,
+    "description_sr": "Народни херој",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1913,
+    "died": 1942,
+    "gender": "m",
+    "image": "Nh burdzevic rifat.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B8%D1%84%D0%B0%D1%82_%D0%91%D1%83%D1%80%D1%9F%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q11194": {
@@ -109,6 +276,37 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D1%98%D0%B8%D0%BD_%D0%9C%D0%B8%D1%88%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q116285": {
+    "label_sr": "Фрушка гора",
+    "label_en": "Fruška gora",
+    "description_sr": "планина у Србији",
+    "description_en": "mountain located mostly in Serbia",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Odmaraliste Zmajevac na FG.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D1%83%D1%88%D0%BA%D0%B0_%D0%B3%D0%BE%D1%80%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q1190788": {
+    "label_sr": "Банатско Ново Село",
+    "label_en": "Banatsko Novo Selo",
+    "description_sr": "насеље у Панчеву, Јужнобанатски округ, Србија",
+    "description_en": "village in City of Pančevo (Serbia)",
+    "instance_of": [
+      "Q532",
+      "Q28822032"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Banatsko Novo Selo, Romanian Orthodox church.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%B0%D1%82%D1%81%D0%BA%D0%BE_%D0%9D%D0%BE%D0%B2%D0%BE_%D0%A1%D0%B5%D0%BB%D0%BE",
+    "fetched": "2026-11-28"
+  },
   "Q12004": {
     "label_sr": "храст",
     "label_en": "Quercus",
@@ -139,6 +337,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%80_(%D0%B4%D1%80%D0%B2%D0%BE)",
     "fetched": "2026-11-28"
   },
+  "Q1223508": {
+    "label_sr": "Охрид",
+    "label_en": "Ohrid",
+    "description_sr": "Охрид је насеље у Северној Македонији",
+    "description_en": "town and seat of Ohrid Municipality, North Macedonia",
+    "instance_of": [
+      "Q515"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Ohrid from Samuel's Fortress 2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D1%85%D1%80%D0%B8%D0%B4",
+    "fetched": "2026-11-28"
+  },
   "Q122679": {
     "label_sr": "рузмарин",
     "label_en": "Rosmarinus officinalis",
@@ -152,6 +365,21 @@
     "gender": null,
     "image": "Rosemary bush.jpg",
     "wikipedia_sr": null,
+    "fetched": "2026-11-28"
+  },
+  "Q12277501": {
+    "label_sr": "Грделичка клисура",
+    "label_en": "Grdelička klisura",
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q150784"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Oraovica kod Grdelice.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D1%80%D0%B4%D0%B5%D0%BB%D0%B8%D1%87%D0%BA%D0%B0_%D0%BA%D0%BB%D0%B8%D1%81%D1%83%D1%80%D0%B0",
     "fetched": "2026-11-28"
   },
   "Q1231": {
@@ -186,6 +414,26 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%83%D1%81%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE",
     "fetched": "2026-11-28"
   },
+  "Q12544": {
+    "label_sr": "Византијско царство",
+    "label_en": "Byzantine Empire",
+    "description_sr": "хеленизовано Римско царство из доба позне антике и средњег века",
+    "description_en": "Roman Empire during Late Antiquity and the Middle Ages",
+    "instance_of": [
+      "Q48349",
+      "Q3024240",
+      "Q11514315",
+      "Q392160",
+      "Q56061",
+      "Q11042"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%B0%D0%BD%D1%82%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q1255113": {
     "label_sr": "Светозар Милетић",
     "label_en": "Svetozar Miletić",
@@ -201,6 +449,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q1258696": {
+    "label_sr": "Букуља",
+    "label_en": "Bukulja",
+    "description_sr": null,
+    "description_en": "mountain",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Arandjelovac from Bukulja.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%83%D0%BA%D1%83%D1%99%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q1259535": {
     "label_sr": "Илија Гарашанин",
     "label_en": "Ilija Garašanin",
@@ -214,6 +477,51 @@
     "gender": "m",
     "image": "Ilija Garašanin.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%BB%D0%B8%D1%98%D0%B0_%D0%93%D0%B0%D1%80%D0%B0%D1%88%D0%B0%D0%BD%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q1262144": {
+    "label_sr": "Васо Пелагић",
+    "label_en": "Vasa Pelagić",
+    "description_sr": "српски социјалиста, просветни радник и народни лекар",
+    "description_en": "Bosnian Serb writer, physician, educator, clergyman, nationalist",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1838,
+    "died": 1899,
+    "gender": "m",
+    "image": "Vasa Pelagic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%9F%D0%B5%D0%BB%D0%B0%D0%B3%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1262377": {
+    "label_sr": "Солунски фронт",
+    "label_en": "Macedonian Front",
+    "description_sr": "фронт у Првом светском рату",
+    "description_en": "part of the Balkans Theatre of WWI",
+    "instance_of": [
+      "Q842332"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Panoramic view of the entrenched Allied encampment at Salonika.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D1%83%D0%BD%D1%81%D0%BA%D0%B8_%D1%84%D1%80%D0%BE%D0%BD%D1%82",
+    "fetched": "2026-11-28"
+  },
+  "Q12637232": {
+    "label_sr": "Момчило Попадић",
+    "label_en": "Momcilo Popadić",
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1947,
+    "died": 1990,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BC%D1%87%D0%B8%D0%BB%D0%BE_%D0%9F%D0%BE%D0%BF%D0%B0%D0%B4%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q1264703": {
@@ -244,6 +552,21 @@
     "gender": null,
     "image": "Mileseva crkva i zvonik juzna strana.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%9C%D0%B8%D0%BB%D0%B5%D1%88%D0%B5%D0%B2%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q1266471": {
+    "label_sr": "Копаоник",
+    "label_en": "Kopaonik",
+    "description_sr": "планински масив у Србији",
+    "description_en": "mountain range in Serbia",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Kopaonik zimski pejzaž.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BF%D0%B0%D0%BE%D0%BD%D0%B8%D0%BA",
     "fetched": "2026-11-28"
   },
   "Q1269140": {
@@ -291,6 +614,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE_%D0%92%D1%83%D0%BA%D0%BE%D1%82%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q12745243": {
+    "label_sr": "Feliks Mileker",
+    "label_en": "Felix Milleker",
+    "description_sr": "srpski učitelj, kustos, istraživač i publicista",
+    "description_en": "historiographer, archeologist (1858-1942)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1858,
+    "died": 1942,
+    "gender": "m",
+    "image": "Felix Milleker.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/Feliks_Mileker",
+    "fetched": "2026-11-28"
+  },
   "Q12747717": {
     "label_sr": "Јован Гавриловић",
     "label_en": "Jovan Gavrilović",
@@ -304,6 +642,67 @@
     "gender": "m",
     "image": "Јован Гавриловић.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q12747732": {
+    "label_sr": "Јован Ердељановић",
+    "label_en": "Jovan Erdeljanović",
+    "description_sr": "српски етнолог и академик",
+    "description_en": "Serbian ethnologist (1874-1944)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1874,
+    "died": 1944,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%95%D1%80%D0%B4%D0%B5%D1%99%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q12748620": {
+    "label_sr": "Аћим Чумић",
+    "label_en": "Aćim Čumić",
+    "description_sr": "српски политичар, професор права и судија.",
+    "description_en": "Serbian politician",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1836,
+    "died": 1901,
+    "gender": "m",
+    "image": "Aćim Čumić.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D1%9B%D0%B8%D0%BC_%D0%A7%D1%83%D0%BC%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q12749349": {
+    "label_sr": "Браца Петров",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1921,
+    "died": 1942,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%86%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2",
+    "fetched": "2026-11-28"
+  },
+  "Q12750730": {
+    "label_sr": "Девет Југовића",
+    "label_en": "Jugović brothers",
+    "description_sr": "митски јунаци српских епских песама преткосовског и косовског циклуса",
+    "description_en": "Serbian mythological characters",
+    "instance_of": [
+      "Q141237060",
+      "Q20830276"
+    ],
+    "born": null,
+    "died": null,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D0%B5%D1%82_%D0%88%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0",
     "fetched": "2026-11-28"
   },
   "Q12750769": {
@@ -321,6 +720,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D0%B5%D0%BB%D1%84%D0%B0_%D0%98%D0%B2%D0%B0%D0%BD%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q12756494": {
+    "label_sr": "Олга Петров",
+    "label_en": "Olga Petrov",
+    "description_sr": null,
+    "description_en": "Yugoslav teacher and resistance fighter",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1920,
+    "died": 1942,
+    "gender": "z",
+    "image": "Pancevo-Olga Petrov bust.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B3%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2",
+    "fetched": "2026-11-28"
+  },
   "Q12757177": {
     "label_sr": "Петар Арачић",
     "label_en": null,
@@ -334,6 +748,64 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%90%D1%80%D0%B0%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q12757918": {
+    "label_sr": "Пролетерске бригаде",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B5_%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B5",
+    "fetched": "2026-11-28"
+  },
+  "Q12758672": {
+    "label_sr": "Светозар Марковић Тоза",
+    "label_en": "Svetozar Marković Toza",
+    "description_sr": "комунистички револуционар",
+    "description_en": "People's Hero of Yugoslavia",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1913,
+    "died": 1943,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A2%D0%BE%D0%B7%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q12759671": {
+    "label_sr": "Стеван Јовановић Стевица",
+    "label_en": "Stevan Jovanović",
+    "description_sr": "Југословенски народни херој",
+    "description_en": "Yugoslav national hero",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1916,
+    "died": 1941,
+    "gender": "m",
+    "image": "Stevica Jovanović bust in Pančevo.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D1%82%D0%B5%D0%B2%D0%B8%D1%86%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q1276512": {
+    "label_sr": "Стојан Новаковић",
+    "label_en": "Stojan Novaković",
+    "description_sr": "српски државник, дипломата, историчар, критичар, књижевник и академик",
+    "description_en": "Serbian politician and historian (1842–1915)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1842,
+    "died": 1915,
+    "gender": "m",
+    "image": "Stojan Novaković with signature.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD_%D0%9D%D0%BE%D0%B2%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q127849": {
@@ -381,6 +853,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%94%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q1280534": {
+    "label_sr": "Иван Милутиновић",
+    "label_en": "Ivan Milutinović",
+    "description_sr": "комунистички револуционар, партизански руковдилац и народни херој",
+    "description_en": "military officer and revolutionary",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1901,
+    "died": 1944,
+    "gender": "m",
+    "image": "Ivan Milutinović (1942).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1280568": {
+    "label_sr": "Арсеније III Црнојевић",
+    "label_en": "Arsenije III Čarnojević",
+    "description_sr": "архиепископ пећки и патријарх српски и светитељ",
+    "description_en": "Serbian archbishops (1633-1706)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1633,
+    "died": 1706,
+    "gender": "m",
+    "image": "Arsenije III.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D1%98%D0%B0%D1%80%D1%85_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D1%98%D0%B5_III",
+    "fetched": "2026-11-28"
+  },
   "Q1282857": {
     "label_sr": "Иларион Руварац",
     "label_en": "Ilarion Ruvarac",
@@ -394,6 +896,36 @@
     "gender": "m",
     "image": "IlarionRuvarac.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D0%BC%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%82_%D0%98%D0%BB%D0%B0%D1%80%D0%B8%D0%BE%D0%BD_(%D0%A0%D1%83%D0%B2%D0%B0%D1%80%D0%B0%D1%86)",
+    "fetched": "2026-11-28"
+  },
+  "Q1283823": {
+    "label_sr": "Манастир Жича",
+    "label_en": "Žiča",
+    "description_sr": "објекат и непокретно културно добро у Рашком управном округу, Србија",
+    "description_en": "monastery in Serbia",
+    "instance_of": [
+      "Q44613"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Manastir Žiča, Srbija, 045.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%96%D0%B8%D1%87%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q1284260": {
+    "label_sr": "Стеван Христић",
+    "label_en": "Stevan Hristić",
+    "description_sr": "српски композитор, диригент, педагог и музички писац",
+    "description_en": "Serbian composer (1885-1958)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1885,
+    "died": 1958,
+    "gender": "m",
+    "image": "Stevan Hristić 2009 Serbian stamp.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q1285173": {
@@ -411,6 +943,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q1286870": {
+    "label_sr": null,
+    "label_en": "Edmund Steinacker",
+    "description_sr": null,
+    "description_en": "Hungarian politician (1838-1929)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1838,
+    "died": 1929,
+    "gender": "m",
+    "image": "Edmund-Steinacker.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-11-28"
+  },
   "Q1287180": {
     "label_sr": "Јован Стерија Поповић",
     "label_en": "Jovan Sterija Popović",
@@ -424,6 +971,52 @@
     "gender": "m",
     "image": "Sterija.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1287695": {
+    "label_sr": "Војислав Илић",
+    "label_en": "Vojislav Ilić",
+    "description_sr": "српски песник",
+    "description_en": "Serbian poet (1860–1894)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1860,
+    "died": 1894,
+    "gender": "m",
+    "image": "Војислав Илић2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1288074": {
+    "label_sr": "Кајмакчалан",
+    "label_en": "Kajmakčalan",
+    "description_sr": null,
+    "description_en": "Mountain in Greece and North Macedonia",
+    "instance_of": [
+      "Q207326",
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Sv. Petar na Kajmakčalan.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%98%D0%BC%D0%B0%D0%BA%D1%87%D0%B0%D0%BB%D0%B0%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q1288093": {
+    "label_sr": "Милан Ракић",
+    "label_en": "Milan Rakić",
+    "description_sr": "српски књижевник, песник и дипломата",
+    "description_en": "Serbian poet (1876-1938)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1876,
+    "died": 1938,
+    "gender": "m",
+    "image": "Milan Rakić.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%A0%D0%B0%D0%BA%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q129259": {
@@ -441,6 +1034,21 @@
     "gender": null,
     "image": "Niš collage.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D1%88",
+    "fetched": "2026-11-28"
+  },
+  "Q1295432": {
+    "label_sr": "Пера Сегединац",
+    "label_en": "Pera Segedinac",
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1655,
+    "died": 1736,
+    "gender": "m",
+    "image": "Pera Segedinac alias Peró - portrait.png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B0_%D0%A1%D0%B5%D0%B3%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0%D1%86",
     "fetched": "2026-11-28"
   },
   "Q1309492": {
@@ -504,6 +1112,22 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A1%D0%B0%D0%B2%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q13924": {
+    "label_sr": "Јадранско море",
+    "label_en": "Adriatic Sea",
+    "description_sr": "водена површина која раздваја Балканско и Апенинско полуострво",
+    "description_en": "body of water between the Italian Peninsula and the Balkan Peninsula",
+    "instance_of": [
+      "Q165",
+      "Q166620"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Adriatic Sea 2003.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%B4%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%BE_%D0%BC%D0%BE%D1%80%D0%B5",
+    "fetched": "2026-11-28"
+  },
   "Q1399070": {
     "label_sr": "Вратко Немањић",
     "label_en": "Vratko Nemanjić",
@@ -519,6 +1143,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D1%83%D0%B3_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD",
     "fetched": "2026-11-28"
   },
+  "Q142093894": {
+    "label_sr": "Мара Мандић",
+    "label_en": "Mara Mandić",
+    "description_sr": "бивша учитељица и активисткиња из Панчева",
+    "description_en": "former teacher and activist from Pančevo",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": null,
+    "died": 1942,
+    "gender": "z",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B0_%D0%9C%D0%B0%D0%BD%D0%B4%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q142894": {
     "label_sr": "Лика",
     "label_en": "Lika",
@@ -532,6 +1171,36 @@
     "gender": null,
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BA%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q143042": {
+    "label_sr": "Манастир Студеница",
+    "label_en": "Studenica monastery",
+    "description_sr": "објекат и непокретно културно добро у Рашком управном округу, Србија",
+    "description_en": "Serbian Church historic UNESCO site in Kraljevo, Serbia",
+    "instance_of": [
+      "Q44613"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Monastir Studenica I.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B8%D1%86%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q143817": {
+    "label_sr": "Ђорђе Поповић",
+    "label_en": "Djordje Popovic",
+    "description_sr": "српски новинар и књижевник",
+    "description_en": "Serbian writer and diplomat (1832–1914)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1832,
+    "died": 1914,
+    "gender": "m",
+    "image": "Ђорђе Поповић.png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B_%D0%94%D0%B0%D0%BD%D0%B8%D1%87%D0%B0%D1%80",
     "fetched": "2026-11-28"
   },
   "Q14383": {
@@ -564,6 +1233,96 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9A%D0%BE%D0%B2%D0%B0%D1%87%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q14702636": {
+    "label_sr": "Слободан Пенезић Крцун",
+    "label_en": "Slobodan Penezić",
+    "description_sr": "комунистички револуционар, партизан, политичар и народни херој",
+    "description_en": "Yugoslavian communist politician",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1918,
+    "died": 1964,
+    "gender": "m",
+    "image": "Stevan Kragujevic, Slobodan Penezic Krcun.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0%D0%BD_%D0%9F%D0%B5%D0%BD%D0%B5%D0%B7%D0%B8%D1%9B_%D0%9A%D1%80%D1%86%D1%83%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q14763580": {
+    "label_sr": "Милан Ћурчин",
+    "label_en": "Milan Ćurčin",
+    "description_sr": "српски песник, књижевни критичар, публициста и преводилац",
+    "description_en": "Serbian writer (1880-1960)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1880,
+    "died": 1960,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%8B%D1%83%D1%80%D1%87%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q150782": {
+    "label_sr": "Елизабета Баварска",
+    "label_en": "Empress Elisabeth of Austria",
+    "description_sr": "царица Аустрије, супруга Франца Јозефа од 1854. до 1898.",
+    "description_en": "Empress of Austria and Queen of Hungary from 1854 to 1898 (1837–1898)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1837,
+    "died": 1898,
+    "gender": "z",
+    "image": "Isabel da Áustria 1867.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%95%D0%BB%D0%B8%D0%B7%D0%B0%D0%B1%D0%B5%D1%82%D0%B0_%D0%91%D0%B0%D0%B2%D0%B0%D1%80%D1%81%D0%BA%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q15240326": {
+    "label_sr": "Иван Косанчић",
+    "label_en": "Ivan Kosančić",
+    "description_sr": null,
+    "description_en": "Serbian knight",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": null,
+    "died": 1389,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%9A%D0%BE%D1%81%D0%B0%D0%BD%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q152428": {
+    "label_sr": "Еуген Савојски",
+    "label_en": "Eugene of Savoy",
+    "description_sr": null,
+    "description_en": "prince of the house of Savoy, then commander in chief of the armies of the Holy Roman Empire (1663-1736)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1663,
+    "died": 1736,
+    "gender": "m",
+    "image": "Godfrey Kneller Eugen von Savoyen 1712.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%95%D1%83%D0%B3%D0%B5%D0%BD_%D0%A1%D0%B0%D0%B2%D0%BE%D1%98%D1%81%D0%BA%D0%B8",
+    "fetched": "2026-11-28"
+  },
+  "Q155074": {
+    "label_sr": "Георги Димитров",
+    "label_en": "Georgi Dimitrov",
+    "description_sr": null,
+    "description_en": "Bulgarian politician (1882–1949)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1882,
+    "died": 1949,
+    "gender": "m",
+    "image": "Georgi Dimitrow.png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2",
+    "fetched": "2026-11-28"
+  },
   "Q1561024": {
     "label_sr": "Јанко Чмелик",
     "label_en": "Janko Čmelik",
@@ -577,6 +1336,111 @@
     "gender": "m",
     "image": "Spomenik Janku Čmeliku u Staroj Pazovi.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A7%D0%BC%D0%B5%D0%BB%D0%B8%D0%BA",
+    "fetched": "2026-11-28"
+  },
+  "Q1564150": {
+    "label_sr": "Радоје Дакић",
+    "label_en": "Radoje Dakić",
+    "description_sr": "комунистички револуционар",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1911,
+    "died": 1946,
+    "gender": "m",
+    "image": "Radoje Dakić.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%94%D0%B0%D0%BA%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1564410": {
+    "label_sr": "Стражилово",
+    "label_en": "Stražilovo",
+    "description_sr": null,
+    "description_en": "mountain",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Stražilovo.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%B6%D0%B8%D0%BB%D0%BE%D0%B2%D0%BE",
+    "fetched": "2026-11-28"
+  },
+  "Q1564741": {
+    "label_sr": "Јован Бијелић",
+    "label_en": "Jovan Bijelić",
+    "description_sr": "српски сликар и академик",
+    "description_en": "Serbian painter (1884-1964)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1884,
+    "died": 1964,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%91%D0%B8%D1%98%D0%B5%D0%BB%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1567647": {
+    "label_sr": "Хаџи Продан Глигоријевић",
+    "label_en": "Hadži-Prodan Gligorijević",
+    "description_sr": "српски војвода",
+    "description_en": "Serbian military commander",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1760,
+    "died": 1825,
+    "gender": "m",
+    "image": "Hadži-Prodan vojvoda.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B0%D1%9F%D0%B8_%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%BD_%D0%93%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1567721": {
+    "label_sr": "Милан Кашанин",
+    "label_en": "Milan Kašanin",
+    "description_sr": "српски историчар уметности, ликовни критичар, књижевник, историчар књижевности и културни радник",
+    "description_en": "Serbian art historian, art critic, curator and writer (1895–1981)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1895,
+    "died": 1981,
+    "gender": "m",
+    "image": "Kašanin-ispred-Muzeja-Istorije-Umetnosti-u-Beču.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9A%D0%B0%D1%88%D0%B0%D0%BD%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q157131": {
+    "label_sr": "Зоран Ђинђић",
+    "label_en": "Zoran Đinđić",
+    "description_sr": "српски политичар и филозоф",
+    "description_en": "Serbian politician (1952−2003)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1952,
+    "died": 2003,
+    "gender": "m",
+    "image": "Zoran Djindjic, 2002.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%97%D0%BE%D1%80%D0%B0%D0%BD_%D0%82%D0%B8%D0%BD%D1%92%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q157204": {
+    "label_sr": "Милорад Павић",
+    "label_en": "Milorad Pavić",
+    "description_sr": "српски књижевник професор универзитета",
+    "description_en": "Serbian writer (1929–2009)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1929,
+    "died": 2009,
+    "gender": "m",
+    "image": "Milorad Pavic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9F%D0%B0%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q157417": {
@@ -609,6 +1473,19 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%A6%D0%B0%D0%BD%D0%BA%D0%B0%D1%80",
     "fetched": "2026-11-28"
   },
+  "Q16082959": {
+    "label_sr": "Горњачка клисура",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%9A%D0%B0%D1%87%D0%BA%D0%B0_%D0%BA%D0%BB%D0%B8%D1%81%D1%83%D1%80%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q16083608": {
     "label_sr": "Димитрије Топаловић Мита",
     "label_en": "Dimitrije Topalović Mita",
@@ -624,6 +1501,66 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%B0_%D0%A2%D0%BE%D0%BF%D0%B0%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q16083960": {
+    "label_sr": "Милан Бутозан",
+    "label_en": "Milan Butozan",
+    "description_sr": "српски сликар",
+    "description_en": "Serbian artist (1905-1943)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1905,
+    "died": 1943,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%91%D1%83%D1%82%D0%BE%D0%B7%D0%B0%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q16085440": {
+    "label_sr": "Никола Ђурковић",
+    "label_en": "Nikola Djurkovic",
+    "description_sr": null,
+    "description_en": "Serbian musician (1812-1876)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1812,
+    "died": 1876,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%82%D1%83%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%B0%D1%80)",
+    "fetched": "2026-11-28"
+  },
+  "Q16087399": {
+    "label_sr": "Стојан Трумић",
+    "label_en": "Stojan Trumić",
+    "description_sr": "српски сликар и педагог",
+    "description_en": "Serbian painter",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1912,
+    "died": 1983,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD_%D0%A2%D1%80%D1%83%D0%BC%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q16088570": {
+    "label_sr": "Бранко Савић",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1959,
+    "died": null,
+    "gender": "m",
+    "image": "BendMetro2017.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A1%D0%B0%D0%B2%D0%B8%D1%9B_(%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%B0%D1%80)",
+    "fetched": "2026-11-28"
+  },
   "Q16098412": {
     "label_sr": "Владимир Алексић",
     "label_en": "Vladimir Aleksić",
@@ -637,6 +1574,21 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q163177": {
+    "label_sr": "Мајевица",
+    "label_en": "Majevica",
+    "description_sr": "планински ланац у РС, БиХ",
+    "description_en": "mountain range in Bosnia and Herzegovina",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Majevica panorama.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%98%D0%B5%D0%B2%D0%B8%D1%86%D0%B0",
     "fetched": "2026-11-28"
   },
   "Q1653": {
@@ -655,6 +1607,51 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D0%BD%D0%B0%D0%B2",
     "fetched": "2026-11-28"
   },
+  "Q166852": {
+    "label_sr": "Семберија",
+    "label_en": "Semberija",
+    "description_sr": null,
+    "description_en": "landform",
+    "instance_of": [
+      "Q271669"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Semberijaaa.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B1%D0%B5%D1%80%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q1684066": {
+    "label_sr": "Јастребац",
+    "label_en": "Jastrebac",
+    "description_sr": "планина у централној Србији",
+    "description_en": "mountain in central Serbia",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Jastrebac iz Toplice1.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B0%D1%86",
+    "fetched": "2026-11-28"
+  },
+  "Q170143": {
+    "label_sr": "Банат",
+    "label_en": "Banat",
+    "description_sr": "географски и историјски регион у централној и источној Европи",
+    "description_en": "geographical and historical region in Central and Eastern Europe",
+    "instance_of": [
+      "Q1620908"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Two bikers leaving Gernik.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%B0%D1%82",
+    "fetched": "2026-11-28"
+  },
   "Q170287": {
     "label_sr": "Subotica",
     "label_en": "Subotica",
@@ -669,6 +1666,66 @@
     "gender": null,
     "image": "Суботица.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%83%D0%B1%D0%BE%D1%82%D0%B8%D1%86%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q1782745": {
+    "label_sr": "Константин Филозоф",
+    "label_en": "Constantine of Kostenets",
+    "description_sr": null,
+    "description_en": "Bulgarian writer",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1380,
+    "died": 1431,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84",
+    "fetched": "2026-11-28"
+  },
+  "Q1784321": {
+    "label_sr": "Кордун",
+    "label_en": "Kordun",
+    "description_sr": "област у данашњој средишњој Хрватској",
+    "description_en": "region of Croatia",
+    "instance_of": [
+      "Q82794"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B4%D1%83%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q1785758": {
+    "label_sr": "Козара",
+    "label_en": "Kozara",
+    "description_sr": "планински масив у Босни и Херцеговини",
+    "description_en": "mountain range in Bosnia and Herzegovina",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "KozarackiKamen.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B7%D0%B0%D1%80%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q181333": {
+    "label_sr": "Ференц II Ракоци",
+    "label_en": "Francis II Rákóczi",
+    "description_sr": "мађарски феудалац, трансилванијски војвода",
+    "description_en": "leader of the Hungarian uprising against the Habsburgs in 1703–1711",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1676,
+    "died": 1735,
+    "gender": "m",
+    "image": "II. Rákóczi Ferenc Mányoki.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B5%D0%BD%D1%86_II_%D0%A0%D0%B0%D0%BA%D0%BE%D1%86%D0%B8",
     "fetched": "2026-11-28"
   },
   "Q18674982": {
@@ -776,6 +1833,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%97%D0%B5%D1%82%D0%B0_(%D1%80%D0%B5%D0%BA%D0%B0)",
     "fetched": "2026-11-28"
   },
+  "Q2008252": {
+    "label_sr": null,
+    "label_en": "Pelister",
+    "description_sr": null,
+    "description_en": "mountain in Macedonia",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Mount Pelister MK.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-11-28"
+  },
+  "Q2026996": {
+    "label_sr": "Опленац",
+    "label_en": "Oplenac",
+    "description_sr": null,
+    "description_en": "mountain in Serbia",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "МПС22 park Oplenac 5.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BF%D0%BB%D0%B5%D0%BD%D0%B0%D1%86",
+    "fetched": "2026-11-28"
+  },
   "Q202815": {
     "label_sr": "Вук Стефановић Караџић",
     "label_en": "Vuk Karadžić",
@@ -789,6 +1876,21 @@
     "gender": "m",
     "image": "VukKaradzic.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%BA_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%9A%D0%B0%D1%80%D0%B0%D1%9F%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q204392": {
+    "label_sr": "Преспанско језеро",
+    "label_en": "Lake Prespa",
+    "description_sr": null,
+    "description_en": "lakes in Southeastern Europe",
+    "instance_of": [
+      "Q23397"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Lake Prespa Albania.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%BE_%D1%98%D0%B5%D0%B7%D0%B5%D1%80%D0%BE",
     "fetched": "2026-11-28"
   },
   "Q204472": {
@@ -806,6 +1908,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%B0%D1%86",
     "fetched": "2026-11-28"
   },
+  "Q205432": {
+    "label_sr": "Pančevo",
+    "label_en": "Pančevo",
+    "description_sr": "grad u Srbiji",
+    "description_en": "city in Serbia",
+    "instance_of": [
+      "Q37800986"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Pančevo katolička crkva pogled od Tamiša.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%87%D0%B5%D0%B2%D0%BE",
+    "fetched": "2026-11-28"
+  },
   "Q206317": {
     "label_sr": "Kraljevo",
     "label_en": "Kraljevo",
@@ -821,6 +1938,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%99%D0%B5%D0%B2%D0%BE",
     "fetched": "2026-11-28"
   },
+  "Q2065016": {
+    "label_sr": "Топчидер",
+    "label_en": "Topčider",
+    "description_sr": "насеље и парк у општини Савски венац, град Београд",
+    "description_en": "urban neighbourhood in Savski Venac, Belgrade, Serbia",
+    "instance_of": [
+      "Q123705"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Topcider2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D1%87%D0%B8%D0%B4%D0%B5%D1%80",
+    "fetched": "2026-11-28"
+  },
+  "Q207143": {
+    "label_sr": "Златибор",
+    "label_en": "Zlatibor",
+    "description_sr": "планина и парк природе на западу Србије",
+    "description_en": "mountain region situated in the western part of Serbia",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Pejzaz10.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%97%D0%BB%D0%B0%D1%82%D0%B8%D0%B1%D0%BE%D1%80",
+    "fetched": "2026-11-28"
+  },
   "Q207303": {
     "label_sr": "Стефан Душан",
     "label_en": "Stefan Dušan",
@@ -834,6 +1981,36 @@
     "gender": "m",
     "image": "Car Dušan, Manastir Lesnovo, XIV vek.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_%D0%94%D1%83%D1%88%D0%B0%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q207376": {
+    "label_sr": "Ђердапска клисура",
+    "label_en": "Iron Gate",
+    "description_sr": null,
+    "description_en": "gorge on the river Danube in Romania",
+    "instance_of": [
+      "Q39816"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Eisernes Tor Staudamm.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BF%D1%81%D0%BA%D0%B0_%D0%BA%D0%BB%D0%B8%D1%81%D1%83%D1%80%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q207384": {
+    "label_sr": "Александар I Карађорђевић",
+    "label_en": "Alexander I of Yugoslavia",
+    "description_sr": "српски и југословенски владар",
+    "description_en": "Prince regent of Kingdom of Serbia and later King of Yugoslavia 1921–34",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1888,
+    "died": 1934,
+    "gender": "m",
+    "image": "Propriété d' Albert Kahn , Boulogne , France S .A .R Alexandre , Prince Régent du Royaume des Serbes , Croates et Slovènes.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B0%D1%80_I_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q207468": {
@@ -881,6 +2058,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D1%80%D1%88%D0%B0%D1%86",
     "fetched": "2026-11-28"
   },
+  "Q210300": {
+    "label_sr": "Бачка",
+    "label_en": "Bačka",
+    "description_sr": null,
+    "description_en": "geographical and historical area within the Pannonian Plain",
+    "instance_of": [
+      "Q1620908"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D1%87%D0%BA%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q211328": {
     "label_sr": "Велика Морава",
     "label_en": "Great Morava",
@@ -911,6 +2103,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_I_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q2140169": {
+    "label_sr": "Власинско језеро",
+    "label_en": "Vlasina Lake",
+    "description_sr": null,
+    "description_en": "semi-artificial lake in Serbia",
+    "instance_of": [
+      "Q131681"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Lake Vlasina, Serbia,.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D0%B8%D0%BD%D1%81%D0%BA%D0%BE_%D1%98%D0%B5%D0%B7%D0%B5%D1%80%D0%BE",
+    "fetched": "2026-11-28"
+  },
   "Q216003": {
     "label_sr": "Ђорђе Вајферт",
     "label_en": "Đorđe Vajfert",
@@ -926,6 +2133,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%92%D0%B0%D1%98%D1%84%D0%B5%D1%80%D1%82",
     "fetched": "2026-11-28"
   },
+  "Q223275": {
+    "label_sr": "Велебит",
+    "label_en": "Velebit",
+    "description_sr": "планина у Хрватској",
+    "description_en": "mountain range in Croatia",
+    "instance_of": [
+      "Q46831"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Kuk Stapina Velebit.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B5%D0%B1%D0%B8%D1%82",
+    "fetched": "2026-11-28"
+  },
   "Q225840": {
     "label_sr": "Урош Предић",
     "label_en": "Uroš Predić",
@@ -939,6 +2161,36 @@
     "gender": "m",
     "image": "UrosPredic.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A3%D1%80%D0%BE%D1%88_%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q2338801": {
+    "label_sr": "Мачва",
+    "label_en": "Mačva",
+    "description_sr": "Географска регија Србије - простире се у централној Србији и Војводини",
+    "description_en": "geographical and historical region of Serbia",
+    "instance_of": [
+      "Q82794"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%87%D0%B2%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q234002": {
+    "label_sr": "Марија Валерија од Аустрије",
+    "label_en": "Archduchess Marie Valerie of Austria",
+    "description_sr": null,
+    "description_en": "Austrian archduchess (1868-1924)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1868,
+    "died": 1924,
+    "gender": "z",
+    "image": "Maria Valeria austria 1890.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8%D1%98%D0%B0_%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%BE%D0%B4_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%98%D0%B5",
     "fetched": "2026-11-28"
   },
   "Q23564": {
@@ -991,6 +2243,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B7%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q25459631": {
+    "label_sr": "Миховил Михаљевић",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1770,
+    "died": 1845,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%BE%D0%B2%D0%B8%D0%BB_%D0%9C%D0%B8%D1%85%D0%B0%D1%99%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q25468965": {
     "label_sr": "Јован Павловић",
     "label_en": "Jovan Pavlovicv",
@@ -1019,6 +2286,111 @@
     "gender": "m",
     "image": "PajaJovanovic.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D1%98%D0%B0_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q261430": {
+    "label_sr": "Шумадија",
+    "label_en": "Šumadija",
+    "description_sr": "географски регион у Србији",
+    "description_en": "geographic region of Serbia",
+    "instance_of": [
+      "Q82794"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Rudnik-javor.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A8%D1%83%D0%BC%D0%B0%D0%B4%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q264453": {
+    "label_sr": "Надежда Петровић",
+    "label_en": "Nadežda Petrović",
+    "description_sr": "српска сликарка и фотографкиња",
+    "description_en": "Serbian artist (1873-1915)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1873,
+    "died": 1915,
+    "gender": "z",
+    "image": "Nadezda Petrovic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q2667903": {
+    "label_sr": "Јован Рајић",
+    "label_en": "Jovan Rajić",
+    "description_sr": "српски историчар и калуђер",
+    "description_en": "Serbian theologian, writer, historian (1726–1801)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1726,
+    "died": 1801,
+    "gender": "m",
+    "image": "Jovan Rajic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D0%BC%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%82_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_(%D0%A0%D0%B0%D1%98%D0%B8%D1%9B)",
+    "fetched": "2026-11-28"
+  },
+  "Q267773": {
+    "label_sr": "Јелена Анжујска",
+    "label_en": "Helen of Anjou",
+    "description_sr": "српска краљица",
+    "description_en": "Serbian queen",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1237,
+    "died": 1314,
+    "gender": "z",
+    "image": "Краљица Јелена у дворцу Брњацима (Јелена Анжујска, око 1225 - 1314).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0_%D0%90%D0%BD%D0%B6%D1%83%D1%98%D1%81%D0%BA%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q272110": {
+    "label_sr": "Југословенска народна армија",
+    "label_en": "Yugoslav People's Army",
+    "description_sr": "Оружана сила Социјалистичке Федеративне Републике Југославије",
+    "description_en": "1945-1992 combined military forces of Yugoslavia",
+    "instance_of": [
+      "Q772547"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0_%D0%B0%D1%80%D0%BC%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q2745464": {
+    "label_sr": "Гргур Бранковић",
+    "label_en": "Grgur Branković",
+    "description_sr": null,
+    "description_en": "Serbian noble",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1415,
+    "died": 1459,
+    "gender": "m",
+    "image": "Grgur Branković, Esphigmenou charter (1429).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D1%80%D0%B3%D1%83%D1%80_%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q279397": {
+    "label_sr": "Иштван Сечењи",
+    "label_en": "István Széchenyi",
+    "description_sr": null,
+    "description_en": "Hungarian nobleman, writer, politician and national revivalist (1791–1860)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1791,
+    "died": 1860,
+    "gender": "m",
+    "image": "István Széchenyi.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D1%88%D1%82%D0%B2%D0%B0%D0%BD_%D0%A1%D0%B5%D1%87%D0%B5%D1%9A%D0%B8",
     "fetched": "2026-11-28"
   },
   "Q2887763": {
@@ -1051,6 +2423,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%88_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q2983199": {
+    "label_sr": "Захарије Орфелин",
+    "label_en": "Zaharije Orfelin",
+    "description_sr": "српски полихостор",
+    "description_en": "Serbian writer and historian",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1726,
+    "died": 1785,
+    "gender": "m",
+    "image": "Zaharije Orfelin.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%B8%D1%98%D0%B5_%D0%9E%D1%80%D1%84%D0%B5%D0%BB%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q2985710": {
+    "label_sr": "Милан Коњовић",
+    "label_en": "Milan Konjović",
+    "description_sr": "српски сликар и академик",
+    "description_en": "Serbian artist (1898-1993)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1898,
+    "died": 1993,
+    "gender": "m",
+    "image": "Milan Konjović 1998 Yugoslavia stamp.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9A%D0%BE%D1%9A%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q298612": {
     "label_sr": "Стефан Немања",
     "label_en": "Stefan Nemanja",
@@ -1079,6 +2481,51 @@
     "gender": "m",
     "image": "Tanasko Rajić.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BD%D0%B0%D1%81%D0%BA%D0%BE_%D0%A0%D0%B0%D1%98%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q3048671": {
+    "label_sr": "Маљен",
+    "label_en": "Maljen",
+    "description_sr": "планина у Србији",
+    "description_en": "mountain in Serbia",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "View from the Crni Vrh.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%99%D0%B5%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q309355": {
+    "label_sr": "Kikinda",
+    "label_en": "Kikinda",
+    "description_sr": "grad u Srbiji",
+    "description_en": "city in Serbia",
+    "instance_of": [
+      "Q515"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Town hall, Kikinda, Serbia (2004).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BA%D0%B8%D0%BD%D0%B4%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q310197": {
+    "label_sr": "Лазар Хребељановић",
+    "label_en": "Lazar Hrebeljanović",
+    "description_sr": "српски средњовековни владар",
+    "description_en": "Medieval Serbian ruler",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1329,
+    "died": 1389,
+    "gender": "m",
+    "image": "Князь Лазарь Сербский.png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0%D1%80_%D0%A5%D1%80%D0%B5%D0%B1%D0%B5%D1%99%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q310757": {
@@ -1156,6 +2603,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%BD%D0%B8%D0%BA",
     "fetched": "2026-11-28"
   },
+  "Q313829": {
+    "label_sr": "Милан Обреновић",
+    "label_en": "Milan I Obrenović",
+    "description_sr": "кнез (1868—82) и први нововековни краљ Србије (1882—89)",
+    "description_en": "king of Serbia",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1854,
+    "died": 1901,
+    "gender": "m",
+    "image": "Exkönig Milan (Wiener Bilder 1901).png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q314075": {
     "label_sr": "Милош Обилић",
     "label_en": "Miloš Obilić",
@@ -1185,6 +2647,21 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%BB%D0%B8%D1%98%D0%B0_%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D0%B0%D0%B2%D1%99%D0%B5%D0%B2%D0%B8%D1%9B_%D0%9A%D0%BE%D0%BB%D0%B0%D1%80%D0%B0%D1%86",
+    "fetched": "2026-11-28"
+  },
+  "Q315136": {
+    "label_sr": "Бранислав Нушић",
+    "label_en": "Branislav Nušić",
+    "description_sr": "српски књижевник, новинар и дипломата",
+    "description_en": "Serbian writer",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1864,
+    "died": 1938,
+    "gender": "m",
+    "image": "Branislav Nušić (1904, cropped).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9D%D1%83%D1%88%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q315172": {
@@ -1232,6 +2709,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D1%99%D0%BA%D0%BE_%D0%92%D0%BB%D0%B0%D1%85%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q317588": {
+    "label_sr": "Иван Гундулић",
+    "label_en": "Ivan Gundulić",
+    "description_sr": "хрватски барокни песник",
+    "description_en": "Croatian baroque poet from the Republic of Ragusa",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1589,
+    "died": 1638,
+    "gender": "m",
+    "image": "De Gondola.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%8F%D0%B8%D0%B2%D0%BE_%D0%93%D1%83%D0%BD%D0%B4%D1%83%D0%BB%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q331432": {
     "label_sr": "рибар",
     "label_en": "fisher",
@@ -1246,6 +2738,36 @@
     "gender": null,
     "image": "2018-01-21 Beach fisherman, Praia de Manuel Lourenço, Albufeira.JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B1%D0%B0%D1%80",
+    "fetched": "2026-11-28"
+  },
+  "Q3316169": {
+    "label_sr": "Мироч",
+    "label_en": "Miroč",
+    "description_sr": "планина у источној Србији",
+    "description_en": "mountain in eastern Serbia",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Miroč.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%BE%D1%87",
+    "fetched": "2026-11-28"
+  },
+  "Q3334840": {
+    "label_sr": "Надела",
+    "label_en": "Nadela",
+    "description_sr": "систем канала и река у северном делу Србије",
+    "description_en": "river in Serbia",
+    "instance_of": [
+      "Q4022"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "RP15-Ivanovo-Dunavac.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0",
     "fetched": "2026-11-28"
   },
   "Q3377825": {
@@ -1263,6 +2785,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%B1%D0%BB%D0%B0%D0%BD",
     "fetched": "2026-11-28"
   },
+  "Q339501": {
+    "label_sr": "Вељко Петровић",
+    "label_en": "Veljko Petrović",
+    "description_sr": "српски књижевник и академик",
+    "description_en": "Serbian poet and writer (1884-1967)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1884,
+    "died": 1967,
+    "gender": "m",
+    "image": "Вељко Петровић.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D1%99%D0%BA%D0%BE_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)",
+    "fetched": "2026-11-28"
+  },
   "Q342124": {
     "label_sr": "Ђура Јакшић",
     "label_en": "Đura Jakšić",
@@ -1278,6 +2815,51 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q342145": {
+    "label_sr": "Ђуро Даничић",
+    "label_en": "Đuro Daničić",
+    "description_sr": "српски филолог, лексикограф и преводилац",
+    "description_en": "Serbian linguist (1825–1882)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1825,
+    "died": 1882,
+    "gender": "m",
+    "image": "Duro Danicic Mukarovsky.png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D0%B0_%D0%94%D0%B0%D0%BD%D0%B8%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q34296": {
+    "label_sr": "Вудро Вилсон",
+    "label_en": "Woodrow Wilson",
+    "description_sr": "28. председник САД (1913—21)",
+    "description_en": "28th President of the United States (1913–1921)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1856,
+    "died": 1924,
+    "gender": "m",
+    "image": "President Woodrow Wilson Harris & Ewing (3x4 cropped b).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%B4%D1%80%D0%BE_%D0%92%D0%B8%D0%BB%D1%81%D0%BE%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q346960": {
+    "label_sr": "Стефан Владислав",
+    "label_en": "Stephen Vladislav I of Serbia",
+    "description_sr": "краљ Србије (1234 —43. )",
+    "description_en": "King of Serbia",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1198,
+    "died": 1267,
+    "gender": "m",
+    "image": "Fresco of Stefan Vladislav, Mileševa, edited.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2",
+    "fetched": "2026-11-28"
+  },
   "Q347659": {
     "label_sr": "Доситеј Обрадовић",
     "label_en": "Dositej Obradović",
@@ -1291,6 +2873,51 @@
     "gender": "m",
     "image": "Dositej Obradovic.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D0%BE%D1%81%D0%B8%D1%82%D0%B5%D1%98_%D0%9E%D0%B1%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q3502715": {
+    "label_sr": "Милан Топлица",
+    "label_en": "Milan Toplica",
+    "description_sr": null,
+    "description_en": "Serbian knight",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": null,
+    "died": null,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%A2%D0%BE%D0%BF%D0%BB%D0%B8%D1%86%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q3509236": {
+    "label_sr": "Стефан Стратимировић",
+    "label_en": "Stefan Stratimirović",
+    "description_sr": "митрополит карловачки СПЦ",
+    "description_en": "Serbian Metropolitan bishop",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1757,
+    "died": 1836,
+    "gender": "m",
+    "image": "Portret Stefana Stratimirovića (1757 - 1836).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82_%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_(%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%9B)",
+    "fetched": "2026-11-28"
+  },
+  "Q35892": {
+    "label_sr": "Петар Драпшин",
+    "label_en": "Petar Drapšin",
+    "description_sr": "учесник Шпанског грађанског рата и Народноослободилачке борбе, генерал-лајтнант ЈА",
+    "description_en": "Yugoslav Partisan lieutenant general (1914－1945)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1914,
+    "died": 1945,
+    "gender": "m",
+    "image": "Petar Drapšin.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%94%D1%80%D0%B0%D0%BF%D1%88%D0%B8%D0%BD",
     "fetched": "2026-11-28"
   },
   "Q362081": {
@@ -1338,6 +2965,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%D0%B2_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q373915": {
+    "label_sr": "Петар Прерадовић",
+    "label_en": "Petar Preradović",
+    "description_sr": "песник и генерал-мајор",
+    "description_en": "Croatian poet (1818–1872)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1818,
+    "died": 1872,
+    "gender": "m",
+    "image": "Preradovic Petar.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%9F%D1%80%D0%B5%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q376036": {
     "label_sr": "Светозар Марковић",
     "label_en": "Svetozar Marković",
@@ -1351,6 +2993,21 @@
     "gender": "m",
     "image": "Svetozar Markovic.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q376435": {
+    "label_sr": "Вук Гргуревић",
+    "label_en": "Vuk Grgurević",
+    "description_sr": "српски деспот од 1471 до смрти",
+    "description_en": "titular Despot of Serbia from 1471 until his death in 1485",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": null,
+    "died": 1485,
+    "gender": "m",
+    "image": "Змај Вук Бранковић, деспот српски.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%BA_%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%B4%D0%B5%D1%81%D0%BF%D0%BE%D1%82)",
     "fetched": "2026-11-28"
   },
   "Q377783": {
@@ -1383,6 +3040,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%94%D1%80%D0%B6%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q382120": {
+    "label_sr": "Коча Анђелковић",
+    "label_en": "Koča Anđelković",
+    "description_sr": "српски војсковођа",
+    "description_en": "military person in the Turkish wars",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1755,
+    "died": 1788,
+    "gender": "m",
+    "image": "Koča Anđelković.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D0%B5%D1%82%D0%B0%D0%BD_%D0%9A%D0%BE%D1%87%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q384": {
     "label_sr": "Скопље",
     "label_en": "Skopje",
@@ -1398,6 +3070,21 @@
     "gender": null,
     "image": "Stone Bridge Skopje 4.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%BF%D1%99%D0%B5",
+    "fetched": "2026-11-28"
+  },
+  "Q391573": {
+    "label_sr": "Јован Ристић",
+    "label_en": "Jovan Ristić",
+    "description_sr": "српски дипломата и политичар",
+    "description_en": "Prime Minister of Serbia (1831-1899)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1831,
+    "died": 1899,
+    "gender": "m",
+    "image": "Jovan Ristić.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A0%D0%B8%D1%81%D1%82%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q392840": {
@@ -1445,6 +3132,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D0%B1%D1%99%D0%B5",
     "fetched": "2026-11-28"
   },
+  "Q41309": {
+    "label_sr": "Франц Лист",
+    "label_en": "Franz Liszt",
+    "description_sr": "мађарски композитор епохе романтизма, мајстор на клавиру",
+    "description_en": "Hungarian romantic composer and virtuoso pianist (1811-1886)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1811,
+    "died": 1886,
+    "gender": "m",
+    "image": "FLisztFXD.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86_%D0%9B%D0%B8%D1%81%D1%82",
+    "fetched": "2026-11-28"
+  },
   "Q4237601": {
     "label_sr": "Драгомир Кранчевић",
     "label_en": "Dragomir Krančević",
@@ -1473,6 +3175,36 @@
     "gender": "m",
     "image": "Mihailo Obrenović III.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%BE_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q434257": {
+    "label_sr": "Јосип Јурај Штросмајер",
+    "label_en": "Josip Juraj Strossmayer",
+    "description_sr": "хрватски бискуп и политичар, културни радник и писац",
+    "description_en": "Croatian Roman Catholic bishop, benefactor and politician (1815–1905)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1815,
+    "died": 1905,
+    "gender": "m",
+    "image": "Josip Juraj Strossmayer2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%81%D0%B8%D0%BF_%D0%88%D1%83%D1%80%D0%B0%D1%98_%D0%A8%D1%82%D1%80%D0%BE%D1%81%D0%BC%D0%B0%D1%98%D0%B5%D1%80",
+    "fetched": "2026-11-28"
+  },
+  "Q439595": {
+    "label_sr": "Милица Хребељановић",
+    "label_en": "Milica Hrebeljanović",
+    "description_sr": "племкиња, писац и светитељка",
+    "description_en": "poet (1335-1405)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1335,
+    "died": 1405,
+    "gender": "z",
+    "image": "Milica Ljubostinja1.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B8%D1%86%D0%B0_%D0%A5%D1%80%D0%B5%D0%B1%D0%B5%D1%99%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q44749": {
@@ -1521,6 +3253,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B0%D0%B6%D1%83%D1%80%D0%B0%D0%BD%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q463896": {
+    "label_sr": "Јован Цвијић",
+    "label_en": "Jovan Cvijić",
+    "description_sr": "српски географ, научник, универзитетски професор и академик",
+    "description_en": "Serbian scientist (1865–1927)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1865,
+    "died": 1927,
+    "gender": "m",
+    "image": "Јован Цвијић, географ (1865-1927).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A6%D0%B2%D0%B8%D1%98%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q47561": {
     "label_sr": "Иво Андрић",
     "label_en": "Ivo Andrić",
@@ -1549,6 +3296,67 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B2%D0%B5%D1%82",
     "fetched": "2026-11-28"
   },
+  "Q508823": {
+    "label_sr": null,
+    "label_en": "Ferenc Deák",
+    "description_sr": null,
+    "description_en": "Hungarian politician (1803-1876)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1803,
+    "died": 1876,
+    "gender": "m",
+    "image": "Portrait of Ferenc Deák.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-11-28"
+  },
+  "Q528042": {
+    "label_sr": "Далмација",
+    "label_en": "Dalmatia",
+    "description_sr": "Историјско-географски регион у данашњој Хрватској",
+    "description_en": "historical and cultural Croatian region",
+    "instance_of": [
+      "Q1620908",
+      "Q3502482"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Dubrovnik - Croatia.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D0%BC%D0%B0%D1%86%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q529": {
+    "label_sr": "Луј Пастер",
+    "label_en": "Louis Pasteur",
+    "description_sr": "француски хемичар и микробиолог",
+    "description_en": "French chemist and microbiologist (1822–1895)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1822,
+    "died": 1895,
+    "gender": "m",
+    "image": "Louis Pasteur (1822 - 1895), microbiologist and chemist Wellcome V0026980.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D1%83%D1%98_%D0%9F%D0%B0%D1%81%D1%82%D0%B5%D1%80",
+    "fetched": "2026-11-28"
+  },
+  "Q5317763": {
+    "label_sr": "Душан Вукајловић",
+    "label_en": "Dušan Vukajlović",
+    "description_sr": "српски песник, писац",
+    "description_en": "Serbian poet (1948–1994)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1948,
+    "died": 1994,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%92%D1%83%D0%BA%D0%B0%D1%98%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q531855": {
     "label_sr": "Братство и јединство",
     "label_en": "Brotherhood and unity",
@@ -1562,6 +3370,21 @@
     "gender": null,
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE_%D0%B8_%D1%98%D0%B5%D0%B4%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%BE",
+    "fetched": "2026-11-28"
+  },
+  "Q540772": {
+    "label_sr": "Бранко Радичевић",
+    "label_en": "Branko Radičević",
+    "description_sr": "српски песник",
+    "description_en": "Serbian poet (1824–1853)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1824,
+    "died": 1853,
+    "gender": "m",
+    "image": "Branko Radičević 2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A0%D0%B0%D0%B4%D0%B8%D1%87%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
   "Q541470": {
@@ -1655,6 +3478,51 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D1%83%D0%BD_%D0%90%D1%83%D0%B3%D1%83%D1%81%D1%82%D0%B8%D0%BD%D1%87%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q604086": {
+    "label_sr": "Милован Глишић",
+    "label_en": "Milovan Glišić",
+    "description_sr": "српски књижевник и преводилац",
+    "description_en": "Serbian writer (1847–1908)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1847,
+    "died": 1908,
+    "gender": "m",
+    "image": "Milovan Glišić, 1900.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD_%D0%93%D0%BB%D0%B8%D1%88%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q61064894": {
+    "label_sr": "Миховил Томандл",
+    "label_en": "Mihovil Tomandl",
+    "description_sr": null,
+    "description_en": "Yugoslav historian (1894–1963)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1894,
+    "died": 1963,
+    "gender": "m",
+    "image": "Dr Mihovil Tomandl.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%BE%D0%B2%D0%B8%D0%BB_%D0%A2%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%BB",
+    "fetched": "2026-11-28"
+  },
+  "Q61124390": {
+    "label_sr": "Марко Кулић",
+    "label_en": "Marko Kulić",
+    "description_sr": "југословснеки народни херој",
+    "description_en": "Yugoslav national hero",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1914,
+    "died": 1941,
+    "gender": "m",
+    "image": "Marko Kulić, bust in Pančevo.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D0%9A%D1%83%D0%BB%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q61125493": {
     "label_sr": "Марија Прита",
     "label_en": "Marija Prita",
@@ -1685,6 +3553,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%88_%D0%A2%D1%80%D0%B5%D0%B1%D0%B8%D1%9A%D0%B0%D1%86",
     "fetched": "2026-11-28"
   },
+  "Q61132136": {
+    "label_sr": "Светозар Манојловић",
+    "label_en": "Svetozar Manojlović",
+    "description_sr": "мајор аустроугарске војске, песник и преводилац",
+    "description_en": "soldier, poet and translator",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1848,
+    "died": 1909,
+    "gender": "m",
+    "image": "Svetozar Manojlović.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B0%D0%BD%D0%BE%D1%98%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q61132139": {
     "label_sr": "Светислав Касапиновић",
     "label_en": null,
@@ -1698,6 +3581,21 @@
     "gender": "m",
     "image": "Svetislav Kasapinović.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9A%D0%B0%D1%81%D0%B0%D0%BF%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q61133198": {
+    "label_sr": "Олга Смедеревац",
+    "label_en": "Olga Smederevac",
+    "description_sr": "српски сликар",
+    "description_en": "Serbian benefactor",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1891,
+    "died": 1973,
+    "gender": "z",
+    "image": "Olga Smederevac.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B3%D0%B0_%D0%A1%D0%BC%D0%B5%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D1%86",
     "fetched": "2026-11-28"
   },
   "Q61133397": {
@@ -1773,6 +3671,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/Milivoje_Petrovi%C4%87_Blaznavac",
     "fetched": "2026-11-28"
   },
+  "Q6296683": {
+    "label_sr": "Јован Поповић",
+    "label_en": "Jovan Popović",
+    "description_sr": "песник и књижевник, учесник у НОБ",
+    "description_en": "Serbian writer (1905-1952)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1905,
+    "died": 1952,
+    "gender": "m",
+    "image": "Jovan Popović.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q630429": {
     "label_sr": "Јабука",
     "label_en": "Jabuka",
@@ -1804,6 +3717,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BC%D0%BE%D1%99%D0%B5",
     "fetched": "2026-11-28"
   },
+  "Q6433450": {
+    "label_sr": "Коста Трифковић",
+    "label_en": "Kosta Trifković",
+    "description_sr": "српски књижевник",
+    "description_en": "Serbian writer (1843–1875)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1843,
+    "died": 1875,
+    "gender": "m",
+    "image": "KostaTrifkovic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D0%B0_%D0%A2%D1%80%D0%B8%D1%84%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q648277": {
+    "label_sr": "Вукан Немањић",
+    "label_en": "Vukan Nemanjić of Serbia",
+    "description_sr": "Српски велики жупан",
+    "description_en": "Grand Prince of Zeta (1165-1207)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1165,
+    "died": 1207,
+    "gender": "m",
+    "image": "Vukan Nemanjić, Studenica.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%BA%D0%B0%D0%BD_%D0%9D%D0%B5%D0%BC%D0%B0%D1%9A%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q648562": {
     "label_sr": "Константин Данил",
     "label_en": "Konstantin Danil",
@@ -1817,6 +3760,33 @@
     "gender": "m",
     "image": "Danil, Nova iskra (1899).jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB",
+    "fetched": "2026-11-28"
+  },
+  "Q656": {
+    "label_sr": "Санкт Петербург",
+    "label_en": "Saint Petersburg",
+    "description_sr": "други највећи град у Русији",
+    "description_en": "federal city and former capital of Russia",
+    "instance_of": [
+      "Q183342",
+      "Q1549591",
+      "Q4442912",
+      "Q129268952",
+      "Q51929311",
+      "Q7930989",
+      "Q43263",
+      "Q1637706",
+      "Q1637706",
+      "Q105742499",
+      "Q200250",
+      "Q134445478",
+      "Q2264924"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Peter & Paul fortress in SPB 03.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3",
     "fetched": "2026-11-28"
   },
   "Q663824": {
@@ -1847,6 +3817,21 @@
     "gender": null,
     "image": "Compass Rose English South.svg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D1%83%D0%B3",
+    "fetched": "2026-11-28"
+  },
+  "Q677432": {
+    "label_sr": "Василиј Филипович Маргелов",
+    "label_en": "Vasily Margelov",
+    "description_sr": "совјетски генерал–мајор и командант 49. гардијске стрељачке дивизије",
+    "description_en": "Soviet general (1908–1990)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1908,
+    "died": 1990,
+    "gender": "m",
+    "image": "Margelov Vasiliy Filippovich.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%98_%D0%9C%D0%B0%D1%80%D0%B3%D0%B5%D0%BB%D0%BE%D0%B2",
     "fetched": "2026-11-28"
   },
   "Q679": {
@@ -1912,6 +3897,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%9A%D0%BD%D0%B8%D1%9B%D0%B0%D0%BD%D0%B8%D0%BD",
     "fetched": "2026-11-28"
   },
+  "Q701281": {
+    "label_sr": "Хајдук Вељко",
+    "label_en": "Veljko Petrović",
+    "description_sr": "српски хајдук и јунак",
+    "description_en": "Serbian hajduk (1780-1813)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1780,
+    "died": 1813,
+    "gender": "m",
+    "image": "Hajduk Veljko Petrovic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B0%D1%98%D0%B4%D1%83%D0%BA_%D0%92%D0%B5%D1%99%D0%BA%D0%BE",
+    "fetched": "2026-11-28"
+  },
   "Q701938": {
     "label_sr": "Бановић Страхиња",
     "label_en": "Strahinja Banović",
@@ -1927,6 +3927,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D1%82%D1%80%D0%B0%D1%85%D0%B8%D1%9A%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q706268": {
+    "label_sr": "Јурај Јаношик",
+    "label_en": "Juraj Jánošík",
+    "description_sr": null,
+    "description_en": "Slovak outlaw",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1688,
+    "died": 1713,
+    "gender": "m",
+    "image": "Bratislava PKO Janosik.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D1%83%D1%80%D0%B0%D1%98_%D0%88%D0%B0%D0%BD%D0%BE%D1%88%D0%B8%D0%BA",
+    "fetched": "2026-11-28"
+  },
+  "Q713652": {
+    "label_sr": "Јанко Веселиновић",
+    "label_en": "Janko Veselinović",
+    "description_sr": "српски књижевник",
+    "description_en": "Serbian writer (1862-1905)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1862,
+    "died": 1905,
+    "gender": "m",
+    "image": "Janko Veselinovic.jpeg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE_%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q715945": {
     "label_sr": "Петар Кочић",
     "label_en": "Petar Kočić",
@@ -1940,6 +3970,21 @@
     "gender": "m",
     "image": "Петар Кочић 2.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%9A%D0%BE%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q715968": {
+    "label_sr": "Матија Губец",
+    "label_en": "Matija Gubec",
+    "description_sr": "загорски устаник",
+    "description_en": "Croatian revolutionary from 16th century",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1538,
+    "died": 1573,
+    "gender": "m",
+    "image": "Matija Gubec statue head closeup.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%93%D1%83%D0%B1%D0%B5%D1%86",
     "fetched": "2026-11-28"
   },
   "Q719121": {
@@ -2017,6 +4062,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD_%D0%91%D0%BE%D1%98%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q753919": {
+    "label_sr": "Тимок",
+    "label_en": "Timok",
+    "description_sr": "река у Србији и Бугарској",
+    "description_en": "river in Serbia and Bulgaria",
+    "instance_of": [
+      "Q4022"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "April2003 (22) Timok.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B8%D0%BC%D0%BE%D0%BA",
+    "fetched": "2026-11-28"
+  },
+  "Q769787": {
+    "label_sr": "Петар Бојовић",
+    "label_en": "Petar Bojović",
+    "description_sr": "српски и југословенски војвода",
+    "description_en": "Serbian military officer (1858–1945)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1858,
+    "died": 1945,
+    "gender": "m",
+    "image": "Vojvoda Petar Bojović.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%91%D0%BE%D1%98%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q78492": {
     "label_sr": "Томаш Масарик",
     "label_en": "Tomáš Garrigue Masaryk",
@@ -2030,6 +4105,67 @@
     "gender": "m",
     "image": "MasarykFotoPrvniPoselstviTGM.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D0%B0%D1%88_%D0%9C%D0%B0%D1%81%D0%B0%D1%80%D0%B8%D0%BA",
+    "fetched": "2026-11-28"
+  },
+  "Q790075": {
+    "label_sr": "Авала",
+    "label_en": "Avala",
+    "description_sr": "планина",
+    "description_en": "mountain in Belgrade, Serbia",
+    "instance_of": [
+      "Q8502",
+      "Q25457694"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Planina Avala.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D0%BB%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q79061": {
+    "label_sr": null,
+    "label_en": "Adam Müller-Guttenbrunn",
+    "description_sr": null,
+    "description_en": "Austrian politician (1852-1923)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1852,
+    "died": 1923,
+    "gender": "m",
+    "image": "Adam Müller-Guttenbrunn.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-11-28"
+  },
+  "Q7916301": {
+    "label_sr": "Васа Живковић",
+    "label_en": "Vasa Živković",
+    "description_sr": "српски песник и свештеник",
+    "description_en": "Serbian writer (1819–1891)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1819,
+    "died": 1891,
+    "gender": "m",
+    "image": "Vasa Živković.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%96%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q797666": {
+    "label_sr": "Коста Рацин",
+    "label_en": "Kočo Racin",
+    "description_sr": "македонски и југословенски песник",
+    "description_en": "Macedonian and Yugoslav writer, poet and communist (1908–1943)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1908,
+    "died": 1943,
+    "gender": "m",
+    "image": "Kočo Racin.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D0%B0_%D0%A0%D0%B0%D1%86%D0%B8%D0%BD",
     "fetched": "2026-11-28"
   },
   "Q806922": {
@@ -2077,6 +4213,37 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D0%B4%D0%BE%D1%80_%D0%9F%D0%B5%D1%82%D0%B5%D1%84%D0%B8",
     "fetched": "2026-11-28"
   },
+  "Q818606": {
+    "label_sr": "Метохија",
+    "label_en": "Metohija",
+    "description_sr": "географска област",
+    "description_en": "geographical and historical region of Kosovo",
+    "instance_of": [
+      "Q1620908",
+      "Q82794"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Dukagjin Plain Panorama Kosovo.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D1%85%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q835790": {
+    "label_sr": "Иван Горан Ковачић",
+    "label_en": "Ivan Goran Kovačić",
+    "description_sr": "хрватски и југословенски књижевник, критичар, партизан",
+    "description_en": "Croatian poet and writer (1913-1943)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1913,
+    "died": 1943,
+    "gender": "m",
+    "image": "Ivan Goran Kovačić.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%93%D0%BE%D1%80%D0%B0%D0%BD_%D0%9A%D0%BE%D0%B2%D0%B0%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q849517": {
     "label_sr": "Манастир Високи Дечани",
     "label_en": "Visoki Dečani",
@@ -2107,6 +4274,51 @@
     "gender": null,
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BA%D0%B5%D1%99%D0%B8_%D0%B8%D0%B7_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B5",
+    "fetched": "2026-11-28"
+  },
+  "Q855": {
+    "label_sr": "Јосиф Стаљин",
+    "label_en": "Joseph Stalin",
+    "description_sr": "вођа Совјетског Савеза (1924—53)",
+    "description_en": "politician and leader of the Union of Soviet Socialist Republics from 1924 to 1953",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1878,
+    "died": 1953,
+    "gender": "m",
+    "image": "Joseph Stalin official portrait.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%81%D0%B8%D1%84_%D0%A1%D1%82%D0%B0%D1%99%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q859564": {
+    "label_sr": "Цер",
+    "label_en": "Cer",
+    "description_sr": "планина у западној Србији",
+    "description_en": "mountain in western Serbia",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Planina Cer.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B5%D1%80_(%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0)",
+    "fetched": "2026-11-28"
+  },
+  "Q899289": {
+    "label_sr": "Шајкашка",
+    "label_en": "Šajkaška",
+    "description_sr": null,
+    "description_en": "geographic region of Serbia",
+    "instance_of": [
+      "Q82794"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A8%D0%B0%D1%98%D0%BA%D0%B0%D1%88%D0%BA%D0%B0",
     "fetched": "2026-11-28"
   },
   "Q900013": {
@@ -2169,6 +4381,112 @@
     "gender": null,
     "image": "Monastery Ravanica.JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%A0%D0%B0%D0%B2%D0%B0%D0%BD%D0%B8%D1%86%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q9161": {
+    "label_sr": "Јосип Броз Тито",
+    "label_en": "Josip Broz Tito",
+    "description_sr": "југословенски комунистички револуционар и државник",
+    "description_en": "Yugoslav revolutionary and statesman (1892−1980)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1892,
+    "died": 1980,
+    "gender": "m",
+    "image": "Josip Broz Tito uniform portrait.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%81%D0%B8%D0%BF_%D0%91%D1%80%D0%BE%D0%B7_%D0%A2%D0%B8%D1%82%D0%BE",
+    "fetched": "2026-11-28"
+  },
+  "Q938402": {
+    "label_sr": "Лаза Костић",
+    "label_en": "Laza Kostić",
+    "description_sr": "српски писац и политичар",
+    "description_en": "Serbian writer and politician (1841–1910)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1841,
+    "died": 1910,
+    "gender": "m",
+    "image": "Laza Kostić 2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q941155": {
+    "label_sr": "Мокрин",
+    "label_en": "Mokrin",
+    "description_sr": "насеље у Кикинди, Севернобанатски округ, Србија",
+    "description_en": "village in Kikinda municipality, Serbia",
+    "instance_of": [
+      "Q532",
+      "Q28822032"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Mk-spc.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BA%D1%80%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q94911365": {
+    "label_sr": "Стеван Милосављевић (сликар)",
+    "label_en": "Stevan Milosavljević",
+    "description_sr": "српски сликар",
+    "description_en": "Serbian painter",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1881,
+    "died": 1926,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D0%B0%D0%B2%D1%99%D0%B5%D0%B2%D0%B8%D1%9B_(%D1%81%D0%BB%D0%B8%D0%BA%D0%B0%D1%80)",
+    "fetched": "2026-11-28"
+  },
+  "Q953591": {
+    "label_sr": "Златар",
+    "label_en": "Zlatar",
+    "description_sr": "планина у Србији",
+    "description_en": "mountain in Serbia",
+    "instance_of": [
+      "Q8502"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Zlatar.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%97%D0%BB%D0%B0%D1%82%D0%B0%D1%80_(%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0)",
+    "fetched": "2026-11-28"
+  },
+  "Q97201161": {
+    "label_sr": "Славко Бокшан",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1889,
+    "died": 1953,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D0%B2%D0%BA%D0%BE_%D0%91%D0%BE%D0%BA%D1%88%D0%B0%D0%BD",
+    "fetched": "2026-11-28"
+  },
+  "Q975807": {
+    "label_sr": "Лаза К. Лазаревић",
+    "label_en": "Laza Lazarević",
+    "description_sr": "српски књижевник и лекар",
+    "description_en": "Serbian writer (1851–1891)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1851,
+    "died": 1891,
+    "gender": "m",
+    "image": "LazaLazarevic.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0_%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   }
 }

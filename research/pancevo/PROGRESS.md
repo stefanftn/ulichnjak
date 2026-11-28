@@ -1,6 +1,6 @@
 # Pančevo — research progress
 
-Status: **batch 0 (source discovery) done, no data written to `names.json` yet.**
+Status: **batch 3 done** — current-name origin for all 393 streets; former names for 46 streets; 13 local personalities identified. Next: batch 4 (remaining local personalities, see below).
 
 ## Sources found (usable)
 
@@ -35,11 +35,19 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | # | Scope | Status | Commit |
 |---|---|---|---|
 | 0 | source discovery | done | |
-| 1 | current-name origin for all 393 streets | todo | |
-| 2 | former names: wp-lista, OSM old_name, 2019 decisions, staropancevo | todo | |
-| 3+ | local personalities (list above), ~20 per batch | todo | |
+| 1 | current-name origin for all 393 streets (`batch1.py`); 87 streets get `from: 2019` from the 2019 decision | done | see git log |
+| 2 | former names: wp-lista (38), OSM old_name (6), 2017–2019 renamings, staropancevo (`batch2.py`) | done | see git log |
+| 3 | local personalities via sr.wikipedia (`batch3.py`): Браца Петров, Милекер, Ђурковић, Милосављевић, Жестић, Максин, Барајевац, Драгичевићи, Јанкулов, Фогараш, Параушић, Флора, Ранков?; Губец→Илкић 1946–2018 | done | see git log |
+| 4 | still unknown (web search 28 Nov 2026 found nothing usable for Шемић, Сударски, Шипош, Николајевић; next: Pančevac archive, Narodni muzej, Gradska biblioteka): Божидар Вујић, Бора Радић, Борислав Шипош, Витомир Сударски, Ђура Николајевић, Зоран Душковић, Зоран Петровић, Иво Курјачки, Јовица Безуљевић, Коста Милутиновић, Миливоје Ђорђевић, Мита Петровић, Светозар Шемић, Стојан Ристић Нерон, „Мира Маре“, Крањчевићева (песник или виолиниста?) | todo | |
+| 5 | rest of staropancevo.rs (offset 100000), more 19th/20th c. names | todo | |
 
 ## Notes for next batches
+
+- Batch 2: wp-lista gives the same old names (Király utca, Floriani Gasse) for both Karađorđeva and Cara Lazara → marked unconfirmed, needs another source.
+- staropancevo.rs: only the first 100k characters were read; the rest (offset 100000) may contain more 19th-century names.
+
+- Batch 1 notes: 2019 list names not found in OSM: „Banatskih vetrenjača“, „Đorđa Vlajića“ (maybe outside the boundary or not yet mapped).
+- Kranjčevićeva: poet Silvije Strahimir Kranjčević or Pančevo violinist Dragomir Krančević? (2019 list, Pančevo-themed batch → probably the violinist; needs a source).
 
 1. **Batch 1** – write current-name origin for all 393 streets (OSM + Wikidata matches + descriptive names), status `nepotvrdjeno` where only inferred.
 2. **Batch 2** – former names from `wp-lista` (38 streets) + OSM old_name + 2019 decisions + staropancevo.

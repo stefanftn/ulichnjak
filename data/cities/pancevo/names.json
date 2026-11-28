@@ -1,1 +1,8315 @@
-{}
+{
+ "pancevo/6-oktobra": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "6. октобра",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "pancevocity-2017"
+    ],
+    "status": "potvrdjeno",
+    "note": "Датум ослобођења Панчева у Другом светском рату (6. октобар 1944)."
+   }
+  ]
+ },
+ "pancevo/7-jula": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "7. јула",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q10459578"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/7-nova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "7. нова",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Бројчани назив."
+   }
+  ]
+ },
+ "pancevo/aksentija-maksimovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Аксентија Максимовића",
+    "from": 1951,
+    "to": null,
+    "named_after": [
+     "Q31181644"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Јесења",
+    "from": 1944,
+    "to": 1951,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Herbst Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Јесења",
+    "from": 1918,
+    "to": 1941,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/alekse-santica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Алексе Шантића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1285173"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/augustinciceva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Аугустинчићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q594440"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Утвин аеродром",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/avalska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Авалска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q790075"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/backa": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q210300"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/bacvanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бачванска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q210300"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/bagrema": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Багрема",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q157417"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/bahmanova-ciglana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бахманова циглана",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По некадашњој циглани (према називу, Бахмановој)."
+   }
+  ]
+ },
+ "pancevo/bakalinska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бакалинска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По бакалинима (трговцима мешовитом робом)."
+   }
+  ]
+ },
+ "pancevo/banatska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Банатска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q170143"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/banatskog-kalfe": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Банатског калфе",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По занатском калфи из Баната."
+   }
+  ]
+ },
+ "pancevo/banijska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Банијска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q806922"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/banovic-strahinje": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Бановић Страхиње",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q701938"
+    ],
+    "sources": [
+     "osm",
+     "013info-2019"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Македонска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q103251"
+    ],
+    "sources": [
+     "osm-old"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према OpenStreetMap-у; период није познат."
+   }
+  ]
+ },
+ "pancevo/bavanistanski-put": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Баваништански пут",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1038203"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/belocrkvanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Белоцркванска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q541470"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/bokokotorska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бококоторска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q207468"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/boracka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Борачка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по месту или планини Борач; није утврђено."
+   }
+  ]
+ },
+ "pancevo/bore-radica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Боре Радића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Бора Радић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/bore-stankovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Боре Станковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q370392"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште до пруге",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/borislava-petrova-brace": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Борислава Петрова Браце",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12749349"
+    ],
+    "sources": [
+     "wp-braca"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По његовом имену названа је и основна школа у Панчеву."
+   }
+  ]
+ },
+ "pancevo/borislava-siposa": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Борислава Шипоша",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Борислав Шипош; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/borova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Борова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12024"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/borska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Борска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "По граду Бору."
+   }
+  ]
+ },
+ "pancevo/bosanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Босанска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Босни."
+   }
+  ]
+ },
+ "pancevo/bozidara-vujica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Божидара Вујића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Божидар Вујић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/bozura": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Божура",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету божуру."
+   }
+  ]
+ },
+ "pancevo/brace-jovanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Браће Јовановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q61133397"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/brace-jugovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Браће Југовића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12750730"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/branka-anovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бранка Ановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q109916693"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/branka-radicevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бранка Радичевића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q540772"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/branka-savica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бранка Савића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q16088570"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/bratstva-jedinstva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Братства јединства",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q531855"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Спољна Петефијева",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1968."
+   }
+  ]
+ },
+ "pancevo/breza": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Бреза",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q25243"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/bukuljska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Букуљска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1258696"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/cara-dusana": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Цара Душана",
+    "from": 1946,
+    "to": null,
+    "named_after": [
+     "Q207303"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Цара Душана – доња",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [
+     "Q207303"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Mercy Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Цара Душана – доња",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [
+     "Q207303"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Мерцијева",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Merczy utcza / Mercy Gasse / Мерцијева улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Drei Jäger Gasse",
+    "from": 1855,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/cara-lazara": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Цара Лазара",
+    "from": 1944,
+    "to": null,
+    "named_after": [
+     "Q310197"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Adam Müller Gutenbrunn Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [
+     "Q79061"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Цара Лазара",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [
+     "Q310197"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Громонова",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Király utcza",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Википедија исти стари назив наводи и за Карађорђеву улицу; треба проверити."
+   },
+   {
+    "name": "Floriani Gasse",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Помиње се 1855. Википедија исти назив наводи и за Карађорђеву улицу."
+   }
+  ]
+ },
+ "pancevo/carice-milice": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Царице Милице",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q439595"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/cerska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Церска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q859564"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/crnogorska": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Црногорска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q236"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стари насип",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1969."
+   }
+  ]
+ },
+ "pancevo/cumiceva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Чумићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12748620"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Година добијања данашњег назива није наведена у извору."
+   },
+   {
+    "name": "Симе Чабраје",
+    "from": 1946,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Крај периода није наведен у извору."
+   },
+   {
+    "name": "Зимска",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Winter Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Зимска",
+    "from": 1918,
+    "to": 1941,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Tél utcza / Winter Gasse / Зимска улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/cvetna": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Цветна",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q506"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/cvijiceva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Цвијићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q463896"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште V ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/dalmatinska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Далматинска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q528042"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/decanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Дечанска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q849517"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/delfe-ivanic": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Делфе Иванић",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12750769"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Ружин просек",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-old"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према OpenStreetMap-у; период није познат."
+   }
+  ]
+ },
+ "pancevo/dimitrija-tucovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Димитрија Туцовића",
+    "from": 1951,
+    "to": null,
+    "named_after": [
+     "Q905535"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Генералисимуса Стаљина",
+    "from": 1946,
+    "to": 1951,
+    "named_after": [
+     "Q855"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Јабучки пут",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [
+     "Q630429"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Apfeldorf Strasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [
+     "Q630429"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Јабучки пут",
+    "from": 1918,
+    "to": 1941,
+    "named_after": [
+     "Q630429"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Almasi utca",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Jabukaer Strasse",
+    "from": 1855,
+    "to": 1891,
+    "named_after": [
+     "Q630429"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/djerdapska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ђердапска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q207376"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/djordja-popovica-danicara": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ђорђа Поповића Даничара",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q143817"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/djure-danicica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ђуре Даничића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q342145"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/djure-jaksica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ђуре Јакшића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q342124"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/djure-nikolajevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ђуре Николајевића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Ђура Николајевић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/dobrih-suseda": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Добрих суседа",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q123705"
+    ],
+    "sources": [
+     "osm",
+     "013info-2019"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Јоакима Вујића",
+    "from": null,
+    "to": 2019,
+    "named_after": [
+     "Q1269140"
+    ],
+    "sources": [
+     "osm-old"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према OpenStreetMap-у; вероватно део улице који је 2019. добио нови назив."
+   }
+  ]
+ },
+ "pancevo/dobrovoljacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Добровољачка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По добровољцима."
+   }
+  ]
+ },
+ "pancevo/dositeja-obradovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Доситеја Обрадовића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q347659"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dr-borislava-jankulova": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Др Борислава Јанкулова",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "013info-2019",
+     "wp-okovano"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по историчару Бориславу Јанкулову, некадашњем директору Народног музеја у Панчеву."
+   }
+  ]
+ },
+ "pancevo/dr-jovana-erdeljanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Др Јована Ердељановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12747732"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dr-marije-prite": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Др Марије Прите",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q61125493"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dr-sinise-stankovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Др Синише Станковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q10858587"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште III ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/dr-svetislava-kasapinovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Др Светислава Касапиновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q61132139"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Корвинска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   },
+   {
+    "name": "Schiffgasse",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се у предрачуну за калдрмисање из 1835."
+   }
+  ]
+ },
+ "pancevo/dr-vase-bogdanova": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Др Васе Богданова",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Васа Богданов (1902–1967), историчар."
+   },
+   {
+    "name": "Стрелиште III ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/dr-vladimira-aleksica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Др Владимира Алексића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q16098412"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dr-zarka-fogarasa": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Др Жарка Фогараша",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-banjica"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по лекару др Жарку Фогарашу, присталици НОП-а и логорашу Бањице у Другом светском рату."
+   }
+  ]
+ },
+ "pancevo/dragomira-kranjcevica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Драгомира Крањчевића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q4237601"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште V ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/dragutina-ilkica-birte": {
+  "batch": 3,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Драгутина Илкића Бирте",
+    "from": 2018,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "pancevocity-2017",
+     "tportal-2019",
+     "wp-gubec"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Улица је 2018. преименована из Улице Матије Гупца."
+   },
+   {
+    "name": "Матије Гупца",
+    "from": 1946,
+    "to": 2018,
+    "named_after": [
+     "Q715968"
+    ],
+    "sources": [
+     "wp-gubec",
+     "pancevocity-2017",
+     "tportal-2019"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/drinska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Дринска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q186901"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dunavska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Дунавска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1653"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dusana-petrovica-saneta": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Душана Петровића Шанета",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q13566414"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/dusana-vukajlovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Душана Вукајловића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q5317763"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/feliksa-milekera": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Феликса Милекера",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q12745243"
+    ],
+    "sources": [
+     "013info-2019",
+     "wp-mileker"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/filipa-visnjica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Филипа Вишњића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q5448529"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/fruskogorska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Фрушкогорска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q116285"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/garavi-sokak": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Гарави сокак",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив познат из војвођанске народне песме „Гарави сокак“."
+   }
+  ]
+ },
+ "pancevo/generala-petra-aracica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Генерала Петра Арачића",
+    "from": 2013,
+    "to": null,
+    "named_after": [
+     "Q12757177"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Петра Драпшина",
+    "from": null,
+    "to": 2013,
+    "named_after": [
+     "Q35892"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/gerbera": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Гербера",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету гербери."
+   }
+  ]
+ },
+ "pancevo/gimnazijski-trg": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Гимназијски трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По гимназији."
+   }
+  ]
+ },
+ "pancevo/gladiola": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Гладиола",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету гладиоли."
+   }
+  ]
+ },
+ "pancevo/gorana-kovacica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Горана Ковачића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q835790"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Утвин аеродром",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/gornjacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Горњачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q16082959"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/gracanicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Грачаничка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1137661"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/granicarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Граничарска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По граничарима Војне крајине."
+   }
+  ]
+ },
+ "pancevo/grdelicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Грделичка",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q12277501"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/grgura-brankovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Гргура Бранковића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q2745464"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/grobljanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Гробљанска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q39614"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/gunduliceva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Гундулићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q317588"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште III ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/hadzi-prodanova": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Хаџи Проданова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1567647"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   },
+   {
+    "name": "Лава Толстоја",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q7243"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/hajduk-veljkova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Хајдук Вељкова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q701281"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/hercegovacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Херцеговачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q189863"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/homoljska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Хомољска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q630687"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/hrastova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Храстова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12004"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/humska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Хумска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по Хуму (средњовековној области)."
+   }
+  ]
+ },
+ "pancevo/ibarska": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Ибарска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q392840"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Вардарска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/ignjata-barajevca": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Игњата Барајевца",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-gimnazija"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по Игњату Барајевцу, панчевачком трговцу житом који је завештао имање за оснивање гимназије."
+   }
+  ]
+ },
+ "pancevo/ilariona-ruvarca": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Илариона Руварца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1282857"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Рифата Бурџевића Трше",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q11158833"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/ilije-garasanina": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Илије Гарашанина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1259535"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Слободана Пенезића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q14702636"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/irisa": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ириса",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету ирису (перуники)."
+   }
+  ]
+ },
+ "pancevo/isidore-sekulic": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Исидоре Секулић",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1279865"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Улица између I и VII реда",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/ivana-cankara": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Ивана Цанкара",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q15809"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште I ред до пруге",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/ive-andrica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Иве Андрића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q47561"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Улица између I и VII реда",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/ive-kurjackog": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Иве Курјачког",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Иво Курјачки; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/jablanova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јабланова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3377825"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jabucki-put": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јабучки пут",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q630429"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jadranska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јадранска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q13924"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/janka-cmelika": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јанка Чмелика",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1561024"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/janka-veselinovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јанка Веселиновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q713652"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/janosikova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јаношикова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q706268"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jastrebacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јастребачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1684066"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jelene-anzujske": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јелене Анжујске",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q267773"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jesenja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јесења",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По јесени."
+   }
+  ]
+ },
+ "pancevo/joakima-vujica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јоакима Вујића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1269140"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/joana-flore": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јоана Флоре",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "013info-2019",
+     "wp-nolit"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по песнику Јоану Флори, добитнику Нолитове награде (1989)."
+   }
+  ]
+ },
+ "pancevo/jorgovana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јоргована",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По јоргованима."
+   }
+  ]
+ },
+ "pancevo/josifa-marinkovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јосифа Маринковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q6117614"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/josifa-pancica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Јосифа Панчића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q543250"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште III ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/jovana-bijelica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јована Бијелића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1564741"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jovana-gavrilovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јована Гавриловића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12747717"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jovana-pavlovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јована Павловића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q25468965"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jovana-popovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јована Поповића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q6296683"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jovana-rajica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јована Рајића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q2667903"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jovana-ristica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јована Ристића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q391573"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/jove-maksina": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јове Максина",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-pokolj"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по Јовану Максину, једној од жртава немачког покоља у Панчеву у априлу 1941."
+   }
+  ]
+ },
+ "pancevo/jovice-bezuljevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јовице Безуљевића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Јовица Безуљевић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/jug-bogdanova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Југ Богданова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1399070"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/juzna": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Јужна",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q667"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kajmakcalanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кајмакчаланска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1288074"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/karadjordjeva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Карађорђева",
+    "from": 1921,
+    "to": null,
+    "named_after": [
+     "Q315172"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Király utca",
+    "from": 1891,
+    "to": 1921,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Википедија исти стари назив наводи и за Улицу цара Лазара; треба проверити."
+   },
+   {
+    "name": "Floriani Gasse",
+    "from": 1855,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Википедија исти стари назив наводи и за Улицу цара Лазара; треба проверити."
+   },
+   {
+    "name": "Sieben Schwaben Gasse",
+    "from": 1822,
+    "to": 1855,
+    "named_after": [],
+    "sources": [
+     "wp-lista",
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "„Седам Шваба“; улица се помиње већ у вези са пожаром из 1818."
+   }
+  ]
+ },
+ "pancevo/karanfila": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Каранфила",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету каранфилу."
+   }
+  ]
+ },
+ "pancevo/kej-radoja-dakica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кеј Радоја Дакића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1564150"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kestenova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кестенова",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По кестену."
+   }
+  ]
+ },
+ "pancevo/kikindska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кикиндска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q309355"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kneza-mihaila-obrenovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Кнеза Михаила Обреновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q434252"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Пролетерских бригада",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12757918"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/knicaninova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Книћанинова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q695866"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kocina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кочина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q382120"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kolarceva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Коларчева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3148669"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/konstantina-danila": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Константина Данила",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q648562"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/konstantina-filozofa": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Константина Филозофа",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q1782745"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kopaonicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Копаоничка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1266471"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kordunaska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кордунашка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1784321"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kosancic-ivana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Косанчић Ивана",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q15240326"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kosovska": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Косовска",
+    "from": 1944,
+    "to": null,
+    "named_after": [
+     "Q1231"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Исти назив улица је носила и 1921–1941."
+   },
+   {
+    "name": "Georg Daxner Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Косовска",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [
+     "Q1231"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Валеријина",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [
+     "Q234002"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Valerija utcza / Valerija Gasse / Валеријина улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [
+     "Q234002"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kosovskih-junaka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Косовских јунака",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По јунацима Косовске битке."
+   }
+  ]
+ },
+ "pancevo/koste-abrasevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Косте Абрашевића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q663824"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/koste-milutinovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Косте Милутиновића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Коста Милутиновић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/koste-racina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Косте Рацина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q797666"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/koste-trifkovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Косте Трифковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q6433450"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kotez-ivana-milutinovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Котеж Ивана Милутиновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1280534"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по народном хероју Ивану Милутиновићу; Котеж је назив дела града."
+   }
+  ]
+ },
+ "pancevo/kovinska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ковинска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q617416"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kozaracka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Козарачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1785758"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/krajiska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Крајишка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Крајини (пограничној области)."
+   }
+  ]
+ },
+ "pancevo/kralja-milana-obrenovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Краља Милана Обреновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q313829"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kralja-vladislava": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Краља Владислава",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q346960"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kraljevacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Краљевачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q206317"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kraljevica-marka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Краљевића Марка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q316462"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/kranjceviceva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Крањчевићева",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Није сигурно да ли је названа по песнику Силвију Страхимиру Крањчевићу или по панчевачком виолинисти Драгомиру Крањчевићу (који има и посебну улицу)."
+   }
+  ]
+ },
+ "pancevo/kudeljarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кудељарска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По кудељари (погону за прераду кудеље)."
+   }
+  ]
+ },
+ "pancevo/kudeljarski-nasip-prva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Кудељарски насип прва",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По кудељарском насипу."
+   }
+  ]
+ },
+ "pancevo/laloska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Лалошка",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По лалама, шаљивом надимку за Војвођане (Банаћане)."
+   }
+  ]
+ },
+ "pancevo/latica-ruza": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Латица ружа",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/lava-tolstoja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Лава Толстоја",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q7243"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/lazarevih-kceri": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Лазаревих кћери",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Кћери кнеза Лазара Хребељановића."
+   }
+  ]
+ },
+ "pancevo/laze-kostica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Лазе Костића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q938402"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/laze-lazarevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Лазе Лазаревића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q975807"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/letnja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Летња",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1313"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/licka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Личка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q142894"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/lipa": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Липа",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q127849"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ljiljana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Љиљана",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету љиљану."
+   }
+  ]
+ },
+ "pancevo/ljubice-hadzi-pavlovic": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Љубице Хаџи Павловић",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q109916601"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ljubomira-kovacevica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Љубомира Ковачевића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q14506819"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Мите Богојевског",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   }
+  ]
+ },
+ "pancevo/luka-dunav": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Лука Дунав",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По луци на Дунаву."
+   }
+  ]
+ },
+ "pancevo/macvanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мачванска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q2338801"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/majevicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мајевичка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q163177"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/majke-jugovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мајке Југовића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мајка Југовића, лик из српске епске поезије косовског циклуса."
+   }
+  ]
+ },
+ "pancevo/makedonska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Македонска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q103251"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/maksima-gorkog": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Максима Горког",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12706"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mala": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мала",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/maljenska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Маљенска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3048671"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/manasijska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Манасијска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1264703"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mare-mandic": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Маре Мандић",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q142093894"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/marije-i-lazara-dragicevica": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Марије и Лазара Драгичевића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-kapela"
+    ],
+    "status": "potvrdjeno",
+    "note": "Марија и Лазар Драгичевић, угледни панчевачки добротвори и мецене из 19. века."
+   }
+  ]
+ },
+ "pancevo/marina-drzica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Марина Држића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q380525"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/marka-kulica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Марка Кулића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q61124390"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/masarikova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Масарикова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q78492"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mazuraniceva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мажуранићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q453536"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/metohijska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Метохијска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q818606"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mihajla-petrovica-alasa": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Михајла Петровића Аласа",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1932828"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mihajla-pupina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Михајла Пупина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q196287"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mihovila-mihaljevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Миховила Михаљевића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q25459631"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mihovila-tomandla": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Миховила Томандла",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q61064894"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/miladina-popovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Миладина Поповића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q10992018"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milana-butozana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милана Бутозана",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q16083960"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milana-curcina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милана Ћурчина",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q14763580"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milana-kasanina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милана Кашанина",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q1567721"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milana-konjovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милана Коњовића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q2985710"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milana-rakica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милана Ракића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1288093"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milesevska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милешевска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1266152"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milivoja-blaznavca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Миливоја Блазнавца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q620559"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milivoja-djordjevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Миливоја Ђорђевића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Миливоје Ђорђевић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/milke-markovic": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милке Марковић",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q31182592"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milorada-bate-mihailovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Милорада Бате Михаиловића",
+    "from": 2011,
+    "to": null,
+    "named_after": [
+     "Q2887763"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Георги Димитрова",
+    "from": 1946,
+    "to": 2011,
+    "named_after": [
+     "Q155074"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Капетана Арачића",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [
+     "Q12757177"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Вероватно по Петру Арачићу, који је као капетан 1918. ослободио Панчево."
+   },
+   {
+    "name": "Edmund Steinacker Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [
+     "Q1286870"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Капетана Арачића",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [
+     "Q12757177"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Ракоцијева",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [
+     "Q181333"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Rákóczy utcza / Rakoczy Gasse / Ракоцијева улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [
+     "Q181333"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Engel Gasse",
+    "from": null,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Türken Gasse",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Помиње се 1855."
+   }
+  ]
+ },
+ "pancevo/milorada-pavica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милорада Павића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q157204"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milosa-crnjanskog": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Милоша Црњанског",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q31215"
+    ],
+    "sources": [
+     "osm",
+     "021-2019",
+     "tportal-2019"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Штросмајерова",
+    "from": null,
+    "to": 2019,
+    "named_after": [
+     "Q434257"
+    ],
+    "sources": [
+     "osm-old",
+     "021-2019",
+     "tportal-2019"
+    ],
+    "status": "potvrdjeno",
+    "note": "Градско веће је 2019. усвојило промену назива."
+   }
+  ]
+ },
+ "pancevo/milosa-obilica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милоша Обилића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q314075"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milosa-obrenovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милоша Обреновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q297557"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milosa-trebinjca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милоша Требињца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q61126488"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milovana-glisica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милована Глишића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q604086"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/milutina-bojica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Милутина Бојића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q744695"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mira-mare": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мира Маре",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Значење назива још није утврђено."
+   }
+  ]
+ },
+ "pancevo/mirisnih-dunja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мирисних дуња",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/mirocka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мирочка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3316169"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mite-petrovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мите Петровића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Мита Петровић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/mite-rankova": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мите Ранкова",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "013info-2019",
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Можда по Димитрију Ранкову, аутору књиге „Улице и тргови Панчева“ (1982); треба потврдити."
+   }
+  ]
+ },
+ "pancevo/mite-topalovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Мите Топаловића",
+    "from": 1946,
+    "to": null,
+    "named_after": [
+     "Q16083608"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Кумановска",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Anton Hauber Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Кумановска",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Баторијева",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Báthory utcza / Bathori Gasse / Баторијева улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Rosmarin Gasse",
+    "from": 1855,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista",
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Ружмаринска улица, по трговачкој радњи „Код три рузмарина“ (помиње се 1809)."
+   }
+  ]
+ },
+ "pancevo/mladena-markova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Младена Маркова",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q11120867"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mladih-kaplara": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Младих каплара",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по „1300 каплара“, ђацима-добровољцима из Првог светског рата."
+   }
+  ]
+ },
+ "pancevo/mokrinska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Мокринска",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q941155"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/momcila-parausica": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Момчила Параушића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "013info-2019",
+     "wp-nagrada-gbp"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по песнику Момчилу Параушићу, добитнику Награде Градске библиотеке Панчево (1994)."
+   }
+  ]
+ },
+ "pancevo/momcila-popadica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Момчила Попадића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q12637232"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/moravska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Моравска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q211328"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/mose-pijade": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Моше Пијаде",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q453472"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/nadelska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Наделска",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q3334840"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/nadezde-petrovic": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Надежде Петровић",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q264453"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/nemanjina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Немањина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q298612"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/nikole-djurkovica": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Николе Ђурковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q16085440"
+    ],
+    "sources": [
+     "wp-rado-ide"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Никола Ђурковић је предводио панчевачко Дилетантско позоришно друштво."
+   }
+  ]
+ },
+ "pancevo/nikole-tesle": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Николе Тесле",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q9036"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/niska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Нишка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q129259"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/njegoseva": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Његошева",
+    "from": 1921,
+    "to": null,
+    "named_after": [
+     "Q362081"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Széchenyi utca",
+    "from": 1891,
+    "to": 1921,
+    "named_after": [
+     "Q279397"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Stockhaus Gasse",
+    "from": 1855,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/novosadska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Новосадска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q55630"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/novoseljanski-put": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Новосељански пут",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1190788"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/nusiceva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Нушићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q315136"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ohridska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Охридска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1223508"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/okicenog-pendzera": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Окићеног пенџера",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив (пенџер = прозор)."
+   }
+  ]
+ },
+ "pancevo/olge-petrov": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Олге Петров",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12756494"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/olge-smederevac": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Олге Смедеревац",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q61133198"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/olimpijskih-pobednika": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Олимпијских победника",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена олимпијским победницима."
+   }
+  ]
+ },
+ "pancevo/oplenacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Опленачка",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q2026996"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/oracka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Орачка",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По орачима."
+   }
+  ]
+ },
+ "pancevo/oraha": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ораха",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По ораху."
+   }
+  ]
+ },
+ "pancevo/orfelinova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Орфелинова",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q2983199"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/orhideja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Орхидеја",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По цвету орхидеји."
+   }
+  ]
+ },
+ "pancevo/oslobodjenja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ослобођења",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена ослобођењу."
+   }
+  ]
+ },
+ "pancevo/osogovska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Осоговска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1010089"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ozrenska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Озренска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по планини Озрен."
+   }
+  ]
+ },
+ "pancevo/paje-jovanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Паје Јовановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q260892"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/pancevacki-put": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачки пут",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q205432"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/pancevackih-dzezera": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких џезера",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким џез музичарима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-muzicara": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких музичара",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким музичарима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-pisaca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких писаца",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким писцима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-puskara": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких пушкара",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким пушкарима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-sampiona": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких шампиона",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким шампионима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-slikara": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких сликара",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким сликарима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-sportista": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких спортиста",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким спортистима."
+   }
+  ]
+ },
+ "pancevo/pancevackih-zanatlija": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Панчевачких занатлија",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена панчевачким занатлијама."
+   }
+  ]
+ },
+ "pancevo/pasterova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пастерова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q529"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/patrijarha-carnojevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Патријарха Чарнојевића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1280568"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/pelisterska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пелистерска",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q2008252"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/pelisterski-prosek": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пелистерски просек",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q2008252"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/pere-segedinca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пере Сегединца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1295432"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/petra-kocica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Петра Кочића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q715945"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/petra-preradovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Петра Прерадовића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q373915"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/petrogradska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Петроградска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Није утврђено да ли по Санкт Петербургу или по Петровграду (некадашњем називу Зрењанина)."
+   }
+  ]
+ },
+ "pancevo/pionirska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пионирска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По пионирима."
+   }
+  ]
+ },
+ "pancevo/plato-milana-mladenovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Плато Милана Младеновића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q104259"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по музичару Милану Младеновићу (Екатарина Велика); треба потврдити."
+   }
+  ]
+ },
+ "pancevo/plavog-cuperka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Плавог чуперка",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/plodnih-oranica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Плодних ораница",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/podgoricka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Подгоричка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q23564"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/poljska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пољска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Није утврђено да ли по пољу или по Пољској."
+   }
+  ]
+ },
+ "pancevo/presernova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Прешернова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1031"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/prespanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Преспанска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q204392"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/primorska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Приморска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По приморју."
+   }
+  ]
+ },
+ "pancevo/proletnja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Пролетња",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По пролећу."
+   }
+  ]
+ },
+ "pancevo/prosek-bratstva-jedinstva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Просек братства јединства",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q531855"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/prote-mateje-nenadovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Проте Матеје Ненадовића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q733518"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/prote-vase-zivkovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Проте Васе Живковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q7916301"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/prvomajska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Првомајска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q900013"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/radivoja-koraca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Радивоја Кораћа",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q613234"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/radnicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Радничка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По радницима."
+   }
+  ]
+ },
+ "pancevo/radoja-domanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Радоја Домановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1280278"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/raska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Рашка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Рашкој (области или средњовековној држави)."
+   }
+  ]
+ },
+ "pancevo/ratarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ратарска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По ратарима."
+   }
+  ]
+ },
+ "pancevo/ravanicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Раваничка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q911428"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ribarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Рибарска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q331432"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ritska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ритска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По риту (мочварном подручју)."
+   }
+  ]
+ },
+ "pancevo/rudjera-boskovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Руђера Бошковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q310757"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/ruzicastih-dimnjaka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ружичастих димњака",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/ruzina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ружина",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По ружи."
+   }
+  ]
+ },
+ "pancevo/sabacka": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Шабачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q204472"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Зрењанинска",
+    "from": 1971,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Крај периода није наведен у извору."
+   },
+   {
+    "name": "Црвена",
+    "from": null,
+    "to": 1971,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sajkaska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Шајкашка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q899289"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sandora-petefija": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Шандора Петефија",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q81219"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sarajevska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Сарајевска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q11194"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/save-sumanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Саве Шумановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q726025"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/savska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Савска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q14383"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sekelja-iz-bukovine": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Секеља из Буковине",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q851743"
+    ],
+    "sources": [
+     "osm",
+     "013info-2019"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Други просек братства-јединства",
+    "from": null,
+    "to": 2019,
+    "named_after": [],
+    "sources": [
+     "osm-old"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према OpenStreetMap-у."
+   }
+  ]
+ },
+ "pancevo/semberijska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Семберијска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q166852"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/serdar-janka-vukotica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Сердар Јанка Вукотића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1273676"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/severna": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Северна",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По страни света."
+   }
+  ]
+ },
+ "pancevo/sindjeliceva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Синђелићева",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q692749"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/skadarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Скадарска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Скадру (граду или језеру)."
+   }
+  ]
+ },
+ "pancevo/skopska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Скопска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q384"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/skrobara-trg-marsala-tita": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Скробара Трг маршала Тита",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив у OpenStreetMap-у изгледа као спој два назива; треба проверити."
+   }
+  ]
+ },
+ "pancevo/slavka-boksana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Славка Бокшана",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q97201161"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/slavnih-slovena": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Славних Словена",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена славним Словенима."
+   }
+  ]
+ },
+ "pancevo/slavonska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Славонска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q681964"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sokace": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Сокаче",
+    "from": 1953,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мали сокак (уличица)."
+   },
+   {
+    "name": "Лењинградска",
+    "from": 1944,
+    "to": 1953,
+    "named_after": [
+     "Q656"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Enges Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Вилзонова",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [
+     "Q34296"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Гизелина",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Gizela utcza / Gizella Gasse / Гизелина улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Jungfer Gasse",
+    "from": null,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/solunska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Солунска",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q1262377"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/spoljnostarcevacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Спољностарчевачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1068137"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/srbijanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Србијанска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Србији."
+   }
+  ]
+ },
+ "pancevo/sremska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Сремска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1309492"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/srpskih-junaka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Српских јунака",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећена српским јунацима."
+   }
+  ]
+ },
+ "pancevo/stara": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стара",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/starih-fijakera": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Старих фијакера",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По старим фијакерима."
+   }
+  ]
+ },
+ "pancevo/starosrbijanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Старосрбијанска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Старој Србији (историјском називу за јужне области)."
+   }
+  ]
+ },
+ "pancevo/stefana-stratimirovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стефана Стратимировића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3509236"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sterijina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стеријина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1287180"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stevana-hristica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стевана Христића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1284260"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stevana-milosavljevica": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стевана Милосављевића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q94911365"
+    ],
+    "sources": [
+     "013info-2019",
+     "wp-milosavljevic"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по сликару Стевану Милосављевићу, коме је Народни музеј Панчево посветио изложбе."
+   }
+  ]
+ },
+ "pancevo/stevana-mokranjca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стевана Мокрањца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q719121"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stevana-sremca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стевана Сремца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q559989"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stevana-supljikca": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стевана Шупљикца",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q377783"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stevice-jovanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стевице Јовановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12759671"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stojana-novakovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стојана Новаковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1276512"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/stojana-ristica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стојана Ристића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Стојан Ристић Нерон; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/stojana-trumica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стојана Трумића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q16087399"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/strazilovska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Стражиловска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1564410"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/studenicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Студеничка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q143042"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/suboticka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Суботичка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q170287"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/sumadijska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Шумадијска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q261430"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/suncana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Сунчана",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/svetog-save": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Светог Саве",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q138465"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/svetozara-manojlovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Светозара Манојловића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q61132136"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/svetozara-markovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Светозара Марковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q376036"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/svetozara-miletica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Светозара Милетића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1255113"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/svetozara-semica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Светозара Шемића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Светозар Шемић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/takovska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Таковска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1018639"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/tanaska-rajica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Танаска Рајића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3029419"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/timocka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Тимочка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q753919"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/topciderska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Топчидерска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q2065016"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/toplice-milana": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Топлице Милана",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q3502715"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/toplicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Топличка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По Топлици (области или реци)."
+   }
+  ]
+ },
+ "pancevo/toze-markovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Тозе Марковића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q12758672"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/trg-djordja-vajferta": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг Ђорђа Вајферта",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q216003"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/trg-djure-jaksica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг Ђуре Јакшића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q342124"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/trg-dr-zorana-djindjica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг др Зорана Ђинђића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q157131"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/trg-kralja-petra-i": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг краља Петра I",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q211827"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/trg-mucenika": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг мученика",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећен мученицима; догађај на који се односи још није истражен."
+   }
+  ]
+ },
+ "pancevo/trg-slobode": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Трг слободе",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Посвећен слободи. Година добијања данашњег назива није наведена у извору."
+   },
+   {
+    "name": "Трг маршала Тита",
+    "from": 1946,
+    "to": null,
+    "named_after": [
+     "Q9161"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Крај периода није наведен у извору."
+   },
+   {
+    "name": "Трг краља Александра",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [
+     "Q207384"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Prinz Eugen Platz",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [
+     "Q152428"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Трг краља Александра (Житни трг)",
+    "from": 1921,
+    "to": 1941,
+    "named_after": [
+     "Q207384"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Трг престолонаследника Александра",
+    "from": 1920,
+    "to": 1921,
+    "named_after": [
+     "Q207384"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Мала пијаца (Јелисаветин трг)",
+    "from": 1918,
+    "to": 1920,
+    "named_after": [
+     "Q150782"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Elizabeth Platz / Erzsébet tér / Јелисаветин трг",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [
+     "Q150782"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Kleiner Platz",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Мали трг; у званичним документима први пут се помиње 1822."
+   }
+  ]
+ },
+ "pancevo/trg-vasilija-filipovica-margelova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг Василија Филиповича Маргелова",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q677432"
+    ],
+    "sources": [
+     "021-margelov",
+     "wikidata"
+    ],
+    "status": "potvrdjeno",
+    "note": "Совјетски генерал чије су јединице крајем 1944. ослободиле Панчево."
+   }
+  ]
+ },
+ "pancevo/trg-xii-vojvodjanske-brigade": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Трг XII војвођанске бригаде",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q18674982"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/urosa-predica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Уроша Предића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q225840"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/utve-zlatokrile": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Утве Златокриле",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Утва златокрила, бајковита птица из српских народних песама."
+   }
+  ]
+ },
+ "pancevo/vajfertova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вајфертова",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q216003"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/valjevska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Ваљевска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q208015"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vardarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вардарска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q189596"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vase-pelagica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Васе Пелагића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1262144"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/velebitska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Велебитска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q223275"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/veljka-petrovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Вељка Петровића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q339501"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Стрелиште II ред",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према извору, назив је коришћен пре 1980."
+   }
+  ]
+ },
+ "pancevo/veljka-vlahovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вељка Влаховића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q317399"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vinogradarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Виноградарска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По виноградарима."
+   }
+  ]
+ },
+ "pancevo/vitomira-sudarskog": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Витомира Сударског",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Витомир Сударски; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/vizantijska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Византијска",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q12544"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vladimira-stojsina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Владимира Стојшина",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q110136821"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vladimira-zestica": {
+  "batch": 3,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Владимира Жестића",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-pokolj"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Вероватно по Владимиру Жестићу, једној од жртава немачког покоља у Панчеву у априлу 1941."
+   }
+  ]
+ },
+ "pancevo/vlasinska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Власинска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q2140169"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vocarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Воћарска",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По воћарима."
+   }
+  ]
+ },
+ "pancevo/vojislava-ilica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Војислава Илића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1287695"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vojvode-petra-bojovica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Војводе Петра Бојовића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q769787"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   },
+   {
+    "name": "Herrengasse",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се у предрачуну за калдрмисање из 1835."
+   }
+  ]
+ },
+ "pancevo/vojvode-radomira-putnika": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Војводе Радомира Путника",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q313133"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "ЈНА",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q272110"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Период није наведен у извору."
+   },
+   {
+    "name": "Kaiser Strasse",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се у предрачуну за калдрмисање из 1835."
+   }
+  ]
+ },
+ "pancevo/vojvode-zivojina-misica": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Војводе Живојина Мишића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1138038"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Година враћања назива по војводи Мишићу није наведена у извору."
+   },
+   {
+    "name": "Народног фронта",
+    "from": 1946,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Крај периода није наведен у извору."
+   },
+   {
+    "name": "Војводе Мишића",
+    "from": 1944,
+    "to": 1946,
+    "named_after": [
+     "Q1138038"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Franz List Gasse",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [
+     "Q41309"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Деакова",
+    "from": 1918,
+    "to": 1921,
+    "named_after": [
+     "Q508823"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno",
+    "note": "Период 1921–1941 није наведен у извору."
+   },
+   {
+    "name": "Deák utcza / Deak Gasse / Деакова улица",
+    "from": 1891,
+    "to": 1918,
+    "named_after": [
+     "Q508823"
+    ],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Krebs Gasse",
+    "from": 1855,
+    "to": 1891,
+    "named_after": [],
+    "sources": [
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vojvodjanska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Војвођанска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q44749"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vojvodjanski-bulevar": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Војвођански булевар",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q44749"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vrednih-paora": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вредних паора",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По паорима (војвођански назив за земљораднике)."
+   }
+  ]
+ },
+ "pancevo/vrsacka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вршачка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q209329"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vuka-grgurevica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вука Гргуревића",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q376435"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vuka-karadzica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вука Караџића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q202815"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/vukanova": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Вуканова",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q648277"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zapadna": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Западна",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q679"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zarka-zrenjanina": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Жарка Зрењанина",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q393415"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zelenog-ruzmarina": {
+  "batch": 2,
+  "history_status": "partial",
+  "periods": [
+   {
+    "name": "Зеленог рузмарина",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q122679"
+    ],
+    "sources": [
+     "osm",
+     "013info-2019"
+    ],
+    "status": "potvrdjeno"
+   },
+   {
+    "name": "Јоакима Вујића",
+    "from": null,
+    "to": 2019,
+    "named_after": [
+     "Q1269140"
+    ],
+    "sources": [
+     "osm-old"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Према OpenStreetMap-у; вероватно део улице који је 2019. добио нови назив."
+   }
+  ]
+ },
+ "pancevo/zeleznicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Железничка",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По железници."
+   }
+  ]
+ },
+ "pancevo/zetska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Зетска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q196830"
+    ],
+    "sources": [
+     "osm"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zicka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Жичка",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q1283823"
+    ],
+    "sources": [
+     "wikidata",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zitnih-polja": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Житних поља",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "По житним пољима."
+   }
+  ]
+ },
+ "pancevo/zlatarska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Златарска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q953591"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zlatiborska": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Златиборска",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q207143"
+    ],
+    "sources": [
+     "wikidata"
+    ],
+    "status": "nepotvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zlatnih-njiva": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Златних њива",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/zlatokrilih-ptica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Златокрилих птица",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ },
+ "pancevo/zmaj-jove-jovanovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Змај Јове Јовановића",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q362089"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zmaja-ognjenog-vuka": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Змаја Огњеног Вука",
+    "from": 2019,
+    "to": null,
+    "named_after": [
+     "Q376435"
+    ],
+    "sources": [
+     "wikidata",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Змај Огњени Вук је народно име деспота Вука Гргуревића."
+   }
+  ]
+ },
+ "pancevo/zorana-duskovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Зорана Душковића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Зоран Душковић; ко је била ова особа још није истражено."
+   }
+  ]
+ },
+ "pancevo/zorana-petrovica": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Зорана Петровића",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив по особи Зоран Петровић; има више особа тог имена, није утврђено о коме је реч."
+   }
+  ]
+ },
+ "pancevo/zore-petrovic": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Зоре Петровић",
+    "from": null,
+    "to": null,
+    "named_after": [
+     "Q8074304"
+    ],
+    "sources": [
+     "osm",
+     "wp-lista"
+    ],
+    "status": "potvrdjeno"
+   }
+  ]
+ },
+ "pancevo/zvezdanog-neba": {
+  "batch": 1,
+  "history_status": "todo",
+  "periods": [
+   {
+    "name": "Звезданог неба",
+    "from": 2019,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "osm-naziv",
+     "013info-2019"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Описни назив."
+   }
+  ]
+ }
+}
