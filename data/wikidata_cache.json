@@ -211,6 +211,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2",
     "fetched": "2026-11-28"
   },
+  "Q11158833": {
+    "label_sr": "Рифат Бурџевић",
+    "label_en": null,
+    "description_sr": "Народни херој",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1913,
+    "died": 1942,
+    "gender": "m",
+    "image": "Nh burdzevic rifat.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B8%D1%84%D0%B0%D1%82_%D0%91%D1%83%D1%80%D1%9F%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q11194": {
     "label_sr": "Сарајево",
     "label_en": "Sarajevo",
@@ -705,6 +720,19 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%90%D1%80%D0%B0%D1%87%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q12757918": {
+    "label_sr": "Пролетерске бригаде",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B5_%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B5",
+    "fetched": "2026-11-28"
+  },
   "Q12758672": {
     "label_sr": "Светозар Марковић Тоза",
     "label_en": "Svetozar Marković Toza",
@@ -883,6 +911,21 @@
     "gender": "m",
     "image": "Aleksa Santic (cropped).JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q1286870": {
+    "label_sr": null,
+    "label_en": "Edmund Steinacker",
+    "description_sr": null,
+    "description_en": "Hungarian politician (1838-1929)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1838,
+    "died": 1929,
+    "gender": "m",
+    "image": "Edmund-Steinacker.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-11-28"
   },
   "Q1287180": {
@@ -1160,6 +1203,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9A%D0%BE%D0%B2%D0%B0%D1%87%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q14702636": {
+    "label_sr": "Слободан Пенезић Крцун",
+    "label_en": "Slobodan Penezić",
+    "description_sr": "комунистички револуционар, партизан, политичар и народни херој",
+    "description_en": "Yugoslavian communist politician",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1918,
+    "died": 1964,
+    "gender": "m",
+    "image": "Stevan Kragujevic, Slobodan Penezic Krcun.JPG",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0%D0%BD_%D0%9F%D0%B5%D0%BD%D0%B5%D0%B7%D0%B8%D1%9B_%D0%9A%D1%80%D1%86%D1%83%D0%BD",
+    "fetched": "2026-11-28"
+  },
   "Q14763580": {
     "label_sr": "Милан Ћурчин",
     "label_en": "Milan Ćurčin",
@@ -1175,6 +1233,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%8B%D1%83%D1%80%D1%87%D0%B8%D0%BD",
     "fetched": "2026-11-28"
   },
+  "Q150782": {
+    "label_sr": "Елизабета Баварска",
+    "label_en": "Empress Elisabeth of Austria",
+    "description_sr": "царица Аустрије, супруга Франца Јозефа од 1854. до 1898.",
+    "description_en": "Empress of Austria and Queen of Hungary from 1854 to 1898 (1837–1898)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1837,
+    "died": 1898,
+    "gender": "z",
+    "image": "Isabel da Áustria 1867.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%95%D0%BB%D0%B8%D0%B7%D0%B0%D0%B1%D0%B5%D1%82%D0%B0_%D0%91%D0%B0%D0%B2%D0%B0%D1%80%D1%81%D0%BA%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q15240326": {
     "label_sr": "Иван Косанчић",
     "label_en": "Ivan Kosančić",
@@ -1188,6 +1261,36 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%9A%D0%BE%D1%81%D0%B0%D0%BD%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q152428": {
+    "label_sr": "Еуген Савојски",
+    "label_en": "Eugene of Savoy",
+    "description_sr": null,
+    "description_en": "prince of the house of Savoy, then commander in chief of the armies of the Holy Roman Empire (1663-1736)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1663,
+    "died": 1736,
+    "gender": "m",
+    "image": "Godfrey Kneller Eugen von Savoyen 1712.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%95%D1%83%D0%B3%D0%B5%D0%BD_%D0%A1%D0%B0%D0%B2%D0%BE%D1%98%D1%81%D0%BA%D0%B8",
+    "fetched": "2026-11-28"
+  },
+  "Q155074": {
+    "label_sr": "Георги Димитров",
+    "label_en": "Georgi Dimitrov",
+    "description_sr": null,
+    "description_en": "Bulgarian politician (1882–1949)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1882,
+    "died": 1949,
+    "gender": "m",
+    "image": "Georgi Dimitrow.png",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2",
     "fetched": "2026-11-28"
   },
   "Q1561024": {
@@ -1565,6 +1668,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B7%D0%B0%D1%80%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q181333": {
+    "label_sr": "Ференц II Ракоци",
+    "label_en": "Francis II Rákóczi",
+    "description_sr": "мађарски феудалац, трансилванијски војвода",
+    "description_en": "leader of the Hungarian uprising against the Habsburgs in 1703–1711",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1676,
+    "died": 1735,
+    "gender": "m",
+    "image": "II. Rákóczi Ferenc Mányoki.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B5%D0%BD%D1%86_II_%D0%A0%D0%B0%D0%BA%D0%BE%D1%86%D0%B8",
+    "fetched": "2026-11-28"
+  },
   "Q18674982": {
     "label_sr": "Дванаеста војвођанска ударна бригада",
     "label_en": "Twelfth Vojvodina Brigade",
@@ -1835,6 +1953,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BF%D1%81%D0%BA%D0%B0_%D0%BA%D0%BB%D0%B8%D1%81%D1%83%D1%80%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q207384": {
+    "label_sr": "Александар I Карађорђевић",
+    "label_en": "Alexander I of Yugoslavia",
+    "description_sr": "српски и југословенски владар",
+    "description_en": "Prince regent of Kingdom of Serbia and later King of Yugoslavia 1921–34",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1888,
+    "died": 1934,
+    "gender": "m",
+    "image": "Propriété d' Albert Kahn , Boulogne , France S .A .R Alexandre , Prince Régent du Royaume des Serbes , Croates et Slovènes.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B0%D1%80_I_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
   "Q207468": {
     "label_sr": "Бока Которска",
     "label_en": "Bay of Kotor",
@@ -2000,6 +2133,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%87%D0%B2%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q234002": {
+    "label_sr": "Марија Валерија од Аустрије",
+    "label_en": "Archduchess Marie Valerie of Austria",
+    "description_sr": null,
+    "description_en": "Austrian archduchess (1868-1924)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1868,
+    "died": 1924,
+    "gender": "z",
+    "image": "Maria Valeria austria 1890.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8%D1%98%D0%B0_%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%BE%D0%B4_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%98%D0%B5",
+    "fetched": "2026-11-28"
+  },
   "Q23564": {
     "label_sr": "Подгорица",
     "label_en": "Podgorica",
@@ -2155,6 +2303,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0_%D0%90%D0%BD%D0%B6%D1%83%D1%98%D1%81%D0%BA%D0%B0",
     "fetched": "2026-11-28"
   },
+  "Q272110": {
+    "label_sr": "Југословенска народна армија",
+    "label_en": "Yugoslav People's Army",
+    "description_sr": "Оружана сила Социјалистичке Федеративне Републике Југославије",
+    "description_en": "1945-1992 combined military forces of Yugoslavia",
+    "instance_of": [
+      "Q772547"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0_%D0%B0%D1%80%D0%BC%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-28"
+  },
   "Q2745464": {
     "label_sr": "Гргур Бранковић",
     "label_en": "Grgur Branković",
@@ -2168,6 +2331,21 @@
     "gender": "m",
     "image": "Grgur Branković, Esphigmenou charter (1429).jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D1%80%D0%B3%D1%83%D1%80_%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q279397": {
+    "label_sr": "Иштван Сечењи",
+    "label_en": "István Széchenyi",
+    "description_sr": null,
+    "description_en": "Hungarian nobleman, writer, politician and national revivalist (1791–1860)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1791,
+    "died": 1860,
+    "gender": "m",
+    "image": "István Széchenyi.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D1%88%D1%82%D0%B2%D0%B0%D0%BD_%D0%A1%D0%B5%D1%87%D0%B5%D1%9A%D0%B8",
     "fetched": "2026-11-28"
   },
   "Q2887763": {
@@ -2607,6 +2785,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D0%B0_%D0%94%D0%B0%D0%BD%D0%B8%D1%87%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q34296": {
+    "label_sr": "Вудро Вилсон",
+    "label_en": "Woodrow Wilson",
+    "description_sr": "28. председник САД (1913—21)",
+    "description_en": "28th President of the United States (1913–1921)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1856,
+    "died": 1924,
+    "gender": "m",
+    "image": "President Woodrow Wilson Harris & Ewing (3x4 cropped b).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%B4%D1%80%D0%BE_%D0%92%D0%B8%D0%BB%D1%81%D0%BE%D0%BD",
+    "fetched": "2026-11-28"
+  },
   "Q346960": {
     "label_sr": "Стефан Владислав",
     "label_en": "Stephen Vladislav I of Serbia",
@@ -2665,6 +2858,21 @@
     "gender": "m",
     "image": "Portret Stefana Stratimirovića (1757 - 1836).jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82_%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_(%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%9B)",
+    "fetched": "2026-11-28"
+  },
+  "Q35892": {
+    "label_sr": "Петар Драпшин",
+    "label_en": "Petar Drapšin",
+    "description_sr": "учесник Шпанског грађанског рата и Народноослободилачке борбе, генерал-лајтнант ЈА",
+    "description_en": "Yugoslav Partisan lieutenant general (1914－1945)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1914,
+    "died": 1945,
+    "gender": "m",
+    "image": "Petar Drapšin.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%94%D1%80%D0%B0%D0%BF%D1%88%D0%B8%D0%BD",
     "fetched": "2026-11-28"
   },
   "Q362081": {
@@ -2879,6 +3087,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D0%B1%D1%99%D0%B5",
     "fetched": "2026-11-28"
   },
+  "Q41309": {
+    "label_sr": "Франц Лист",
+    "label_en": "Franz Liszt",
+    "description_sr": "мађарски композитор епохе романтизма, мајстор на клавиру",
+    "description_en": "Hungarian romantic composer and virtuoso pianist (1811-1886)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1811,
+    "died": 1886,
+    "gender": "m",
+    "image": "FLisztFXD.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86_%D0%9B%D0%B8%D1%81%D1%82",
+    "fetched": "2026-11-28"
+  },
   "Q4237601": {
     "label_sr": "Драгомир Кранчевић",
     "label_en": "Dragomir Krančević",
@@ -2907,6 +3130,21 @@
     "gender": "m",
     "image": "Mihailo Obrenović III.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%BE_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-28"
+  },
+  "Q434257": {
+    "label_sr": "Јосип Јурај Штросмајер",
+    "label_en": "Josip Juraj Strossmayer",
+    "description_sr": "хрватски бискуп и политичар, културни радник и писац",
+    "description_en": "Croatian Roman Catholic bishop, benefactor and politician (1815–1905)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1815,
+    "died": 1905,
+    "gender": "m",
+    "image": "Josip Juraj Strossmayer2.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%81%D0%B8%D0%BF_%D0%88%D1%83%D1%80%D0%B0%D1%98_%D0%A8%D1%82%D1%80%D0%BE%D1%81%D0%BC%D0%B0%D1%98%D0%B5%D1%80",
     "fetched": "2026-11-28"
   },
   "Q439595": {
@@ -3011,6 +3249,21 @@
     "gender": null,
     "image": "Flores.gif",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B2%D0%B5%D1%82",
+    "fetched": "2026-11-28"
+  },
+  "Q508823": {
+    "label_sr": null,
+    "label_en": "Ferenc Deák",
+    "description_sr": null,
+    "description_en": "Hungarian politician (1803-1876)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1803,
+    "died": 1876,
+    "gender": "m",
+    "image": "Portrait of Ferenc Deák.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-11-28"
   },
   "Q528042": {
@@ -3464,6 +3717,33 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB",
     "fetched": "2026-11-28"
   },
+  "Q656": {
+    "label_sr": "Санкт Петербург",
+    "label_en": "Saint Petersburg",
+    "description_sr": "други највећи град у Русији",
+    "description_en": "federal city and former capital of Russia",
+    "instance_of": [
+      "Q183342",
+      "Q1549591",
+      "Q4442912",
+      "Q129268952",
+      "Q51929311",
+      "Q7930989",
+      "Q43263",
+      "Q1637706",
+      "Q1637706",
+      "Q105742499",
+      "Q200250",
+      "Q134445478",
+      "Q2264924"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Peter & Paul fortress in SPB 03.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3",
+    "fetched": "2026-11-28"
+  },
   "Q663824": {
     "label_sr": "Коста Абрашевић",
     "label_en": "Kosta Abrašević",
@@ -3647,6 +3927,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%9A%D0%BE%D1%87%D0%B8%D1%9B",
     "fetched": "2026-11-28"
   },
+  "Q715968": {
+    "label_sr": "Матија Губец",
+    "label_en": "Matija Gubec",
+    "description_sr": "загорски устаник",
+    "description_en": "Croatian revolutionary from 16th century",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1538,
+    "died": 1573,
+    "gender": "m",
+    "image": "Matija Gubec statue head closeup.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%93%D1%83%D0%B1%D0%B5%D1%86",
+    "fetched": "2026-11-28"
+  },
   "Q719121": {
     "label_sr": "Стеван Стојановић Мокрањац",
     "label_en": "Stevan Stojanović Mokranjac",
@@ -3781,6 +4076,21 @@
     "gender": null,
     "image": "Planina Avala.JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D0%BB%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q79061": {
+    "label_sr": null,
+    "label_en": "Adam Müller-Guttenbrunn",
+    "description_sr": null,
+    "description_en": "Austrian politician (1852-1923)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1852,
+    "died": 1923,
+    "gender": "m",
+    "image": "Adam Müller-Guttenbrunn.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-11-28"
   },
   "Q7916301": {
@@ -3921,6 +4231,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BA%D0%B5%D1%99%D0%B8_%D0%B8%D0%B7_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B5",
     "fetched": "2026-11-28"
   },
+  "Q855": {
+    "label_sr": "Јосиф Стаљин",
+    "label_en": "Joseph Stalin",
+    "description_sr": "вођа Совјетског Савеза (1924—53)",
+    "description_en": "politician and leader of the Union of Soviet Socialist Republics from 1924 to 1953",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1878,
+    "died": 1953,
+    "gender": "m",
+    "image": "Joseph Stalin official portrait.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%81%D0%B8%D1%84_%D0%A1%D1%82%D0%B0%D1%99%D0%B8%D0%BD",
+    "fetched": "2026-11-28"
+  },
   "Q859564": {
     "label_sr": "Цер",
     "label_en": "Cer",
@@ -4011,6 +4336,21 @@
     "gender": null,
     "image": "Monastery Ravanica.JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%A0%D0%B0%D0%B2%D0%B0%D0%BD%D0%B8%D1%86%D0%B0",
+    "fetched": "2026-11-28"
+  },
+  "Q9161": {
+    "label_sr": "Јосип Броз Тито",
+    "label_en": "Josip Broz Tito",
+    "description_sr": "југословенски комунистички револуционар и државник",
+    "description_en": "Yugoslav revolutionary and statesman (1892−1980)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1892,
+    "died": 1980,
+    "gender": "m",
+    "image": "Josip Broz Tito uniform portrait.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%81%D0%B8%D0%BF_%D0%91%D1%80%D0%BE%D0%B7_%D0%A2%D0%B8%D1%82%D0%BE",
     "fetched": "2026-11-28"
   },
   "Q938402": {
