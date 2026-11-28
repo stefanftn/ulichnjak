@@ -1,0 +1,9 @@
+{
+  "id": "pancevo",
+  "name": "Панчево",
+  "osm_relation_id": null,
+  "center": [20.6403, 44.8708],
+  "zoom": 13.5,
+  "geometry_format": "geojson",
+  "scope_note": "Само градско подручје, без околних насеља"
+}

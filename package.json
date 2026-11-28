@@ -1,0 +1,11 @@
+{
+  "name": "ulichnjak",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "fetch": "node scripts/fetch-city.mjs",
+    "serve": "node scripts/build.mjs && npx --yes http-server _site -p 8080 -c-1"
+  }
+}

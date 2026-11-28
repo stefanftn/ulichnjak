@@ -1,0 +1,137 @@
+:root {
+  --plate: #1d3f72;        /* plava tabla sa nazivom ulice */
+  --plate-ink: #ffffff;
+  --paper: #fbf8f2;
+  --ink: #1f2329;
+  --muted: #6b7280;
+  --line: #e6e0d4;
+  --history: #1d5fbf;
+  --current: #d08a12;
+  --none: #a3a9b1;
+  --selected: #e4472b;
+  --ok: #2f7d4f;
+  --warn: #9a6a00;
+  --serif: Georgia, "Noto Serif", "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --topbar-h: 56px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: var(--sans); color: var(--ink); background: var(--paper); overflow: hidden; }
+#map { position: fixed; inset: var(--topbar-h) 0 0 0; }
+
+/* Gornja traka */
+.topbar {
+  position: fixed; top: 0; left: 0; right: 0; height: var(--topbar-h); z-index: 10;
+  display: flex; align-items: center; gap: 12px; padding: 0 12px;
+  padding-top: env(safe-area-inset-top);
+  background: var(--paper); border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.brand-plate {
+  font-family: var(--serif); font-weight: 700; font-size: 17px; letter-spacing: .3px;
+  color: var(--plate-ink); background: var(--plate); padding: 3px 10px; border-radius: 4px;
+  box-shadow: inset 0 0 0 2px var(--plate), inset 0 0 0 3.5px #fff;
+}
+.brand-city { font-family: var(--serif); font-size: 16px; color: var(--muted); white-space: nowrap; }
+.search { position: relative; flex: 1; max-width: 420px; margin-left: auto; }
+.search input {
+  width: 100%; height: 38px; padding: 0 12px; font: inherit; font-size: 15px;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink);
+}
+.search input:focus { outline: 2px solid var(--plate); outline-offset: -1px; }
+.search-results {
+  position: absolute; top: 42px; left: 0; right: 0; margin: 0; padding: 4px 0; list-style: none;
+  background: #fff; border: 1px solid var(--line); border-radius: 8px; max-height: 60vh; overflow: auto;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.search-results li { padding: 8px 12px; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+.search-results li[aria-selected="true"], .search-results li:hover { background: #f1ede4; }
+.search-results .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.search-results .empty { color: var(--muted); cursor: default; }
+.script-toggle {
+  flex: none; height: 38px; padding: 0 4px; border: 1px solid var(--line); border-radius: 8px; background: #fff;
+  font: 600 15px var(--serif); cursor: pointer; display: flex; gap: 2px; align-items: center;
+}
+.script-toggle span { padding: 4px 8px; border-radius: 5px; color: var(--muted); }
+body[data-script="cyr"] .script-toggle [data-script="cyr"],
+body[data-script="lat"] .script-toggle [data-script="lat"] { background: var(--plate); color: #fff; }
+
+/* Legenda */
+.legend {
+  position: fixed; left: 12px; bottom: 28px; z-index: 5; background: rgba(251,248,242,.95);
+  border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; line-height: 1.7;
+}
+.legend .sw { display: inline-block; width: 22px; height: 4px; border-radius: 2px; margin-right: 8px; vertical-align: middle; }
+.sw-history { background: var(--history); height: 5px !important; }
+.sw-current { background: var(--current); }
+.sw-none { background: var(--none); }
+.legend-stats { color: var(--muted); border-top: 1px solid var(--line); margin-top: 4px; padding-top: 4px; }
+
+/* Kartica ulice */
+.card {
+  position: fixed; z-index: 20; top: calc(var(--topbar-h) + 12px); right: 12px; bottom: 12px; width: 400px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: auto;
+  box-shadow: 0 12px 32px rgba(0,0,0,.18); padding: 18px 18px 24px;
+}
+.card-close {
+  position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border: 0; border-radius: 50%;
+  background: rgba(0,0,0,.06); font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink);
+}
+.card-handle { display: none; }
+.street-plate {
+  display: inline-block; max-width: calc(100% - 36px);
+  font-family: var(--serif); font-weight: 700; font-size: 22px; line-height: 1.2;
+  color: var(--plate-ink); background: var(--plate); padding: 10px 14px; border-radius: 6px;
+  box-shadow: inset 0 0 0 3px var(--plate), inset 0 0 0 5px #fff, 0 2px 0 rgba(0,0,0,.15);
+}
+.street-kind { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+.card h3 { font-family: var(--serif); font-size: 15px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 22px 0 8px; font-weight: 600; }
+.namesake { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; display: flex; gap: 12px; }
+.namesake img { width: 64px; height: 80px; object-fit: cover; border-radius: 6px; flex: none; background: #eee; }
+.namesake-name { font-family: var(--serif); font-size: 18px; font-weight: 700; }
+.namesake-years { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.namesake-bio { margin: 6px 0 0; font-size: 14px; line-height: 1.5; }
+.namesake a { font-size: 13px; color: var(--plate); }
+.descriptive { font-size: 14.5px; line-height: 1.5; }
+
+.timeline { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 2px solid var(--line); }
+.timeline li { position: relative; padding: 0 0 16px 4px; }
+.timeline li::before {
+  content: ""; position: absolute; left: -25px; top: 4px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--history);
+}
+.timeline li.now::before { background: var(--history); }
+.tl-years { font-size: 12.5px; font-weight: 600; color: var(--muted); letter-spacing: .3px; }
+.tl-name { font-family: var(--serif); font-size: 16.5px; font-weight: 700; margin-top: 1px; }
+.tl-after { font-size: 13.5px; margin-top: 2px; }
+.tl-note { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.45; }
+.badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; margin-left: 6px; vertical-align: 2px; }
+.badge.ok { background: #e3f1e8; color: var(--ok); }
+.badge.unsure { background: #fbefd5; color: var(--warn); }
+.src-refs { font-size: 11.5px; color: var(--muted); }
+.src-refs a { color: var(--muted); }
+.sources { font-size: 12.5px; color: var(--muted); padding-left: 18px; margin: 0; line-height: 1.5; }
+.sources a { color: var(--plate); word-break: break-word; }
+.empty-state { background: #fff; border: 1px dashed var(--line); border-radius: 10px; padding: 14px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.osm-hint { margin-top: 10px; color: var(--ink); }
+
+.loading { position: fixed; inset: 0; display: grid; place-items: center; background: var(--paper); z-index: 50; font-family: var(--serif); color: var(--muted); }
+.loading[hidden] { display: none; }
+.maplibregl-ctrl-attrib { font-size: 11px; }
+
+/* Telefon: kartica kao donji list */
+@media (max-width: 700px) {
+  :root { --topbar-h: 52px; }
+  .brand-city { display: none; }
+  .brand-plate { font-size: 15px; }
+  .search { max-width: none; }
+  .legend { bottom: 24px; font-size: 11.5px; left: 8px; }
+  .card {
+    top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 72vh; border-radius: 16px 16px 0 0;
+    padding: 10px 16px calc(24px + env(safe-area-inset-bottom));
+  }
+  .card-handle { display: block; width: 44px; height: 5px; border-radius: 3px; background: #d6d0c4; margin: 0 auto 12px; }
+  .street-plate { font-size: 19px; }
+  body.card-open .legend { display: none; }
+}

@@ -1,0 +1,56 @@
+name: Fetch city data
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "ID grada (npr. pancevo). Prazno = svi gradovi iz data/cities.json"
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - "data/cities/*/city.json"
+      - "data/cities/*/names.json"
+      - "data/cities/*/street_overrides.json"
+      - "scripts/fetch-city.mjs"
+  schedule:
+    - cron: "17 3 1 * *" # jednom mesečno osvežavanje iz OSM-a
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-city
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Povuci podatke
+        run: |
+          if [ -n "${{ github.event.inputs.city }}" ]; then
+            CITIES="${{ github.event.inputs.city }}"
+          else
+            CITIES=$(node -e "console.log(require('./data/cities.json').map(c=>c.id).join(' '))")
+          fi
+          for c in $CITIES; do
+            echo "::group::$c"
+            node scripts/fetch-city.mjs "$c"
+            echo "::endgroup::"
+          done
+      - name: Validacija
+        run: node scripts/validate.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898183+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nema promena"; exit 0; fi
+          git commit -m "data: osveženi OSM i Wikidata podaci"
+          git pull --rebase origin main
+          git push
