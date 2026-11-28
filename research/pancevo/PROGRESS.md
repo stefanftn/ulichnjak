@@ -1,0 +1,47 @@
+# Pančevo — research progress
+
+Status: **batch 0 (source discovery) done, no data written to `names.json` yet.**
+
+## Sources found (usable)
+
+| id (planned) | Source | What it gives | License / notes |
+|---|---|---|---|
+| `osm` | OpenStreetMap `name:etymology:wikidata` | namesake for 145 of 393 streets | ODbL, cite OSM |
+| `osm-old` | OpenStreetMap `old_name` | 6 streets with a former name | ODbL |
+| `wp-lista` | sr.wikipedia „Списак улица у Панчеву“ (revision 31603342) | namesake text for ~40 streets, **former names with years for 38 streets** | CC BY-SA, cite page + revision |
+| `013info-2019` | 013info.rs, 23 Nov 2019, „Znate li gde će biti Ulica plavog čuperka…“ https://013info.rs/pancevo/drustvo/evo-gde-ce-se-nalaziti-nove-ulice-u-pancevu/ | ~95 streets newly named in 2019 → `from: 2019` | news; facts only |
+| `021-2019` | 021.rs, 19 Apr 2019, „Pančevo briše Štrosmajerovu, dobija Lalošku ulicu“ | Štrosmajerova → Miloša Crnjanskog | news |
+| `tportal-2019` | tportal.hr, 30 May 2019 | Štrosmajerova and Matije Gupca renamed after Crnjanski and Dragutin Ilkić Birta | news |
+| `pancevocity-2017` | Pančevo.city, D. Mergel, Sep 2017 | Matije Gupca → Dragutina Ilkića Birte; Trg vojvođanskih brigada; Mučenička | opinion article, facts only |
+| `021-margelov` | 021.rs, „Trg dobija naziv po generalu Vasiliju Filipoviču Margelovu“ | namesake of the Margelov square | news |
+| `staropancevo` | staropancevo.rs „ArhiVesnik“ https://staropancevo.rs/a | archival first mentions: Kleiner Platz (Trg slobode, 1822), Rosmarin (Mite Topalovića, until 1891), Sieben Schwaben (Karađorđeva, 1818), Herrengasse (Vojvode Bojovića), Schiffgasse (Dr Kasapinovića), Kaiser Strasse (Vojvode Putnika) – all mentioned 1835 | page is long, only first 100k chars read so far → **read the rest (offset 100000)** |
+
+## Sources NOT to use
+
+- **Ulice istorije / Ulice Pančeva** (uliceistorije.rs, ulicepanceva.in.rs, udruženje „Pansej“): their terms forbid automated collection without written consent. Do not scrape or systematically read it. The user may contact them for cooperation.
+
+## Wikidata matches for streets without OSM etymology
+
+Done via `wbsearchentities` (sr) for 175 names. Confident matches (person/place → QID) to be written in batch 1.
+Ambiguous or not found (need web research): Божидар Вујић, Бора Радић, Борислав Петров Браца, Борислав Шипош,
+Витомир Сударски, Владимир Жестић, Борислав Јанкулов, Васа Богданов (historian 1902–1967 per wp-lista), Жарко Фогараш,
+Драгутин Илкић Бирта, Ђура Николајевић, Зоран Душковић, Зоран Петровић (which one?), Иво Курјачки, Игњат Барајевац,
+Јоан Флора, Јова Максин, Јовица Безуљевић, Коста Милутиновић, Марија и Лазар Драгичевић, Миливоје Ђорђевић, Мита Ранков,
+Мита Петровић, Момчило Параушић, Светозар Шемић, Стојан Ристић Нерон, Феликс Милекер, „Мира Маре“, Плато Милана Младеновића (which Milan Mladenović?),
+Стеван Милосављевић (doctor or painter?), Никола Ђурковић (musician 1812–1876?).
+
+## Batches
+
+| # | Scope | Status | Commit |
+|---|---|---|---|
+| 0 | source discovery | done | |
+| 1 | current-name origin for all 393 streets | todo | |
+| 2 | former names: wp-lista, OSM old_name, 2019 decisions, staropancevo | todo | |
+| 3+ | local personalities (list above), ~20 per batch | todo | |
+
+## Notes for next batches
+
+1. **Batch 1** – write current-name origin for all 393 streets (OSM + Wikidata matches + descriptive names), status `nepotvrdjeno` where only inferred.
+2. **Batch 2** – former names from `wp-lista` (38 streets) + OSM old_name + 2019 decisions + staropancevo.
+3. **Batch 3+** – local personalities without Wikidata (list above), 20 per batch.
+4. Later – read remaining part of staropancevo, look for digitized „Gassen und Straßennamen der Stadt Pantschowa“ (1941) and Rankov „Ulice i trgovi Pančeva“ (1982) in public libraries/archives.
