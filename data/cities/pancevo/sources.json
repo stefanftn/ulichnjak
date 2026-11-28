@@ -41,5 +41,30 @@
     "year": 2017,
     "url": "https://www.pancevo.city/na-granici/ulicne-table-nazivi-trgova-na-meti-diletanata-revizionista/",
     "type": "clanak"
+  },
+  "osm-old": {
+    "title": "OpenStreetMap — ознака old_name",
+    "url": "https://www.openstreetmap.org/copyright",
+    "type": "osm"
+  },
+  "021-2019": {
+    "title": "Pančevo briše Štrosmajerovu, dobija Lalošku ulicu",
+    "author": "021.rs / 013info",
+    "year": 2019,
+    "url": "https://www.021.rs/info/vojvodina/212645/pancevo-brise-strosmajerovu-dobija-lalosku-ulicu",
+    "type": "clanak"
+  },
+  "tportal-2019": {
+    "title": "Banatski Hrvati prosvjeduju zbog promjene naziva ulica u Pančevu",
+    "author": "tportal.hr",
+    "year": 2019,
+    "url": "https://www.tportal.hr/vijesti/clanak/banatski-hrvati-prosvjeduju-zbog-promjene-naziva-ulica-u-pancevu-20190530",
+    "type": "clanak"
+  },
+  "staropancevo": {
+    "title": "ArhiVesnik — pančevačke vesti iz daleke prošlosti",
+    "author": "Staro Pančevo",
+    "url": "https://staropancevo.rs/a",
+    "type": "web"
   }
 }

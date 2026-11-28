@@ -1,6 +1,6 @@
 # Pančevo — research progress
 
-Status: **batch 1 done** — current-name origin for all 393 streets (168 confirmed, 225 unconfirmed). Next: batch 2.
+Status: **batch 2 done** — current-name origin for all 393 streets; former names for 46 streets. Next: batch 3 (local personalities).
 
 ## Sources found (usable)
 
@@ -36,10 +36,13 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 |---|---|---|---|
 | 0 | source discovery | done | |
 | 1 | current-name origin for all 393 streets (`batch1.py`); 87 streets get `from: 2019` from the 2019 decision | done | see git log |
-| 2 | former names: wp-lista, OSM old_name, 2019 decisions, staropancevo | todo | |
+| 2 | former names: wp-lista (38), OSM old_name (6), 2017–2019 renamings, staropancevo (`batch2.py`) | done | see git log |
 | 3+ | local personalities (list above), ~20 per batch | todo | |
 
 ## Notes for next batches
+
+- Batch 2: wp-lista gives the same old names (Király utca, Floriani Gasse) for both Karađorđeva and Cara Lazara → marked unconfirmed, needs another source.
+- staropancevo.rs: only the first 100k characters were read; the rest (offset 100000) may contain more 19th-century names.
 
 - Batch 1 notes: 2019 list names not found in OSM: „Banatskih vetrenjača“, „Đorđa Vlajića“ (maybe outside the boundary or not yet mapped).
 - Kranjčevićeva: poet Silvije Strahimir Kranjčević or Pančevo violinist Dragomir Krančević? (2019 list, Pančevo-themed batch → probably the violinist; needs a source).
