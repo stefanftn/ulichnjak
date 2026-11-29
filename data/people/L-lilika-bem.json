@@ -1,0 +1,13 @@
+{
+  "id": "L-lilika-bem",
+  "type": "osoba",
+  "name": "Ливија (Лилика) Бем",
+  "born": 1919,
+  "died": 1941,
+  "gender": "z",
+  "categories": [
+    "narodni_heroj"
+  ],
+  "short_bio": "Новосадска комунисткиња и активисткиња омладинских покрета, међу њима јеврејског Хашомер Хацаира. Мађарске окупационе власти осудиле су је на смрт 1941.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B2%D0%B8%D1%98%D0%B0_%D0%91%D0%B5%D0%BC_%D0%9B%D0%B8%D0%BB%D0%B8%D0%BA%D0%B0"
+}

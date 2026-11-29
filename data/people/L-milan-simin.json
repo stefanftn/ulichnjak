@@ -1,0 +1,13 @@
+{
+  "id": "L-milan-simin",
+  "type": "osoba",
+  "name": "Милан Симин",
+  "born": 1914,
+  "died": 1941,
+  "gender": "m",
+  "categories": [
+    "narodni_heroj"
+  ],
+  "short_bio": "Подофицир и комуниста, борац првог Новосадског партизанског одреда. Погинуо је код Ченеја у јулу 1941.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%A1%D0%B8%D0%BC%D0%B8%D0%BD"
+}

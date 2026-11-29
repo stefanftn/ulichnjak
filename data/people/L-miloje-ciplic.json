@@ -1,0 +1,10 @@
+{
+  "id": "L-miloje-ciplic",
+  "type": "osoba",
+  "name": "Милоје Чиплић",
+  "gender": "m",
+  "categories": [
+    "knjizevnik"
+  ],
+  "short_bio": "Писац и револуционар из Новог Бечеја."
+}

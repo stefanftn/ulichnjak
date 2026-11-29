@@ -1,6 +1,6 @@
 # Нови Сад — research progress
 
-Status: **batch 3 done.** Next: batch 3b / 4. Streets fetched: 914 (OSM relation 9273976, naselje Novi Sad, admin_level 9); 737 already have an OSM etymology tag; 36 have OSM old_name (mostly temporary names „Сајлово N“, „Нова N“).
+Status: **batch 4 done.** Next: batch 4b / 3b. Streets fetched: 914 (OSM relation 9273976, naselje Novi Sad, admin_level 9); 737 already have an OSM etymology tag; 36 have OSM old_name (mostly temporary names „Сајлово N“, „Нова N“).
 
 ## Sources found
 
@@ -23,7 +23,8 @@ Status: **batch 3 done.** Next: batch 3b / 4. Streets fetched: 914 (OSM relation
 | 2 | former Hungarian/German names from Е. Андрић 2022 (Годишњак ФФ XLVII-2, DOI 10.19090/gff.2022.2.253-276), `andric2022.tsv` + `batch2.py`: ~260 former names on ~190 streets, all unconfirmed (no years; extraction via summarising tool — check against the PDF); 6 streets not found in OSM (`andric2022_unmatched.txt`) | done | see git log |
 | 3 | dated histories from 11 sr.wikipedia articles (`wikipedia/`, `batch3.py`): Булевар ослобођења, Дунавска, Светозара Милетића, Трг Марије Трандафил, Трг младенаца, Трг слободе, Трифковићев трг, Његошева, Змај Јовина, Матице српске, Русинска | done | see git log |
 | 3b | more Serbian/Yugoslav-era names (1918–1941, 1944–1990s) — sources: Mirosavljević „Бревијар“ (offline), „Нови Сад некад и сад“, 021.rs news; women: Јаковљевић Шевић 2020 | todo | |
-| 4 | 101 unknown local people (`unknown_people.txt`), ~25 per batch | todo | |
+| 4 | 101 unknown people: sr.wikipedia full-text search (`wikipedia_queries.tsv` → `wikipedia_search.json`, `batch4.py`); 11 identified by exact article match (only Вера Павловић confirmed by the article; others `nepotvrdjeno`), local person files `data/people/L-*.json` | done | see git log |
+| 4b | remaining 90 unknown people (no exact Wikipedia article): local news (021.rs, novisad.rs city assembly decisions), Службени лист Града Новог Сада | todo | |
 | 3+ | local personalities and remaining streets, ~20–40 per batch | todo | |
 
 ## Open questions

@@ -1,0 +1,11 @@
+{
+  "id": "L-vojvoda-prijezda",
+  "type": "osoba",
+  "name": "Војвода Пријезда",
+  "gender": "m",
+  "categories": [
+    "vojskovodja"
+  ],
+  "short_bio": "Српски великаш који је бранио град Сталаћ од Турака и погинуо при његовом паду 1413; јунак народне епике.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D0%B4%D0%B0_%D0%9F%D1%80%D0%B8%D1%98%D0%B5%D0%B7%D0%B4%D0%B0"
+}

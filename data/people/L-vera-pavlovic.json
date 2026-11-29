@@ -1,0 +1,13 @@
+{
+  "id": "L-vera-pavlovic",
+  "type": "osoba",
+  "name": "Вера Павловић",
+  "born": 1921,
+  "died": 1945,
+  "gender": "z",
+  "categories": [
+    "narodni_heroj"
+  ],
+  "short_bio": "Студенткиња и скојевка, учесница отпора у Новом Саду. После година у мађарским затворима умрла је у логору Равензбрик пред крај рата.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%B0_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "L-petar-drezgic",
+  "type": "osoba",
+  "name": "Петар Дрезгић",
+  "gender": "m",
+  "categories": [
+    "naucnik"
+  ],
+  "short_bio": "Професор, ректор Универзитета у Новом Саду од 1971. до 1975."
+}

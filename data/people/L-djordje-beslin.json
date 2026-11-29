@@ -1,0 +1,13 @@
+{
+  "id": "L-djordje-beslin",
+  "type": "osoba",
+  "name": "Ђорђе Бешлин",
+  "born": 1918,
+  "died": 1941,
+  "gender": "m",
+  "categories": [
+    "narodni_heroj"
+  ],
+  "short_bio": "Комуниста из Титела и један од организатора устанка у јужној Бачкој 1941. Погинуо је исте године код Србобрана.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%91%D0%B5%D1%88%D0%BB%D0%B8%D0%BD"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "L-vasa-jovanovic-cica",
+  "type": "osoba",
+  "name": "Васа Јовановић Чича",
+  "born": 1827,
+  "died": 1900,
+  "gender": "m",
+  "categories": [
+    "lokalna_licnost"
+  ],
+  "short_bio": "Официр аустријске војске који је своју имовину завештао Српској православној великој гимназији у Новом Саду.",
+  "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A7%D0%B8%D1%87%D0%B0"
+}

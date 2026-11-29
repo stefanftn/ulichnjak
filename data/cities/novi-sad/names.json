@@ -3099,19 +3099,22 @@
   ]
  },
  "novi-sad/djordja-beslina": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Ђорђа Бешлина",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-djordje-beslin"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-djordje-beslin"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Ђорђе Бешлин; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -8666,19 +8669,22 @@
   ]
  },
  "novi-sad/lilike-bem": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Лилике Бем",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-lilika-bem"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-lilika-bem"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Лилика Бем; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -9763,19 +9769,22 @@
   ]
  },
  "novi-sad/milana-simina": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Милана Симина",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-milan-simin"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-milan-simin"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Милан Симин; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -10135,19 +10144,22 @@
   ]
  },
  "novi-sad/miloja-ciplica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Милоја Чиплића",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-miloje-ciplic"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-miloje-ciplic"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Милоје Чиплић; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -12558,19 +12570,22 @@
   ]
  },
  "novi-sad/petra-drezgica": {
-  "batch": 2,
+  "batch": 4,
   "history_status": "partial",
   "periods": [
    {
     "name": "Петра Дрезгића",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-petar-drezgic"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-petar-drezgic"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Петар Дрезгић; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    },
    {
     "name": "Cegléd utca",
@@ -14432,7 +14447,7 @@
     "to": null,
     "named_after": [
      "Q42796574",
-     " Q97329790"
+     "Q97329790"
     ],
     "sources": [
      "osm"
@@ -14701,19 +14716,22 @@
   ]
  },
  "novi-sad/slavka-borojevica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Славка Боројевића",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-slavko-borojevic"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-slavko-borojevic"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Славко Боројевић; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -15481,19 +15499,22 @@
   ]
  },
  "novi-sad/stevana-calenica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Стевана Чаленића",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-stevan-calenic"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-stevan-calenic"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Стеван Чаленић; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -17907,19 +17928,22 @@
   ]
  },
  "novi-sad/vase-jovanovica-cice": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Васе Јовановића Чиче",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-vasa-jovanovic-cica"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-vasa-jovanovic-cica"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Васа Јовановић; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -18158,19 +18182,22 @@
   ]
  },
  "novi-sad/veljka-radenovica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Вељка Раденовића",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-veljko-radenovic"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-veljko-radenovic"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Вељко Раденовић; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
@@ -18193,19 +18220,22 @@
   ]
  },
  "novi-sad/vere-pavlovic": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Вере Павловић",
     "from": null,
     "to": null,
-    "named_after": [],
-    "sources": [
-     "osm-naziv"
+    "named_after": [
+     "L-vera-pavlovic"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Назив по особи Вера Павловић; ко је била ова особа још није истражено."
+    "sources": [
+     "osm-naziv",
+     "wp-vera-pavlovic"
+    ],
+    "status": "potvrdjeno",
+    "note": "Чланак наводи да улица у Новом Саду носи њено име."
    }
   ]
  },
@@ -18695,19 +18725,22 @@
   ]
  },
  "novi-sad/vojvode-prijezde": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
     "name": "Војводе Пријезде",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "L-vojvoda-prijezda"
+    ],
     "sources": [
-     "osm-naziv"
+     "osm-naziv",
+     "wp-vojvoda-prijezda"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Пријезда; ко је била ова особа још није истражено."
+    "note": "Особа је одређена по поклапању имена са чланком на Википедији; да је улица названа баш по њој још није потврђено."
    }
   ]
  },
