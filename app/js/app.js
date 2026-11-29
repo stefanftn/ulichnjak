@@ -77,7 +77,8 @@ async function loadCityData(cityId) {
 
 async function getPerson(id) {
   if (state.people.has(id)) return state.people.get(id);
-  let p = await getJson(`data/people/${encodeURIComponent(id)}.json`, null);
+  if (!state.peopleIndex) state.peopleIndex = new Set(await getJson('data/people/index.json', []));
+  let p = state.peopleIndex.has(id) ? await getJson(`data/people/${encodeURIComponent(id)}.json`, null) : null;
   const w = state.wd[id];
   if (!p && w) {
     p = { id, type: w.gender ? 'osoba' : 'pojam', name: w.label_sr || w.label_en || id, born: w.born, died: w.died,

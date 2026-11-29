@@ -30,6 +30,11 @@ for (const item of ['index.html', 'manifest.webmanifest', 'app', 'data']) {
   fs.cpSync(path.join(root, item), path.join(out, item), { recursive: true });
 }
 
+// List of people files, so the app never requests a file that does not exist (a 404 is logged as a console error)
+const peopleDir = path.join(out, 'data', 'people');
+const peopleIds = fs.existsSync(peopleDir) ? fs.readdirSync(peopleDir).filter((f) => f.endsWith('.json') && f !== 'index.json').map((f) => f.slice(0, -5)) : [];
+fs.writeFileSync(path.join(peopleDir, 'index.json'), JSON.stringify(peopleIds));
+
 // Derived per-city data
 const cities = readJson(path.join(root, 'data', 'cities.json'));
 for (const { id } of cities) {
@@ -50,7 +55,13 @@ for (const { id } of cities) {
 
   const city = readJson(path.join(dir, 'city.json'));
   const wantPmtiles = city.geometry_format === 'pmtiles' || forcePmtiles.has(id);
-  if (wantPmtiles) {
+  let hasTippecanoe = true;
+  try { execFileSync('tippecanoe', ['--version'], { stdio: 'ignore' }); } catch { hasTippecanoe = false; }
+  if (wantPmtiles && !hasTippecanoe) {
+    // Local development without tippecanoe: serve the city as geojson instead
+    console.warn(`${id}: tippecanoe not found, building as geojson`);
+    fs.writeFileSync(path.join(dir, 'city.json'), JSON.stringify({ ...city, geometry_format: 'geojson' }, null, 2));
+  } else if (wantPmtiles) {
     execFileSync('tippecanoe', ['-o', path.join(dir, 'streets.pmtiles'), '-l', 'streets', '-zg', '-Z10',
       '--drop-densest-as-needed', '--no-tile-size-limit', '--force', '--quiet', geojsonFile], { stdio: 'inherit' });
     fs.rmSync(geojsonFile); // the app only needs the tiles for this city
