@@ -13439,6 +13439,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0_%D0%9A%D0%BE%D0%BD",
     "fetched": "2026-11-29"
   },
+  "Q97329790": {
+    "label_sr": "Анка Нинковић",
+    "label_en": null,
+    "description_sr": "српска феминисткиња, педагог и преводилац",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%BD%D0%BA%D0%B0_%D0%9D%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
   "Q97329837": {
     "label_sr": "Дафина Натошевић",
     "label_en": "Dafina Natošević",
