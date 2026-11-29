@@ -1,6 +1,6 @@
 # Нови Сад — research progress
 
-Status: **batch 0 (source discovery) in progress.** Streets fetched: 914 (OSM relation 9273976, naselje Novi Sad, admin_level 9); 737 already have an OSM etymology tag; 36 have OSM old_name (mostly temporary names „Сајлово N“, „Нова N“).
+Status: **batch 1 done.** Next: batch 2. Streets fetched: 914 (OSM relation 9273976, naselje Novi Sad, admin_level 9); 737 already have an OSM etymology tag; 36 have OSM old_name (mostly temporary names „Сајлово N“, „Нова N“).
 
 ## Sources found
 
@@ -19,8 +19,8 @@ Status: **batch 0 (source discovery) in progress.** Streets fetched: 914 (OSM re
 
 | # | Scope | Status | Commit |
 |---|---|---|---|
-| 1 | current-name origin for all streets (OSM etymology + Wikidata + descriptive names) | todo | |
-| 2 | former names from the best public list (e.g. Wikipedia) | todo | |
+| 1 | current-name origin for all 914 streets (`batch1.py`): 737 from OSM etymology (confirmed), 29 Wikidata matches, 47 descriptive/temporary, 101 people still unknown (`unknown_people.txt`) | done | see git log |
+| 2 | former Hungarian/German names from Е. Андрић 2022 (Годишњак ФФ XLVII-2, DOI 10.19090/gff.2022.2.253-276) — extraction saved in `andric2022.tsv` | todo | |
 | 3+ | local personalities and remaining streets, ~20–40 per batch | todo | |
 
 ## Open questions

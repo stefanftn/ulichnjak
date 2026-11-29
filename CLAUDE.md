@@ -57,6 +57,7 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 
 | Grad | Grana | Ulica | Istraženo | Napredak |
 |------|-------|-------|-----------|----------|
+| Novi Sad (samo gradsko naselje, pmtiles) | `city/novi-sad` | 914 | 914 (poreklo današnjeg naziva), 0 sa starim nazivima | `research/novi-sad/PROGRESS.md` |
 | Pančevo (samo gradsko naselje) | `main` / `city/pancevo` | 393 | 393 (poreklo današnjeg naziva), 46 sa starim nazivima | `research/pancevo/PROGRESS.md` |
 
 ## Struktura repoa
@@ -70,6 +71,7 @@ scripts/fetch-city.mjs                    OSM + Wikidata → data/ (pokreće Git
 scripts/build.mjs                         sastavlja sajt u _site/ + izvedeni fajlovi
 scripts/validate.mjs                      provera podataka
 scripts/add-city.mjs                      novi grad (kostur fajlova)
+scripts/wikidata-search.mjs               pretraga Wikidata za research/<grad>/queries.tsv (radi u Actions)
 tests/smoke.mjs                           test u pravom browseru (Playwright)
 research/<grad>/PROGRESS.md               dokle se stiglo sa istraživanjem
 .github/workflows/                        ci.yml, deploy.yml, fetch-city.yml
@@ -177,6 +179,9 @@ Tokeni mogu da nestanu usred rada, zato se radi u malim, odmah sačuvanim koraci
    - **commit + push odmah** (`data(<grad>): batch N – ...`).
 3. Sirove beleške koje vredi sačuvati (rezultati pretraga, kandidati) idu u `research/<grad>/` kao male datoteke.
 4. Push na `names.json` pokreće fetch koji osvežava `wikidata_cache.json` za nove Q-ID-jeve — posle toga `git pull`.
+
+Pomoć za batch 1: upiši `research/<grad>/queries.tsv` (`<OSM naziv>\t<ime u nominativu>[\t<jezik>]`) i pushuj;
+workflow pokreće `scripts/wikidata-search.mjs` i commituje `research/<grad>/wikidata_search.json` sa kandidatima (proveri ih ručno).
 
 Redosled batch-eva za grad:
 1. poreklo današnjeg naziva za sve ulice (OSM etimologija → Wikidata pretraga → opisni nazivi);
