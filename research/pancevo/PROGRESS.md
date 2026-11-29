@@ -1,6 +1,6 @@
 # Pančevo — research progress
 
-Status: **batches 0–5 done** — current-name origin for all 393 streets; former names for 53 streets; local namesakes of the 2019 decision mostly identified. Next: batch 6 (see table).
+Status: **batches 0–6 done** — current-name origin for all 393 streets; former names for 53 streets; local namesakes of the 2019 decision mostly identified. Next: batch 7 (see table).
 
 ## Sources found (usable)
 
@@ -39,7 +39,8 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | 2 | former names: wp-lista (38), OSM old_name (6), 2017–2019 renamings, staropancevo (`batch2.py`) | done | see git log |
 | 3 | local personalities via sr.wikipedia (`batch3.py`): Браца Петров, Милекер, Ђурковић, Милосављевић, Жестић, Максин, Барајевац, Драгичевићи, Јанкулов, Фогараш, Параушић, Флора, Ранков?; Губец→Илкић 1946–2018 | done | see git log |
 | 4 | 2019 namesakes via Espreso list of „Pančevci“ (19 Nov 2019) + obituaries (`batch4.py`): Витомир Сударски identified (potvrđeno), Зоран Петровић = painter from Sakule (probable); Јанкулов, Параушић, Флора upgraded to potvrđeno. Still no biography: Божидар Вујић, Стојан Ристић Нерон, Зоран Душковић, Миливоје Ђорђевић, Коста Милутиновић, Мита Петровић (all Pančevo locals per Espreso); also Бора Радић, Борислав Шипош, Ђура Николајевић, Иво Курјачки, Јовица Безуљевић, Светозар Шемић, „Мира Маре“, Крањчевићева | done (partially) | see git log |
-| 6 | next: the official 2019 decision is „Одлука о утврђивању назива улица и засеока на територији града Панчева и насељених места“, Sl. list grada Pančeva 34/2019 (25 Nov 2019) — find the full text (pancevo.rs or paragraf.rs; may contain explanations of each name); Karađorđeva vs Cara Lazara conflict; Pančevac archive / Narodni muzej publications | todo | |
+| 6 | official 2019 decision, Sl. list grada Pančeva 34/2019 (https://www.pancevo.rs/?wpfb_dl=3597, adopted 25 Nov 2019): official source added to 87 streets; Штросмајерова→Милоша Црњанског confirmed; Бановић Страхиње, Добрих суседа, Зеленог рузмарина, Секеља из Буковине are new streets in the decision (OSM old_name probably unofficial). The decision has NO explanations of the names (`batch6.py`) | done | see git log |
+| 7 | next ideas: Karađorđeva vs Cara Lazara conflict; Pančevac archive / Narodni muzej publications for the remaining locals | todo | |
 | 5 | rest of staropancevo.rs (offset 100000): Код пет шева→Максима Горког, Паунова→Моше Пијаде, Frucht Gasse→6. октобра, Црквена→Браће Јовановића, Старчевачка→Жарка Зрењанина, Велика пијаца/Главни трг→Трг краља Петра I, Новосељански пут→Ослобођења, Parade/Coronini Platz→Трг слободе (`batch5.py`) | done | see git log |
 
 ## Notes for next batches

@@ -252,7 +252,7 @@
   ]
  },
  "pancevo/bakalinska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -262,7 +262,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По бакалинима (трговцима мешовитом робом)."
@@ -289,7 +290,7 @@
   ]
  },
  "pancevo/banatskog-kalfe": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -299,7 +300,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По занатском калфи из Баната."
@@ -326,7 +328,7 @@
   ]
  },
  "pancevo/banovic-strahinje": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -338,7 +340,8 @@
     ],
     "sources": [
      "osm",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno"
    },
@@ -353,7 +356,7 @@
      "osm-old"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према OpenStreetMap-у; период није познат."
+    "note": "Одлуком из 2019. ова улица је добила назив као нова улица; ранији назив из OpenStreetMap-а вероватно је био незваничан."
    }
   ]
  },
@@ -567,7 +570,7 @@
   ]
  },
  "pancevo/bozidara-vujica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -577,7 +580,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Према вестима из 2019, улица носи име Панчевца Божидара Вујића; биографски подаци још нису пронађени."
@@ -930,7 +934,7 @@
   ]
  },
  "pancevo/carice-milice": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -942,7 +946,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -1290,7 +1295,7 @@
   ]
  },
  "pancevo/djordja-popovica-danicara": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -1302,7 +1307,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -1362,7 +1368,7 @@
   ]
  },
  "pancevo/dobrih-suseda": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -1374,7 +1380,8 @@
     ],
     "sources": [
      "osm",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno"
    },
@@ -1389,7 +1396,7 @@
      "osm-old"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према OpenStreetMap-у; вероватно део улице који је 2019. добио нови назив."
+    "note": "Одлуком из 2019. ова улица је добила назив као нова улица; ранији назив из OpenStreetMap-а вероватно је био незваничан."
    }
   ]
  },
@@ -1429,7 +1436,7 @@
   ]
  },
  "pancevo/dr-borislava-jankulova": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -1440,7 +1447,8 @@
     "sources": [
      "013info-2019",
      "wp-okovano",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno",
     "note": "Историчар Борислав Јанкулов, некадашњи директор Народног музеја у Панчеву."
@@ -1739,7 +1747,7 @@
   ]
  },
  "pancevo/dusana-vukajlovica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -1751,14 +1759,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/feliksa-milekera": {
-  "batch": 3,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -1770,7 +1779,8 @@
     ],
     "sources": [
      "013info-2019",
-     "wp-mileker"
+     "wp-mileker",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -1813,7 +1823,7 @@
   ]
  },
  "pancevo/garavi-sokak": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -1823,7 +1833,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Назив познат из војвођанске народне песме „Гарави сокак“."
@@ -1996,7 +2007,7 @@
   ]
  },
  "pancevo/grdelicka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -2008,14 +2019,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/grgura-brankovica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -2027,7 +2039,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -2563,7 +2576,7 @@
   ]
  },
  "pancevo/jelene-anzujske": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -2575,7 +2588,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -2618,7 +2632,7 @@
   ]
  },
  "pancevo/joana-flore": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -2629,7 +2643,8 @@
     "sources": [
      "013info-2019",
      "wp-nolit",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno",
     "note": "Песник Јоан Флора, добитник Нолитове награде (1989)."
@@ -3129,7 +3144,7 @@
   ]
  },
  "pancevo/konstantina-filozofa": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3141,7 +3156,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -3268,7 +3284,7 @@
   ]
  },
  "pancevo/kosovskih-junaka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3278,7 +3294,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По јунацима Косовске битке."
@@ -3304,7 +3321,7 @@
   ]
  },
  "pancevo/koste-milutinovica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3314,7 +3331,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Према вестима из 2019, улица носи име Панчевца Косте Милутиновића; биографски подаци још нису пронађени."
@@ -3448,7 +3466,7 @@
   ]
  },
  "pancevo/kralja-vladislava": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3460,7 +3478,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -3504,7 +3523,7 @@
   ]
  },
  "pancevo/kranjceviceva": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3514,7 +3533,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Није сигурно да ли је названа по песнику Силвију Страхимиру Крањчевићу или по панчевачком виолинисти Драгомиру Крањчевићу (који има и посебну улицу)."
@@ -3556,7 +3576,7 @@
   ]
  },
  "pancevo/laloska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3566,7 +3586,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По лалама, шаљивом надимку за Војвођане (Банаћане)."
@@ -3574,7 +3595,7 @@
   ]
  },
  "pancevo/latica-ruza": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3584,7 +3605,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -3610,7 +3632,7 @@
   ]
  },
  "pancevo/lazarevih-kceri": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3620,7 +3642,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Кћери кнеза Лазара Хребељановића."
@@ -3735,7 +3758,7 @@
   ]
  },
  "pancevo/ljubice-hadzi-pavlovic": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -3747,7 +3770,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -4114,7 +4138,7 @@
   ]
  },
  "pancevo/mihovila-mihaljevica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4126,14 +4150,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/mihovila-tomandla": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4145,7 +4170,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -4170,7 +4196,7 @@
   ]
  },
  "pancevo/milana-butozana": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4182,14 +4208,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/milana-curcina": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4201,14 +4228,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/milana-kasanina": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4220,7 +4248,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -4299,7 +4328,7 @@
   ]
  },
  "pancevo/milivoja-djordjevica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4309,7 +4338,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Према вестима из 2019, улица носи име Панчевца Миливоја Ђорђевића; биографски подаци још нису пронађени."
@@ -4448,7 +4478,7 @@
   ]
  },
  "pancevo/milorada-pavica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4460,14 +4490,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/milosa-crnjanskog": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -4480,7 +4511,8 @@
     "sources": [
      "osm",
      "021-2019",
-     "tportal-2019"
+     "tportal-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno"
    },
@@ -4494,10 +4526,11 @@
     "sources": [
      "osm-old",
      "021-2019",
-     "tportal-2019"
+     "tportal-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno",
-    "note": "Градско веће је 2019. усвојило промену назива."
+    "note": "Скупштина града је 25. 11. 2019. донела одлуку о промени назива."
    }
   ]
  },
@@ -4609,7 +4642,7 @@
   ]
  },
  "pancevo/mirisnih-dunja": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4619,7 +4652,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -4645,7 +4679,7 @@
   ]
  },
  "pancevo/mite-petrovica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4655,7 +4689,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Према вестима из 2019, улица носи име Панчевца Мите Петровића; биографски подаци још нису пронађени."
@@ -4663,7 +4698,7 @@
   ]
  },
  "pancevo/mite-rankova": {
-  "batch": 3,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4673,7 +4708,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "osm-naziv"
+     "osm-naziv",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Можда по Димитрију Ранкову, аутору књиге „Улице и тргови Панчева“ (1982); треба потврдити."
@@ -4762,7 +4798,7 @@
   ]
  },
  "pancevo/mladena-markova": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4774,14 +4810,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/mladih-kaplara": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4791,7 +4828,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Вероватно по „1300 каплара“, ђацима-добровољцима из Првог светског рата."
@@ -4799,7 +4837,7 @@
   ]
  },
  "pancevo/mokrinska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4811,14 +4849,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/momcila-parausica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4829,7 +4868,8 @@
     "sources": [
      "013info-2019",
      "wp-nagrada-gbp",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno",
     "note": "Песник Момчило Параушић, добитник Награде Градске библиотеке Панчево (1994)."
@@ -4837,7 +4877,7 @@
   ]
  },
  "pancevo/momcila-popadica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4849,7 +4889,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -4903,7 +4944,7 @@
   ]
  },
  "pancevo/nadelska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -4915,7 +4956,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -5126,7 +5168,7 @@
   ]
  },
  "pancevo/okicenog-pendzera": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5136,7 +5178,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив (пенџер = прозор)."
@@ -5162,7 +5205,7 @@
   ]
  },
  "pancevo/olge-smederevac": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5174,14 +5217,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/olimpijskih-pobednika": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5191,7 +5235,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена олимпијским победницима."
@@ -5199,7 +5244,7 @@
   ]
  },
  "pancevo/oplenacka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5211,14 +5256,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/oracka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5228,7 +5274,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По орачима."
@@ -5253,7 +5300,7 @@
   ]
  },
  "pancevo/orfelinova": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5265,7 +5312,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -5388,7 +5436,7 @@
   ]
  },
  "pancevo/pancevackih-dzezera": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5398,7 +5446,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким џез музичарима."
@@ -5406,7 +5455,7 @@
   ]
  },
  "pancevo/pancevackih-muzicara": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5416,7 +5465,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким музичарима."
@@ -5424,7 +5474,7 @@
   ]
  },
  "pancevo/pancevackih-pisaca": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5434,7 +5484,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким писцима."
@@ -5442,7 +5493,7 @@
   ]
  },
  "pancevo/pancevackih-puskara": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5452,7 +5503,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким пушкарима."
@@ -5460,7 +5512,7 @@
   ]
  },
  "pancevo/pancevackih-sampiona": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5470,7 +5522,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким шампионима."
@@ -5478,7 +5531,7 @@
   ]
  },
  "pancevo/pancevackih-slikara": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5488,7 +5541,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким сликарима."
@@ -5496,7 +5550,7 @@
   ]
  },
  "pancevo/pancevackih-sportista": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5506,7 +5560,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким спортистима."
@@ -5514,7 +5569,7 @@
   ]
  },
  "pancevo/pancevackih-zanatlija": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5524,7 +5579,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена панчевачким занатлијама."
@@ -5568,7 +5624,7 @@
   ]
  },
  "pancevo/pelisterska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5580,7 +5636,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -5659,7 +5716,7 @@
   ]
  },
  "pancevo/petrogradska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5669,7 +5726,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Није утврђено да ли по Санкт Петербургу или по Петровграду (некадашњем називу Зрењанина)."
@@ -5677,7 +5735,7 @@
   ]
  },
  "pancevo/pionirska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5687,7 +5745,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По пионирима."
@@ -5714,7 +5773,7 @@
   ]
  },
  "pancevo/plavog-cuperka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5724,7 +5783,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -5732,7 +5792,7 @@
   ]
  },
  "pancevo/plodnih-oranica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -5742,7 +5802,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -5997,7 +6058,7 @@
   ]
  },
  "pancevo/ratarska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6007,7 +6068,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По ратарима."
@@ -6086,7 +6148,7 @@
   ]
  },
  "pancevo/ruzicastih-dimnjaka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6096,7 +6158,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -6252,7 +6315,7 @@
   ]
  },
  "pancevo/sekelja-iz-bukovine": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -6264,7 +6327,8 @@
     ],
     "sources": [
      "osm",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno"
    },
@@ -6277,7 +6341,7 @@
      "osm-old"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према OpenStreetMap-у."
+    "note": "Одлуком из 2019. ова улица је добила назив као нова улица; ранији назив из OpenStreetMap-а вероватно је био незваничан."
    }
   ]
  },
@@ -6423,7 +6487,7 @@
   ]
  },
  "pancevo/slavnih-slovena": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6433,7 +6497,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена славним Словенима."
@@ -6541,7 +6606,7 @@
   ]
  },
  "pancevo/solunska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6553,7 +6618,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -6613,7 +6679,7 @@
   ]
  },
  "pancevo/srpskih-junaka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6623,7 +6689,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена српским јунацима."
@@ -6648,7 +6715,7 @@
   ]
  },
  "pancevo/starih-fijakera": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6658,7 +6725,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По старим фијакерима."
@@ -6666,7 +6734,7 @@
   ]
  },
  "pancevo/starosrbijanska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6676,7 +6744,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По Старој Србији (историјском називу за јужне области)."
@@ -6739,7 +6808,7 @@
   ]
  },
  "pancevo/stevana-milosavljevica": {
-  "batch": 3,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6751,7 +6820,8 @@
     ],
     "sources": [
      "013info-2019",
-     "wp-milosavljevic"
+     "wp-milosavljevic",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Вероватно по сликару Стевану Милосављевићу, коме је Народни музеј Панчево посветио изложбе."
@@ -6849,7 +6919,7 @@
   ]
  },
  "pancevo/stojana-ristica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6859,7 +6929,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Према вестима из 2019, улица носи име Панчевца Стојана Ристића (Нерона); биографски подаци још нису пронађени."
@@ -6867,7 +6938,7 @@
   ]
  },
  "pancevo/stojana-trumica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -6879,7 +6950,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -7491,7 +7563,7 @@
   ]
  },
  "pancevo/vajfertova": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7503,7 +7575,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -7632,7 +7705,7 @@
   ]
  },
  "pancevo/vinogradarska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7642,7 +7715,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По виноградарима."
@@ -7650,7 +7724,7 @@
   ]
  },
  "pancevo/vitomira-sudarskog": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7661,7 +7735,8 @@
     "sources": [
      "013info-2019",
      "espreso-2019",
-     "013info-sudarski"
+     "013info-sudarski",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno",
     "note": "Витомир Сударски (рођен 1932), новинар и публициста из Панчева, дугогодишњи главни уредник и директор недељника „Панчевац“, некадашњи председник општине Панчево и аутор збирке вицева „Виц о Лали“."
@@ -7669,7 +7744,7 @@
   ]
  },
  "pancevo/vizantijska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7681,14 +7756,15 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
   ]
  },
  "pancevo/vladimira-stojsina": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7700,7 +7776,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -7742,7 +7819,7 @@
   ]
  },
  "pancevo/vocarska": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7752,7 +7829,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По воћарима."
@@ -7976,7 +8054,7 @@
   ]
  },
  "pancevo/vrednih-paora": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -7986,7 +8064,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По паорима (војвођански назив за земљораднике)."
@@ -8013,7 +8092,7 @@
   ]
  },
  "pancevo/vuka-grgurevica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8025,7 +8104,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -8050,7 +8130,7 @@
   ]
  },
  "pancevo/vukanova": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8062,7 +8142,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno"
    }
@@ -8117,7 +8198,7 @@
   ]
  },
  "pancevo/zelenog-ruzmarina": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8129,7 +8210,8 @@
     ],
     "sources": [
      "osm",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "potvrdjeno"
    },
@@ -8144,7 +8226,7 @@
      "osm-old"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према OpenStreetMap-у; вероватно део улице који је 2019. добио нови назив."
+    "note": "Одлуком из 2019. ова улица је добила назив као нова улица; ранији назив из OpenStreetMap-а вероватно је био незваничан."
    }
   ]
  },
@@ -8203,7 +8285,7 @@
   ]
  },
  "pancevo/zitnih-polja": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8213,7 +8295,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "По житним пољима."
@@ -8257,7 +8340,7 @@
   ]
  },
  "pancevo/zlatnih-njiva": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8267,7 +8350,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -8275,7 +8359,7 @@
   ]
  },
  "pancevo/zlatokrilih-ptica": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8285,7 +8369,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
@@ -8312,7 +8397,7 @@
   ]
  },
  "pancevo/zmaja-ognjenog-vuka": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8324,7 +8409,8 @@
     ],
     "sources": [
      "wikidata",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Змај Огњени Вук је народно име деспота Вука Гргуревића."
@@ -8332,7 +8418,7 @@
   ]
  },
  "pancevo/zorana-duskovica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8342,7 +8428,8 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "espreso-2019"
+     "espreso-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Према вестима из 2019, улица носи име Панчевца Зорана Душковића; биографски подаци још нису пронађени."
@@ -8350,7 +8437,7 @@
   ]
  },
  "pancevo/zorana-petrovica": {
-  "batch": 4,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8361,7 +8448,8 @@
     "sources": [
      "013info-2019",
      "espreso-2019",
-     "mojkraj-zpetrovic"
+     "mojkraj-zpetrovic",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Вероватно по сликару, вајару и писцу Зорану Петровићу (1921–1996) из Сакула, професору Факултета ликовних уметности, чија дела чува и Народни музеј Панчево."
@@ -8388,7 +8476,7 @@
   ]
  },
  "pancevo/zvezdanog-neba": {
-  "batch": 1,
+  "batch": 6,
   "history_status": "todo",
   "periods": [
    {
@@ -8398,7 +8486,8 @@
     "named_after": [],
     "sources": [
      "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
