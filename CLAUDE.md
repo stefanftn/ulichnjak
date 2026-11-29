@@ -57,7 +57,7 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 
 | Grad | Grana | Ulica | Istraženo | Napredak |
 |------|-------|-------|-----------|----------|
-| Novi Sad (samo gradsko naselje, pmtiles) | `city/novi-sad` | 914 | 914 (poreklo današnjeg naziva), 0 sa starim nazivima | `research/novi-sad/PROGRESS.md` |
+| Novi Sad (samo gradsko naselje, pmtiles) | `city/novi-sad` | 914 | 914 (poreklo današnjeg naziva), ~190 sa starim (mađarskim/nemačkim) nazivima | `research/novi-sad/PROGRESS.md` |
 | Pančevo (samo gradsko naselje) | `main` / `city/pancevo` | 393 | 393 (poreklo današnjeg naziva), 46 sa starim nazivima | `research/pancevo/PROGRESS.md` |
 
 ## Struktura repoa

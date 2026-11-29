@@ -36,8 +36,8 @@
   ]
  },
  "novi-sad/adi-endrea": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ади Ендреа",
@@ -50,6 +50,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Akácfa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -125,8 +136,8 @@
   ]
  },
  "novi-sad/alberta-tome": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Алберта Томе",
@@ -138,6 +149,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Албер Тома; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Munkás utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -248,8 +270,8 @@
   ]
  },
  "novi-sad/alekse-santica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Алексе Шантића",
@@ -262,6 +284,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kamenicai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -408,8 +441,8 @@
   ]
  },
  "novi-sad/antona-cehova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Антона Чехова",
@@ -422,6 +455,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Oláh utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -515,8 +559,8 @@
   ]
  },
  "novi-sad/arse-teodorovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Арсе Теодоровића",
@@ -529,6 +573,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Fehérvári utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Szalonka utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -586,8 +652,8 @@
   ]
  },
  "novi-sad/augusta-cesarca": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Аугуста Цесарца",
@@ -600,6 +666,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Három hegedű utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Kis zsidó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Magyar utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -801,8 +900,8 @@
   ]
  },
  "novi-sad/banovic-strahinje": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Бановић Страхиње",
@@ -815,6 +914,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vasút utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -837,8 +947,8 @@
   ]
  },
  "novi-sad/baranjska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Барањска",
@@ -851,6 +961,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Egér utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -908,8 +1029,8 @@
   ]
  },
  "novi-sad/batinska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Батинска",
@@ -922,6 +1043,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Török utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -997,8 +1129,8 @@
   ]
  },
  "novi-sad/beogradski-kej": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Београдски кеј",
@@ -1011,12 +1143,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Duna part utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/berislava-berica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Берислава Берића",
@@ -1029,6 +1172,28 @@
      "wikidata"
     ],
     "status": "nepotvrdjeno"
+   },
+   {
+    "name": "Orosz utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Csillag utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -1122,8 +1287,8 @@
   ]
  },
  "novi-sad/bogdana-suputa": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Богдана Шупута",
@@ -1136,12 +1301,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Tóth Bagi István utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/bogoboja-atanackovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Богобоја Атанацковића",
@@ -1154,6 +1330,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rutén utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -1176,8 +1363,8 @@
   ]
  },
  "novi-sad/bolmanska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Болманска",
@@ -1190,6 +1377,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Halász utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -1584,8 +1782,8 @@
   ]
  },
  "novi-sad/brace-popovic": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Браће Поповић",
@@ -1597,12 +1795,23 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Браћа Поповић Нови Сад; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Csalán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/brace-ribnikar": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Браће Рибникар",
@@ -1615,12 +1824,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vöröskapu utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Lövész utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/branimira-cosica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Бранимира Ћосића",
@@ -1633,6 +1864,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Sánc utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -1745,8 +1987,8 @@
   ]
  },
  "novi-sad/branka-radicevica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Бранка Радичевића",
@@ -1759,6 +2001,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Radicsevics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Torony utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Székely utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -1799,8 +2074,8 @@
   ]
  },
  "novi-sad/bulevar-despota-stefana": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Булевар деспота Стефана",
@@ -1813,6 +2088,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Gyár utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -1907,8 +2193,8 @@
   ]
  },
  "novi-sad/bulevar-mihajla-pupina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Булевар Михајла Пупина",
@@ -1921,6 +2207,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Horthy Miklós sugárút",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2015,8 +2312,8 @@
   ]
  },
  "novi-sad/cara-dusana": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Цара Душана",
@@ -2029,6 +2326,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "József főherceg utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2123,8 +2431,8 @@
   ]
  },
  "novi-sad/cernisevskog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Чернишевског",
@@ -2137,12 +2445,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Szegfű utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/cetinjska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Цетињска",
@@ -2155,12 +2474,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Szinnyei Merse utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/cika-stevina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Чика Стевина",
@@ -2173,6 +2503,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Gulyás utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2195,8 +2536,8 @@
   ]
  },
  "novi-sad/cirpanova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ћирпанова",
@@ -2209,6 +2550,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Nyúl utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2285,8 +2637,8 @@
   ]
  },
  "novi-sad/dalmatinska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Далматинска",
@@ -2299,12 +2651,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kertész utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/daniciceva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Даничићева",
@@ -2317,6 +2680,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Négy krajcár utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2482,8 +2856,8 @@
   ]
  },
  "novi-sad/dimitrija-avramovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Димитрија Аврамовића",
@@ -2496,6 +2870,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kisfaludy utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Béka utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2661,8 +3057,8 @@
   ]
  },
  "novi-sad/djoke-mijatovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ђоке Мијатовића",
@@ -2675,6 +3071,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Mohácsi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2696,8 +3103,8 @@
   ]
  },
  "novi-sad/djordja-dere": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ђорђа Дере",
@@ -2710,12 +3117,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rigó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/djordja-jovanovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ђорђа Јовановића",
@@ -2728,6 +3146,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Ferenc utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -2964,8 +3393,8 @@
   ]
  },
  "novi-sad/djordja-zlicica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ђорђа Зличића",
@@ -2978,12 +3407,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Cethal utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/djurdja-brankovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ђурђа Бранковића",
@@ -2996,6 +3436,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bodza utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -3107,8 +3558,8 @@
   ]
  },
  "novi-sad/dositejeva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Доситејева",
@@ -3121,12 +3572,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Doszitej Obrádovics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Régi árok utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/dostojevskog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Достојевског",
@@ -3139,12 +3612,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Szenteleki Kornél utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Fecske utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/doza-djerdja": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Дожа Ђерђа",
@@ -3157,6 +3652,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Eper utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Szederfa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -3268,8 +3785,8 @@
   ]
  },
  "novi-sad/dr-jovana-andrejevica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Др Јована Андрејевића",
@@ -3282,6 +3799,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bajza József utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -3322,8 +3850,8 @@
   ]
  },
  "novi-sad/dr-laze-stanojevica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Др Лазе Станојевића",
@@ -3336,6 +3864,17 @@
      "wikidata"
     ],
     "status": "nepotvrdjeno"
+   },
+   {
+    "name": "Beethoven utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
    }
   ]
  },
@@ -3500,8 +4039,8 @@
   ]
  },
  "novi-sad/dr-svetislava-kasapinovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Др Светислава Касапиновића",
@@ -3514,6 +4053,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Benczúr utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -3643,8 +4193,8 @@
   ]
  },
  "novi-sad/drage-spasic": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Драге Спасић",
@@ -3657,6 +4207,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Győri utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -3928,8 +4489,8 @@
   ]
  },
  "novi-sad/dusana-vasiljeva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Душана Васиљева",
@@ -3942,6 +4503,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kézsmarki utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4161,8 +4733,8 @@
   ]
  },
  "novi-sad/fruskogorska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Фрушкогорска",
@@ -4175,12 +4747,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Pesti utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/futoska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Футошка",
@@ -4193,6 +4776,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zsidó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4215,8 +4809,8 @@
   ]
  },
  "novi-sad/gagarinova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Гагаринова",
@@ -4229,12 +4823,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Tégla utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Tó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/gajeva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Гајева",
@@ -4247,6 +4863,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Könyök utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4340,8 +4967,8 @@
   ]
  },
  "novi-sad/geri-karolja": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Гери Кароља",
@@ -4354,12 +4981,23 @@
      "wikidata"
     ],
     "status": "nepotvrdjeno"
+   },
+   {
+    "name": "Szigligeti Ede utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/gimnazijska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Гимназијска",
@@ -4372,12 +5010,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Püspök utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/gogoljeva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Гогољева",
@@ -4390,6 +5039,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Nagy Lajos utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4483,8 +5143,8 @@
   ]
  },
  "novi-sad/grckoskolska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Грчкошколска",
@@ -4496,6 +5156,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "По некадашњој грчкој школи."
+   },
+   {
+    "name": "Görög iskola utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4536,8 +5207,8 @@
   ]
  },
  "novi-sad/grozde-gajisin": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Грозде Гајишин",
@@ -4549,6 +5220,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Грозда Гајишин; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Kert utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4607,8 +5289,8 @@
   ]
  },
  "novi-sad/hadzic-svetica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Хаџић Светића",
@@ -4621,12 +5303,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Hadzits-Szvetics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Hét vezér utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/hajduk-veljkova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Хајдук Вељкова",
@@ -4639,6 +5343,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kórház utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Ferencz József út",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4804,8 +5530,8 @@
   ]
  },
  "novi-sad/ilariona-ruvarca": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Илариона Руварца",
@@ -4818,12 +5544,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rózsa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/ilije-bircanina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Илије Бирчанина",
@@ -4836,6 +5573,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Erkel Ferenc utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -4876,8 +5624,8 @@
   ]
  },
  "novi-sad/ilije-ognjanovica-abukazema": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Илије Огњановића Абуказема",
@@ -4890,6 +5638,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Gróf Teleki Pál utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5234,8 +5993,8 @@
   ]
  },
  "novi-sad/jadranska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јадранска",
@@ -5248,12 +6007,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zápolyai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/jana-husa": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јана Хуса",
@@ -5266,6 +6036,17 @@
      "wikidata"
     ],
     "status": "nepotvrdjeno"
+   },
+   {
+    "name": "Topolyai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5288,8 +6069,8 @@
   ]
  },
  "novi-sad/janka-cmelika": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јанка Чмелика",
@@ -5302,6 +6083,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kárpát utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5324,8 +6116,8 @@
   ]
  },
  "novi-sad/janka-veselinovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јанка Веселиновића",
@@ -5338,6 +6130,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Pásztor utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5396,8 +6199,8 @@
   ]
  },
  "novi-sad/javorova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јаворова",
@@ -5410,6 +6213,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Badacsony utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5539,8 +6353,8 @@
   ]
  },
  "novi-sad/jerneja-kopitara": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јернеја Копитара",
@@ -5553,6 +6367,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Felvidéki utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5575,8 +6400,8 @@
   ]
  },
  "novi-sad/jevrejska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јеврејска",
@@ -5589,6 +6414,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zsidó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5611,8 +6447,8 @@
   ]
  },
  "novi-sad/jirecekova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јиречекова",
@@ -5625,12 +6461,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Balassy Bálint utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/joakima-vujica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јоакима Вујића",
@@ -5643,6 +6490,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Juhász utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5665,8 +6523,8 @@
   ]
  },
  "novi-sad/josifa-marinkovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јосифа Маринковића",
@@ -5679,6 +6537,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Meggy utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5701,8 +6570,8 @@
   ]
  },
  "novi-sad/josifa-runjanina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јосифа Руњанина",
@@ -5715,6 +6584,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zászlós utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5755,8 +6635,8 @@
   ]
  },
  "novi-sad/jovana-cvijica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јована Цвијића",
@@ -5769,6 +6649,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Tengeri nyúl utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5791,8 +6682,8 @@
   ]
  },
  "novi-sad/jovana-hranilovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јована Храниловића",
@@ -5805,6 +6696,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "József utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5879,8 +6781,8 @@
   ]
  },
  "novi-sad/jovana-popovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јована Поповића",
@@ -5893,6 +6795,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Fáth Ferenc utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -5933,8 +6846,8 @@
   ]
  },
  "novi-sad/jovana-subotica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јована Суботића",
@@ -5947,6 +6860,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rézműves utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Ferenc József utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6021,8 +6956,8 @@
   ]
  },
  "novi-sad/jozef-atile": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Јожеф Атиле",
@@ -6035,6 +6970,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Gróf Tisza István utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6074,8 +7020,8 @@
   ]
  },
  "novi-sad/jug-bogdana": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Југ Богдана",
@@ -6088,6 +7034,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Tátra utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Riviczai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6284,8 +7252,8 @@
   ]
  },
  "novi-sad/kanalska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Каналска",
@@ -6298,6 +7266,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Mészárszék utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6320,8 +7299,8 @@
   ]
  },
  "novi-sad/karadjordjeva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Карађорђева",
@@ -6334,6 +7313,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Farkas utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6499,8 +7489,8 @@
   ]
  },
  "novi-sad/kis-ernea": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Киш Ернеа",
@@ -6513,12 +7503,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Mikszáth Kálmán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/kisacka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Кисачка",
@@ -6531,6 +7532,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Szabadkai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6589,8 +7601,8 @@
   ]
  },
  "novi-sad/koce-kolarova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Коче Коларова",
@@ -6603,6 +7615,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Avar utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6625,8 +7648,8 @@
   ]
  },
  "novi-sad/koci-ivana": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Кочи Ивана",
@@ -6638,6 +7661,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Kocsi János; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Tavasz utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6696,8 +7730,8 @@
   ]
  },
  "novi-sad/kopernikova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Коперникова",
@@ -6710,12 +7744,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Sólyom utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/kornelija-stankovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Корнелија Станковића",
@@ -6728,6 +7773,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Berzsenyi Dániel utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6750,8 +7806,8 @@
   ]
  },
  "novi-sad/kosancic-ivana": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Косанчић Ивана",
@@ -6764,6 +7820,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kölcsey utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Kocsis utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6786,8 +7864,8 @@
   ]
  },
  "novi-sad/kosovska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Косовска",
@@ -6800,12 +7878,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Nyitra utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/koste-abrasevica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Косте Абрашевића",
@@ -6818,6 +7907,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Mester utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6857,8 +7957,8 @@
   ]
  },
  "novi-sad/koste-racina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Косте Рацина",
@@ -6871,12 +7971,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Délibáb utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/koste-sokice": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Косте Шокице",
@@ -6889,6 +8000,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Retek utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6929,8 +8051,8 @@
   ]
  },
  "novi-sad/kozacinskog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Козачинског",
@@ -6943,12 +8065,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Körös utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/kozaracka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Козарачка",
@@ -6961,6 +8094,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Erdélyi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -6983,8 +8127,8 @@
   ]
  },
  "novi-sad/kralja-aleksandra": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Краља Александра",
@@ -6997,6 +8141,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kossuth Lajos utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Úri utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Hitler Adolf utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
    }
   ]
  },
@@ -7055,8 +8232,8 @@
   ]
  },
  "novi-sad/kraljevica-marka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Краљевића Марка",
@@ -7069,6 +8246,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Uzsoki utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Peics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7091,8 +8290,8 @@
   ]
  },
  "novi-sad/krilova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Крилова",
@@ -7105,6 +8304,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zsigmond király utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7145,8 +8355,8 @@
   ]
  },
  "novi-sad/lasla-gala": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ласла Гала",
@@ -7159,6 +8369,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Petőfi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Tisza Kálmán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7216,8 +8448,8 @@
   ]
  },
  "novi-sad/laze-kostica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Лазе Костића",
@@ -7230,6 +8462,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Szécsényi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7252,8 +8495,8 @@
   ]
  },
  "novi-sad/laze-nancica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Лазе Нанчића",
@@ -7266,6 +8509,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Móra Ferenc utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7288,8 +8542,8 @@
   ]
  },
  "novi-sad/laze-teleckog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Лазе Телечког",
@@ -7302,6 +8556,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Telecski utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Rozmaring utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Pümer Sándor utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7519,8 +8806,8 @@
   ]
  },
  "novi-sad/lozionicka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ложионичка",
@@ -7532,6 +8819,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "По железничкој ложионици."
+   },
+   {
+    "name": "Fűtőház utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7571,8 +8869,8 @@
   ]
  },
  "novi-sad/lukijana-musickog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Лукијана Мушицког",
@@ -7585,6 +8883,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Jenő főherceg utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Róka utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7642,8 +8962,8 @@
   ]
  },
  "novi-sad/maksima-gorkog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Максима Горког",
@@ -7656,6 +8976,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Honvéd utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7840,8 +9171,8 @@
   ]
  },
  "novi-sad/masarikova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Масарикова",
@@ -7854,12 +9185,45 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Arany János utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Eötvös tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Vörös szív utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/matice-srpske": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Матице српске",
@@ -7872,6 +9236,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Irinyi János utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Kakas utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Mézeskalácsos utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -7894,8 +9291,8 @@
   ]
  },
  "novi-sad/micurinova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Мичуринова",
@@ -7908,6 +9305,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Gárdonyi Géza utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -8197,8 +9605,8 @@
   ]
  },
  "novi-sad/milana-rakica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Милана Ракића",
@@ -8211,6 +9619,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Aradi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Gólya utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -8304,8 +9734,8 @@
   ]
  },
  "novi-sad/milenka-grcica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Миленка Грчића",
@@ -8318,6 +9748,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Hortobágyi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -8393,8 +9834,8 @@
   ]
  },
  "novi-sad/milesevska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Милешевска",
@@ -8407,6 +9848,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Temető utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -8500,8 +9952,8 @@
   ]
  },
  "novi-sad/milice-stojadinovic-srpkinje": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Милице Стојадиновић Српкиње",
@@ -8514,6 +9966,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kecskeméti utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -8696,8 +10159,8 @@
   ]
  },
  "novi-sad/milosa-obilica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Милоша Обилића",
@@ -8710,6 +10173,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Oroszlán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -8928,8 +10402,8 @@
   ]
  },
  "novi-sad/mise-dimitrijevica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Мише Димитријевића",
@@ -8942,12 +10416,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Báthory utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Kecske utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/mite-ruzica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Мите Ружића",
@@ -8960,6 +10456,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Templom utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9126,8 +10633,8 @@
   ]
  },
  "novi-sad/moravska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Моравска",
@@ -9140,6 +10647,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Hársfa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9198,8 +10716,8 @@
   ]
  },
  "novi-sad/narodnih-heroja": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Народних хероја",
@@ -9212,6 +10730,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kossuth Lajos utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9251,8 +10780,8 @@
   ]
  },
  "novi-sad/natoseviceva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Натошевићева",
@@ -9265,6 +10794,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Anna utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9483,8 +11023,8 @@
   ]
  },
  "novi-sad/nikole-pasica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Николе Пашића",
@@ -9497,6 +11037,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Jókai Mór utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Szűcs utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9537,8 +11099,8 @@
   ]
  },
  "novi-sad/nikole-tesle": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Николе Тесле",
@@ -9551,6 +11113,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Dr. Wilt Vilmos utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9591,8 +11164,8 @@
   ]
  },
  "novi-sad/njegoseva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Његошева",
@@ -9605,6 +11178,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Fehérhajó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -9837,8 +11421,8 @@
   ]
  },
  "novi-sad/ohridska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Охридска",
@@ -9851,6 +11435,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Turul utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10070,8 +11665,8 @@
   ]
  },
  "novi-sad/paje-jovanovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Паје Јовановића",
@@ -10084,6 +11679,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Mária utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10123,8 +11729,8 @@
   ]
  },
  "novi-sad/paje-markovica-adamova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Паје Марковића Адамова",
@@ -10137,6 +11743,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Fülemüle utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10159,8 +11776,8 @@
   ]
  },
  "novi-sad/pajeviceva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Пајевићева",
@@ -10172,6 +11789,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Арсеније Пајевић; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Tulipán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10265,8 +11893,8 @@
   ]
  },
  "novi-sad/partizanska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Партизанска",
@@ -10279,6 +11907,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Temesi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Csuka utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Parchetich Félix utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10319,8 +11980,8 @@
   ]
  },
  "novi-sad/patrijarha-carnojevica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Патријарха Чарнојевића",
@@ -10333,6 +11994,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Csarnojevics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Szerb utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10444,8 +12127,8 @@
   ]
  },
  "novi-sad/pavla-papa": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Павла Папа",
@@ -10458,12 +12141,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zöld vadász utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Alkotmány utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/pavla-simica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Павла Симића",
@@ -10476,6 +12181,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Velencei utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10498,8 +12214,8 @@
   ]
  },
  "novi-sad/pavleka-miskine": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Павлека Мишкине",
@@ -10512,12 +12228,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Hadnagy utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/pecka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Пећка",
@@ -10530,6 +12257,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Hold utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10570,8 +12308,8 @@
   ]
  },
  "novi-sad/pere-popadica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Пере Попадића",
@@ -10583,12 +12321,23 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Пера Попадић; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Tatár utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/pere-segedinca": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Пере Сегединца",
@@ -10601,6 +12350,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Muskátli utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10641,8 +12401,8 @@
   ]
  },
  "novi-sad/petra-drapsina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Петра Драпшина",
@@ -10655,12 +12415,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kígyó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/petra-drezgica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Петра Дрезгића",
@@ -10672,12 +12443,23 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Петар Дрезгић; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Cegléd utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/petra-kocica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Петра Кочића",
@@ -10690,6 +12472,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vitkovics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Méz utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Szarvas utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10712,8 +12527,8 @@
   ]
  },
  "novi-sad/pionirska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Пионирска",
@@ -10726,6 +12541,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vöröskereszt utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10855,8 +12681,8 @@
   ]
  },
  "novi-sad/polgar-andrasa": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Полгар Андраша",
@@ -10869,12 +12695,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vitéz utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/polita-desancica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Полита Десанчића",
@@ -10887,12 +12724,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Alekszai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/postanska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Поштанска",
@@ -10905,6 +12753,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kacsa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Posta utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Flat Endre utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -10927,8 +12808,8 @@
   ]
  },
  "novi-sad/pozorisni-trg": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Позоришни трг",
@@ -10941,12 +12822,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zsidó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/presernova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Прешернова",
@@ -10959,6 +12851,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Munkácsy Mihály utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11193,8 +13096,8 @@
   ]
  },
  "novi-sad/puskinova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Пушкинова",
@@ -11207,6 +13110,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Temető utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11335,8 +13249,8 @@
   ]
  },
  "novi-sad/radoja-domanovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Радоја Домановића",
@@ -11349,6 +13263,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Holló utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11532,8 +13457,8 @@
   ]
  },
  "novi-sad/ravanicka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Раваничка",
@@ -11546,6 +13471,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Pozsonyi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11658,8 +13594,8 @@
   ]
  },
  "novi-sad/romanijska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Романијска",
@@ -11672,6 +13608,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Könyves Kálmán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11766,8 +13713,8 @@
   ]
  },
  "novi-sad/rusinska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Русинска",
@@ -11780,6 +13727,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Orosz utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11820,8 +13778,8 @@
   ]
  },
  "novi-sad/sajkaska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Шајкашка",
@@ -11834,6 +13792,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Soproni utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11910,8 +13879,8 @@
   ]
  },
  "novi-sad/sarajevska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Сарајевска",
@@ -11924,6 +13893,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bocskay utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Orgona utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -11963,8 +13954,8 @@
   ]
  },
  "novi-sad/save-djisalova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Саве Ђисалова",
@@ -11976,6 +13967,28 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Назив по особи Сава Ђисалов; ко је била ова особа још није истражено."
+   },
+   {
+    "name": "Sas utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Bolgár utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12086,8 +14099,8 @@
   ]
  },
  "novi-sad/save-vukovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Саве Вуковића",
@@ -12100,6 +14113,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Lajta utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Vukovics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Fekete kakas utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12284,8 +14330,8 @@
   ]
  },
  "novi-sad/sime-matavulja": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Симе Матавуља",
@@ -12298,6 +14344,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Huszár utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12427,8 +14484,8 @@
   ]
  },
  "novi-sad/skerliceva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Скерлићева",
@@ -12441,12 +14498,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bogdán utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/skolska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Школска",
@@ -12459,12 +14527,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Iskola utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/skopljanska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Скопљанска",
@@ -12477,6 +14556,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vám utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12569,8 +14659,8 @@
   ]
  },
  "novi-sad/slobodana-bajica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Слободана Бајића",
@@ -12583,12 +14673,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vereckei utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/slovacka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Словачка",
@@ -12601,6 +14702,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Paradicsomi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12803,8 +14915,8 @@
   ]
  },
  "novi-sad/sremska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Сремска",
@@ -12817,6 +14929,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Délvidék utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Strand utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12874,8 +15008,8 @@
   ]
  },
  "novi-sad/stanka-paunovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Станка Пауновића",
@@ -12888,6 +15022,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Páva utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -12964,8 +15109,8 @@
   ]
  },
  "novi-sad/starine-novaka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Старине Новака",
@@ -12978,6 +15123,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Csikós utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13036,8 +15192,8 @@
   ]
  },
  "novi-sad/stefana-stefanovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Стефана Стефановића",
@@ -13050,6 +15206,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rákóczy köz",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Gőzmalom utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13144,8 +15322,8 @@
   ]
  },
  "novi-sad/stevana-branovackog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Стевана Брановачког",
@@ -13158,6 +15336,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kosztolányi Dezső utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13284,8 +15473,8 @@
   ]
  },
  "novi-sad/stevana-milovanova": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Стевана Милованова",
@@ -13298,6 +15487,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zápolyai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13337,8 +15537,8 @@
   ]
  },
  "novi-sad/stevana-musica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Стевана Мусића",
@@ -13351,6 +15551,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Királyhágó utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13409,8 +15620,8 @@
   ]
  },
  "novi-sad/stevana-sremca": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Стевана Сремца",
@@ -13423,6 +15634,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rákóczy utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Mikes Kelemen utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13534,8 +15767,8 @@
   ]
  },
  "novi-sad/stratimiroviceva": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Стратимировићева",
@@ -13548,6 +15781,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Schiller utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
    }
   ]
  },
@@ -13624,8 +15868,8 @@
   ]
  },
  "novi-sad/sumadijska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Шумадијска",
@@ -13638,6 +15882,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Alföldi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13678,8 +15933,8 @@
   ]
  },
  "novi-sad/sutjeska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Сутјеска",
@@ -13692,6 +15947,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zentai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13821,8 +16087,8 @@
   ]
  },
  "novi-sad/svetosavska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Светосавска",
@@ -13835,6 +16101,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Borz utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13875,8 +16152,8 @@
   ]
  },
  "novi-sad/svetozara-markovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Светозара Марковића",
@@ -13889,6 +16166,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Jókai Mór utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Kenyér utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Szűcs utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13911,8 +16221,8 @@
   ]
  },
  "novi-sad/svetozara-miletica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Светозара Милетића",
@@ -13925,6 +16235,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Ágyú utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -13982,8 +16303,8 @@
   ]
  },
  "novi-sad/tekelijina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Текелијина",
@@ -13996,6 +16317,50 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Miskolci utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Legelő utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Fűzfa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Rózsa utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14018,8 +16383,8 @@
   ]
  },
  "novi-sad/temerinska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Темеринска",
@@ -14032,6 +16397,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Gabona utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14108,8 +16484,8 @@
   ]
  },
  "novi-sad/teodora-pavlovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Теодора Павловића",
@@ -14122,6 +16498,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Müller Gyula utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14144,8 +16531,8 @@
   ]
  },
  "novi-sad/tihomira-ostojica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Тихомира Остојића",
@@ -14158,6 +16545,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bólyai Farkas utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Cseresznye utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14323,8 +16732,8 @@
   ]
  },
  "novi-sad/toplice-milana": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Топлице Милана",
@@ -14337,6 +16746,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Katona József utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14376,8 +16796,8 @@
   ]
  },
  "novi-sad/trg-27-marta": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг 27. марта",
@@ -14390,6 +16810,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Liliom utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14467,8 +16898,8 @@
   ]
  },
  "novi-sad/trg-galerija": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг галерија",
@@ -14480,6 +16911,28 @@
     ],
     "status": "nepotvrdjeno",
     "note": "По галеријама на тргу."
+   },
+   {
+    "name": "Goethe utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
+   },
+   {
+    "name": "Örmény utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14520,8 +16973,8 @@
   ]
  },
  "novi-sad/trg-marije-trandafil": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг Марије Трандафил",
@@ -14534,12 +16987,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Rét utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/trg-mladenaca": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг младенаца",
@@ -14552,6 +17016,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Lisztmérő tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14573,8 +17048,8 @@
   ]
  },
  "novi-sad/trg-republike": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг републике",
@@ -14586,6 +17061,28 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећен републици."
+   },
+   {
+    "name": "Fa piac / Fa tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Hal piac / Hal tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14607,8 +17104,8 @@
   ]
  },
  "novi-sad/trg-slobode": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг слободе",
@@ -14621,6 +17118,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Ferencz József tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Országzászló tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Hősök tere",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14921,8 +17451,8 @@
   ]
  },
  "novi-sad/valentina-vodnika": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Валентина Водника",
@@ -14935,6 +17465,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Dobos utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Galamb utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -14956,8 +17508,8 @@
   ]
  },
  "novi-sad/vardarska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Вардарска",
@@ -14970,6 +17522,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Pacsirta utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15063,8 +17626,8 @@
   ]
  },
  "novi-sad/vase-pelagica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Васе Пелагића",
@@ -15077,6 +17640,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bécsi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Honvéd köz",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15099,8 +17684,8 @@
   ]
  },
  "novi-sad/vase-stajica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Васе Стајића",
@@ -15113,6 +17698,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Boldog Margit utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Göring utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
    }
   ]
  },
@@ -15135,8 +17742,8 @@
   ]
  },
  "novi-sad/vatroslava-jagica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ватрослава Јагића",
@@ -15149,6 +17756,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bocskay utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15258,8 +17876,8 @@
   ]
  },
  "novi-sad/veselina-maslese": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Веселина Маслеше",
@@ -15272,12 +17890,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kazinczy utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/veternicka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ветерничка",
@@ -15290,6 +17919,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Bethlen utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Nádor utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15544,8 +18195,8 @@
   ]
  },
  "novi-sad/vladislava-kacanskog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Владислава Каћанског",
@@ -15558,6 +18209,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Kassai utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15634,8 +18296,8 @@
   ]
  },
  "novi-sad/vojvode-bojovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Војводе Бојовића",
@@ -15648,6 +18310,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Laktanya utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15705,8 +18378,8 @@
   ]
  },
  "novi-sad/vojvode-putnika": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Војводе Путника",
@@ -15719,12 +18392,23 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Madách Imre utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/vojvode-supljikca": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Војводе Шупљикца",
@@ -15737,6 +18421,39 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Batthyányi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Három kalapács utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Hámor utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15795,8 +18512,8 @@
   ]
  },
  "novi-sad/vrsacka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Вршачка",
@@ -15809,6 +18526,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Fadrusz János utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15830,8 +18558,8 @@
   ]
  },
  "novi-sad/vuka-karadzica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Вука Караџића",
@@ -15844,6 +18572,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Vörösmarty Mihály utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15902,8 +18641,8 @@
   ]
  },
  "novi-sad/zaharija-orfelina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Захарија Орфелина",
@@ -15916,6 +18655,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Géza fejedelem utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15938,8 +18688,8 @@
   ]
  },
  "novi-sad/zarka-zrenjanina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Жарка Зрењанина",
@@ -15952,6 +18702,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Balaton utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Levente utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -15991,8 +18763,8 @@
   ]
  },
  "novi-sad/zeleznicka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Железничка",
@@ -16005,6 +18777,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Petőfi utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -16026,8 +18809,8 @@
   ]
  },
  "novi-sad/zemljane-cuprije": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Земљане ћуприје",
@@ -16039,6 +18822,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Стари назив краја: „земљана ћуприја“ (мост)."
+   },
+   {
+    "name": "Híd utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -16151,8 +18945,8 @@
   ]
  },
  "novi-sad/zitni-trg": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Житни трг",
@@ -16165,6 +18959,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "János tér",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
@@ -16204,8 +19009,8 @@
   ]
  },
  "novi-sad/zlatne-grede": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Златне греде",
@@ -16217,12 +19022,23 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Описни назив."
+   },
+   {
+    "name": "Aranydomb utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
  "novi-sad/zmaj-jovina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Змај Јовина",
@@ -16235,12 +19051,34 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Zmaj Jovánovics utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Mussolini utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
    }
   ]
  },
  "novi-sad/zmaj-ognjena-vuka": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 2,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Змај Огњена Вука",
@@ -16253,6 +19091,28 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Liszt Ferenc utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+   },
+   {
+    "name": "Kanál utca",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "andric-2022"
+    ],
+    "status": "nepotvrdjeno",
+    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
    }
   ]
  },
