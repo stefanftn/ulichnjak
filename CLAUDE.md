@@ -72,6 +72,7 @@ scripts/build.mjs                         sastavlja sajt u _site/ + izvedeni faj
 scripts/validate.mjs                      provera podataka
 scripts/add-city.mjs                      novi grad (kostur fajlova)
 scripts/wikidata-search.mjs               pretraga Wikidata za research/<grad>/queries.tsv (radi u Actions)
+scripts/wikipedia-category.mjs            preuzima tekstove članaka iz kategorije sr.wikipedia (research/<grad>/wikipedia_category.txt → research/<grad>/wikipedia/)
 tests/smoke.mjs                           test u pravom browseru (Playwright)
 research/<grad>/PROGRESS.md               dokle se stiglo sa istraživanjem
 .github/workflows/                        ci.yml, deploy.yml, fetch-city.yml
@@ -182,6 +183,8 @@ Tokeni mogu da nestanu usred rada, zato se radi u malim, odmah sačuvanim koraci
 
 Pomoć za batch 1: upiši `research/<grad>/queries.tsv` (`<OSM naziv>\t<ime u nominativu>[\t<jezik>]`) i pushuj;
 workflow pokreće `scripts/wikidata-search.mjs` i commituje `research/<grad>/wikidata_search.json` sa kandidatima (proveri ih ručno).
+Pomoć za istoriju: upiši naziv kategorije (npr. `Улице Новог Сада`) u `research/<grad>/wikipedia_category.txt` i pushuj;
+workflow preuzima tekstove svih članaka u `research/<grad>/wikipedia/` (CC BY-SA, sa revizijom) da ih možeš čitati lokalno.
 
 Redosled batch-eva za grad:
 1. poreklo današnjeg naziva za sve ulice (OSM etimologija → Wikidata pretraga → opisni nazivi);

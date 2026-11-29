@@ -21,6 +21,7 @@ on:
       - "data/cities/*/street_overrides.json"
       - "scripts/fetch-city.mjs"
       - "research/*/queries.tsv"
+      - "research/*/wikipedia_category.txt"
   schedule:
     - cron: "17 3 1 * *" # monthly OSM refresh (runs on main)
 
@@ -76,6 +77,9 @@ jobs:
         run: |
           for f in $(git diff --name-only "${{ github.event.before }}" HEAD 2>/dev/null | grep '^research/.*/queries.tsv$' || true); do
             node scripts/wikidata-search.mjs "$(basename "$(dirname "$f")")"
+          done
+          for f in $(git diff --name-only "${{ github.event.before }}" HEAD 2>/dev/null | grep '^research/.*/wikipedia_category.txt$' || true); do
+            node scripts/wikipedia-category.mjs "$(basename "$(dirname "$f")")"
           done
       - name: Validate
         run: node scripts/validate.mjs
