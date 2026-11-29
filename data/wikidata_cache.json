@@ -1,4 +1,19 @@
 {
+  "Q1010006": {
+    "label_sr": null,
+    "label_en": "Károly Gerő",
+    "description_sr": null,
+    "description_en": "Hungarian writer",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1856,
+    "died": 1904,
+    "gender": "m",
+    "image": "Gerő Károly.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-11-29"
+  },
   "Q1010089": {
     "label_sr": "Осогово",
     "label_en": "Osogovo",
@@ -183,6 +198,21 @@
     "gender": null,
     "image": "Rumenka, main street and Orthodox church.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D1%83%D0%BC%D0%B5%D0%BD%D0%BA%D0%B0",
+    "fetched": "2026-11-29"
+  },
+  "Q10543977": {
+    "label_sr": "Ђорђе Табаковић",
+    "label_en": "Đorđe Tabaković",
+    "description_sr": null,
+    "description_en": "Serbian acrhitecht (1897— 1971)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1897,
+    "died": 1971,
+    "gender": "m",
+    "image": "Tabakovic-001.webp",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%A2%D0%B0%D0%B1%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-29"
   },
   "Q1055358": {
@@ -531,6 +561,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%96%D0%B8%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%92%D0%BB%D0%B0%D0%B4%D0%B0",
     "fetched": "2026-11-29"
   },
+  "Q110089788": {
+    "label_sr": "Pavica Mrazović",
+    "label_en": "Pavica Mrazović",
+    "description_sr": "1923-2003; Павица Мразовић",
+    "description_en": "Serbian linguist and Germanist",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1923,
+    "died": 2003,
+    "gender": "z",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/Pavica_Mrazovi%C4%87",
+    "fetched": "2026-11-29"
+  },
   "Q110136821": {
     "label_sr": "Vladimir Stojšin",
     "label_en": "Vladimir Stojšin",
@@ -559,6 +604,21 @@
     "gender": "m",
     "image": "Jovan Hadzic.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A5%D0%B0%D1%9F%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
+  "Q110212734": {
+    "label_sr": "Boško Novaković",
+    "label_en": "Boško Novaković",
+    "description_sr": "1905-1986; Бошко Новаковић; Петровиќ, Бошко",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1905,
+    "died": 1986,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": null,
     "fetched": "2026-11-29"
   },
   "Q1102197": {
@@ -1912,6 +1972,19 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A2%D1%83%D1%86%D0%B0%D0%BA%D0%BE%D0%B2",
     "fetched": "2026-11-29"
   },
+  "Q12747777": {
+    "label_sr": "Јовандић",
+    "label_en": null,
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B4%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
   "Q12748265": {
     "label_sr": "Алимпије Поповић",
     "label_en": "Alimpije Popović",
@@ -2000,6 +2073,21 @@
     "gender": "m",
     "image": "Bista Branka Bajića.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%91%D0%B0%D1%98%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
+  "Q12749316": {
+    "label_sr": "Бранко Жежељ",
+    "label_en": "Branko Žeželj",
+    "description_sr": "српски академик",
+    "description_en": "Serbian civil engineer and professor",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1910,
+    "died": 1995,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%96%D0%B5%D0%B6%D0%B5%D1%99",
     "fetched": "2026-11-29"
   },
   "Q12749349": {
@@ -2676,6 +2764,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D1%81%D0%B8%D0%B4%D0%BE%D1%80%D0%B0_%D0%A1%D0%B5%D0%BA%D1%83%D0%BB%D0%B8%D1%9B",
     "fetched": "2026-11-29"
   },
+  "Q1280178": {
+    "label_sr": "Манастир Ново Хопово",
+    "label_en": "Novo Hopovo monastery",
+    "description_sr": "сакрални објекат и непокретно културно добро у Сремском управном округу, Србија",
+    "description_en": "monastery in Irig, Serbia",
+    "instance_of": [
+      "Q44613"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Manastir Novo Hopovo 092.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%9D%D0%BE%D0%B2%D0%BE_%D0%A5%D0%BE%D0%BF%D0%BE%D0%B2%D0%BE",
+    "fetched": "2026-11-29"
+  },
   "Q1280227": {
     "label_sr": "Павле Ивић",
     "label_en": "Pavle Ivić",
@@ -3130,6 +3233,25 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D1%88",
     "fetched": "2026-11-29"
   },
+  "Q1295": {
+    "label_sr": "Дортмунд",
+    "label_en": "Dortmund",
+    "description_sr": "град у Немачкој",
+    "description_en": "city in North Rhine-Westphalia, Germany",
+    "instance_of": [
+      "Q85635630",
+      "Q1549591",
+      "Q253030",
+      "Q707813",
+      "Q42744322"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Dortmund - Altes Stadthaus, Dortmund - 20180305155944.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D0%BE%D1%80%D1%82%D0%BC%D1%83%D0%BD%D0%B4",
+    "fetched": "2026-11-29"
+  },
   "Q1295432": {
     "label_sr": "Пера Сегединац",
     "label_en": "Pera Segedinac",
@@ -3253,6 +3375,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B5%D1%82%D0%BE",
     "fetched": "2026-11-28"
   },
+  "Q131552820": {
+    "label_sr": "Коста Васиљевић",
+    "label_en": "Kosta Vasiljević",
+    "description_sr": "глумац и редитељ (1863–1926)",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1863,
+    "died": 1926,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D0%B0_%D0%92%D0%B0%D1%81%D0%B8%D1%99%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
+  "Q131575768": {
+    "label_sr": "Berislav Berić",
+    "label_en": "Berislav Berić",
+    "description_sr": "1927-1994; Берислав Берић; Berić, Berislav M.; Berić, B. M.",
+    "description_en": "11/11/1927-; Belgrade; ; professor of obstetrics and gynaecology; Yugoslav",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1927,
+    "died": 1994,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": null,
+    "fetched": "2026-11-29"
+  },
   "Q1318198": {
     "label_sr": "Теодор Павловић",
     "label_en": "Teodor Pavlović",
@@ -3303,6 +3455,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/Pariska_komuna",
     "fetched": "2026-11-29"
   },
+  "Q134160818": {
+    "label_sr": "Паула Шосбергер",
+    "label_en": null,
+    "description_sr": "педагог и редитељка популарних представа за децу",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1895,
+    "died": 1942,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D1%83%D0%BB%D0%B0_%D0%A8%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B3%D0%B5%D1%80",
+    "fetched": "2026-11-29"
+  },
+  "Q134431234": {
+    "label_sr": "Софија Пасковић",
+    "label_en": null,
+    "description_sr": "добротворка која је била позната као „Омладинска матера” јер је помагала сиромашне ђаке, нарочито оне из Босне и Херцеговине, Србије и Црне горе",
+    "description_en": null,
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1809,
+    "died": 1874,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D1%84%D0%B8%D1%98%D0%B0_%D0%9F%D0%B0%D1%81%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
   "Q134958": {
     "label_sr": "Тарас Шевченко",
     "label_en": "Taras Shevchenko",
@@ -3348,6 +3530,19 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A8%D0%B0%D0%BD%D0%B5",
     "fetched": "2026-11-28"
   },
+  "Q135673147": {
+    "label_sr": "Иван Болдижар",
+    "label_en": null,
+    "description_sr": "Иван Болдижар (Boldizsár Iván; Нови Сад, 1917 — Нови Сад, 1986) био је југословенски калиграф, типограф, графички дизајнер и педагог.",
+    "description_en": null,
+    "instance_of": [],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%91%D0%BE%D0%BB%D0%B4%D0%B8%D0%B6%D0%B0%D1%80",
+    "fetched": "2026-11-29"
+  },
   "Q13567348": {
     "label_sr": "Стефан Стефановић",
     "label_en": "Stefan Stefanović",
@@ -3392,6 +3587,36 @@
     "gender": null,
     "image": "Lovcen-008-p1010045.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B2%D1%9B%D0%B5%D0%BD",
+    "fetched": "2026-11-29"
+  },
+  "Q138296381": {
+    "label_sr": "Коста Хаџи",
+    "label_en": "Kosta Hadži",
+    "description_sr": "југословенски и српски адвокат, спортски радник и добротвор",
+    "description_en": "Serbian lawyer",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1898,
+    "died": 1971,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D0%B0_%D0%A5%D0%B0%D1%9F%D0%B8",
+    "fetched": "2026-11-29"
+  },
+  "Q138303806": {
+    "label_sr": "Никола Милутиновић",
+    "label_en": "Nikola Milutinović",
+    "description_sr": "српски адвокат, публициста и секретар Матице српске",
+    "description_en": "Serbian attorney, publicist, and secretary of Matica srpska",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": null,
+    "died": null,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-29"
   },
   "Q138465": {
@@ -3500,6 +3725,21 @@
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B0_%D0%9C%D0%B0%D0%BD%D0%B4%D0%B8%D1%9B",
     "fetched": "2026-11-28"
+  },
+  "Q142272209": {
+    "label_sr": "Илија Нешин",
+    "label_en": "Ilija Nešin",
+    "description_sr": "југословенски партизан",
+    "description_en": "Yugoslav partisan",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1917,
+    "died": 1942,
+    "gender": "m",
+    "image": "Ilija Nešin (1930s).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%BB%D0%B8%D1%98%D0%B0_%D0%9D%D0%B5%D1%88%D0%B8%D0%BD",
+    "fetched": "2026-11-29"
   },
   "Q142894": {
     "label_sr": "Лика",
@@ -3788,6 +4028,21 @@
     "gender": null,
     "image": "Resava river near Stenjevac02.JPG",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B5%D1%81%D0%B0%D0%B2%D0%B0",
+    "fetched": "2026-11-29"
+  },
+  "Q155855": {
+    "label_sr": "Карел Чапек",
+    "label_en": "Karel Čapek",
+    "description_sr": "чешки књижевник",
+    "description_en": "Czech writer (1890–1938)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1890,
+    "died": 1938,
+    "gender": "m",
+    "image": "Karel-capek.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B5%D0%BB_%D0%A7%D0%B0%D0%BF%D0%B5%D0%BA",
     "fetched": "2026-11-29"
   },
   "Q1560935": {
@@ -4856,6 +5111,21 @@
     "gender": null,
     "image": "The walls of the fortress and View of the old city. panorama.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D0%B1%D1%80%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA",
+    "fetched": "2026-11-29"
+  },
+  "Q1729038": {
+    "label_sr": null,
+    "label_en": "Karaś Palace in Warsaw",
+    "description_sr": null,
+    "description_en": null,
+    "instance_of": [
+      "Q16560"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Karasia.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-11-29"
   },
   "Q173338": {
@@ -5995,6 +6265,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%98%D1%80%D0%B8%D0%BD%D0%B5%D1%98_%D0%91%D0%B0%D1%87%D0%BA%D0%B8",
     "fetched": "2026-11-29"
   },
+  "Q217083": {
+    "label_sr": "Мојсије Путник",
+    "label_en": "Mojsije Putnik",
+    "description_sr": "митрополит карловачки СПЦ",
+    "description_en": "Serbian Orthodox Metropolitan",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1728,
+    "died": 1790,
+    "gender": "m",
+    "image": "Mojsej Putnik.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82_%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%9C%D0%BE%D1%98%D1%81%D0%B8%D1%98%D0%B5",
+    "fetched": "2026-11-29"
+  },
   "Q22019504": {
     "label_sr": "Стеван Тодоровић",
     "label_en": "Stevan Todorović",
@@ -6023,6 +6308,21 @@
     "gender": "z",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B3%D0%B0_%D0%A5%D0%B0%D1%9F%D0%B8%D1%9B",
+    "fetched": "2026-11-29"
+  },
+  "Q22212145": {
+    "label_sr": "Војислав Марић",
+    "label_en": "Vojislav Marić",
+    "description_sr": "српски математичар и академик",
+    "description_en": "Serbian mathematician",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1930,
+    "died": 2021,
+    "gender": "m",
+    "image": "Vojislav Marić.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9C%D0%B0%D1%80%D0%B8%D1%9B",
     "fetched": "2026-11-29"
   },
   "Q223275": {
@@ -6181,6 +6481,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%B3",
     "fetched": "2026-11-29"
   },
+  "Q2383926": {
+    "label_sr": "Рудолф Бручи",
+    "label_en": "Rudolf Brucci",
+    "description_sr": null,
+    "description_en": "Croatian composer (1917–2002)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1917,
+    "died": 2002,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%BE%D0%BB%D1%84_%D0%91%D1%80%D1%83%D1%87%D0%B8",
+    "fetched": "2026-11-29"
+  },
   "Q23856673": {
     "label_sr": "Аксентије Мародић",
     "label_en": "Aksentije Marodić",
@@ -6239,6 +6554,22 @@
     "gender": null,
     "image": "Geallieerde vliegtuigen boven Nederland - Allied planes over Holland (4481068617).jpg",
     "wikipedia_sr": null,
+    "fetched": "2026-11-29"
+  },
+  "Q242733": {
+    "label_sr": "Sremska Mitrovica",
+    "label_en": "Sremska Mitrovica",
+    "description_sr": "grad u Srbiji",
+    "description_en": "city in Serbia",
+    "instance_of": [
+      "Q210516",
+      "Q28822032"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "The view to New Orthodox Church and neighborhood.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%80%D0%B5%D0%BC%D1%81%D0%BA%D0%B0_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%86%D0%B0",
     "fetched": "2026-11-29"
   },
   "Q24287886": {
@@ -8935,6 +9266,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B8%D1%86%D0%B0_%D0%A5%D1%80%D0%B5%D0%B1%D0%B5%D1%99%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-29"
   },
+  "Q43977": {
+    "label_sr": "Јан Хус",
+    "label_en": "Jan Hus",
+    "description_sr": null,
+    "description_en": "Czech theologian, philosopher and preacher (1369-1415)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1369,
+    "died": 1415,
+    "gender": "m",
+    "image": "Jan hus 1.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD_%D0%A5%D1%83%D1%81",
+    "fetched": "2026-11-29"
+  },
   "Q4421": {
     "label_sr": "шума",
     "label_en": "forest",
@@ -9280,6 +9626,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B0%D1%88%D0%BA%D0%BE_%D0%A0%D0%B5%D1%92%D0%B5%D0%BF",
     "fetched": "2026-11-29"
   },
+  "Q47516220": {
+    "label_sr": null,
+    "label_en": "Károly Szöllősy",
+    "description_sr": null,
+    "description_en": "Hungarian teacher (1842-1895)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1842,
+    "died": 1895,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": null,
+    "fetched": "2026-11-29"
+  },
   "Q47561": {
     "label_sr": "Иво Андрић",
     "label_en": "Ivo Andrić",
@@ -9411,6 +9772,21 @@
     "gender": null,
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D0%B5%D1%81%D1%82%D0%B0%D1%80%D0%B0",
+    "fetched": "2026-11-29"
+  },
+  "Q521540": {
+    "label_sr": "Бранислав Црнчевић",
+    "label_en": "Branislav Crnčević",
+    "description_sr": "српски књижевник, афористичар, новинар, сценариста и политичар",
+    "description_en": "Serbian writer, politician (1933-2011)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1933,
+    "died": 2011,
+    "gender": "m",
+    "image": "Branislav Crnčević crop.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A6%D1%80%D0%BD%D1%87%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-11-29"
   },
   "Q52389": {
@@ -9624,6 +10000,21 @@
     "gender": null,
     "image": "Maulbronn Hof und Kirche.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%B8%D0%BC%D0%BD%D0%B0%D0%B7%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-11-29"
+  },
+  "Q55388863": {
+    "label_sr": "Лаза Станојевић",
+    "label_en": "Laza Stanojević",
+    "description_sr": "српски неуролог и психијатар",
+    "description_en": "Serbian neurologist and psychiatrist",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1861,
+    "died": 1951,
+    "gender": "m",
+    "image": null,
+    "wikipedia_sr": null,
     "fetched": "2026-11-29"
   },
   "Q55630": {
