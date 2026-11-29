@@ -20,6 +20,7 @@ on:
       - "data/cities/*/names.json"
       - "data/cities/*/street_overrides.json"
       - "scripts/fetch-city.mjs"
+      - "research/*/queries.tsv"
   schedule:
     - cron: "17 3 1 * *" # monthly OSM refresh (runs on main)
 
@@ -70,13 +71,19 @@ jobs:
         run: |
           for c in ${{ steps.plan.outputs.full }}; do echo "::group::$c (full)"; node scripts/fetch-city.mjs "$c"; echo "::endgroup::"; done
           for c in ${{ steps.plan.outputs.wd }}; do echo "::group::$c (wikidata)"; node scripts/fetch-city.mjs "$c" --only=wikidata; echo "::endgroup::"; done
+      - name: Wikidata search for research queries
+        if: github.event_name == 'push'
+        run: |
+          for f in $(git diff --name-only "${{ github.event.before }}" HEAD 2>/dev/null | grep '^research/.*/queries.tsv$' || true); do
+            node scripts/wikidata-search.mjs "$(basename "$(dirname "$f")")"
+          done
       - name: Validate
         run: node scripts/validate.mjs
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898183+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data research
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "data: refresh OSM and Wikidata data"
           git pull --rebase origin "${GITHUB_REF_NAME}"
