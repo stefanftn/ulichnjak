@@ -567,7 +567,7 @@
   ]
  },
  "pancevo/bozidara-vujica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -576,11 +576,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Божидар Вујић; ко је била ова особа још није истражено."
+    "note": "Према вестима из 2019, улица носи име Панчевца Божидара Вујића; биографски подаци још нису пронађени."
    }
   ]
  },
@@ -1429,7 +1429,7 @@
   ]
  },
  "pancevo/dr-borislava-jankulova": {
-  "batch": 3,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -1439,10 +1439,11 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "wp-okovano"
+     "wp-okovano",
+     "espreso-2019"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Вероватно по историчару Бориславу Јанкулову, некадашњем директору Народног музеја у Панчеву."
+    "status": "potvrdjeno",
+    "note": "Историчар Борислав Јанкулов, некадашњи директор Народног музеја у Панчеву."
    }
   ]
  },
@@ -2617,7 +2618,7 @@
   ]
  },
  "pancevo/joana-flore": {
-  "batch": 3,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -2627,10 +2628,11 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "wp-nolit"
+     "wp-nolit",
+     "espreso-2019"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Вероватно по песнику Јоану Флори, добитнику Нолитове награде (1989)."
+    "status": "potvrdjeno",
+    "note": "Песник Јоан Флора, добитник Нолитове награде (1989)."
    }
   ]
  },
@@ -3302,7 +3304,7 @@
   ]
  },
  "pancevo/koste-milutinovica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -3311,11 +3313,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Коста Милутиновић; ко је била ова особа још није истражено."
+    "note": "Према вестима из 2019, улица носи име Панчевца Косте Милутиновића; биографски подаци још нису пронађени."
    }
   ]
  },
@@ -4297,7 +4299,7 @@
   ]
  },
  "pancevo/milivoja-djordjevica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -4306,11 +4308,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Миливоје Ђорђевић; ко је била ова особа још није истражено."
+    "note": "Према вестима из 2019, улица носи име Панчевца Миливоја Ђорђевића; биографски подаци још нису пронађени."
    }
   ]
  },
@@ -4643,7 +4645,7 @@
   ]
  },
  "pancevo/mite-petrovica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -4652,11 +4654,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Мита Петровић; ко је била ова особа још није истражено."
+    "note": "Према вестима из 2019, улица носи име Панчевца Мите Петровића; биографски подаци још нису пронађени."
    }
   ]
  },
@@ -4816,7 +4818,7 @@
   ]
  },
  "pancevo/momcila-parausica": {
-  "batch": 3,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -4826,10 +4828,11 @@
     "named_after": [],
     "sources": [
      "013info-2019",
-     "wp-nagrada-gbp"
+     "wp-nagrada-gbp",
+     "espreso-2019"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Вероватно по песнику Момчилу Параушићу, добитнику Награде Градске библиотеке Панчево (1994)."
+    "status": "potvrdjeno",
+    "note": "Песник Момчило Параушић, добитник Награде Градске библиотеке Панчево (1994)."
    }
   ]
  },
@@ -6846,7 +6849,7 @@
   ]
  },
  "pancevo/stojana-ristica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -6855,11 +6858,11 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Стојан Ристић Нерон; ко је била ова особа још није истражено."
+    "note": "Према вестима из 2019, улица носи име Панчевца Стојана Ристића (Нерона); биографски подаци још нису пронађени."
    }
   ]
  },
@@ -7647,7 +7650,7 @@
   ]
  },
  "pancevo/vitomira-sudarskog": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -7656,11 +7659,12 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019",
+     "013info-sudarski"
     ],
-    "status": "nepotvrdjeno",
-    "note": "Назив по особи Витомир Сударски; ко је била ова особа још није истражено."
+    "status": "potvrdjeno",
+    "note": "Витомир Сударски (рођен 1932), новинар и публициста из Панчева, дугогодишњи главни уредник и директор недељника „Панчевац“, некадашњи председник општине Панчево и аутор збирке вицева „Виц о Лали“."
    }
   ]
  },
@@ -8328,7 +8332,7 @@
   ]
  },
  "pancevo/zorana-duskovica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -8337,16 +8341,16 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Зоран Душковић; ко је била ова особа још није истражено."
+    "note": "Према вестима из 2019, улица носи име Панчевца Зорана Душковића; биографски подаци још нису пронађени."
    }
   ]
  },
  "pancevo/zorana-petrovica": {
-  "batch": 1,
+  "batch": 4,
   "history_status": "todo",
   "periods": [
    {
@@ -8355,11 +8359,12 @@
     "to": null,
     "named_after": [],
     "sources": [
-     "osm-naziv",
-     "013info-2019"
+     "013info-2019",
+     "espreso-2019",
+     "mojkraj-zpetrovic"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Зоран Петровић; има више особа тог имена, није утврђено о коме је реч."
+    "note": "Вероватно по сликару, вајару и писцу Зорану Петровићу (1921–1996) из Сакула, професору Факултета ликовних уметности, чија дела чува и Народни музеј Панчево."
    }
   ]
  },

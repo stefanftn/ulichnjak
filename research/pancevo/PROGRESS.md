@@ -1,6 +1,6 @@
 # Pančevo — research progress
 
-Status: **batch 3 done** — current-name origin for all 393 streets; former names for 46 streets; 13 local personalities identified. Next: batch 4 (remaining local personalities, see below).
+Status: **batches 0–5 done** — current-name origin for all 393 streets; former names for 53 streets; local namesakes of the 2019 decision mostly identified. Next: batch 6 (see table).
 
 ## Sources found (usable)
 
@@ -38,7 +38,8 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | 1 | current-name origin for all 393 streets (`batch1.py`); 87 streets get `from: 2019` from the 2019 decision | done | see git log |
 | 2 | former names: wp-lista (38), OSM old_name (6), 2017–2019 renamings, staropancevo (`batch2.py`) | done | see git log |
 | 3 | local personalities via sr.wikipedia (`batch3.py`): Браца Петров, Милекер, Ђурковић, Милосављевић, Жестић, Максин, Барајевац, Драгичевићи, Јанкулов, Фогараш, Параушић, Флора, Ранков?; Губец→Илкић 1946–2018 | done | see git log |
-| 4 | still unknown (web search 28 Nov 2026 found nothing usable for Шемић, Сударски, Шипош, Николајевић; next: Pančevac archive, Narodni muzej, Gradska biblioteka): Божидар Вујић, Бора Радић, Борислав Шипош, Витомир Сударски, Ђура Николајевић, Зоран Душковић, Зоран Петровић, Иво Курјачки, Јовица Безуљевић, Коста Милутиновић, Миливоје Ђорђевић, Мита Петровић, Светозар Шемић, Стојан Ристић Нерон, „Мира Маре“, Крањчевићева (песник или виолиниста?) | todo | |
+| 4 | 2019 namesakes via Espreso list of „Pančevci“ (19 Nov 2019) + obituaries (`batch4.py`): Витомир Сударски identified (potvrđeno), Зоран Петровић = painter from Sakule (probable); Јанкулов, Параушић, Флора upgraded to potvrđeno. Still no biography: Божидар Вујић, Стојан Ристић Нерон, Зоран Душковић, Миливоје Ђорђевић, Коста Милутиновић, Мита Петровић (all Pančevo locals per Espreso); also Бора Радић, Борислав Шипош, Ђура Николајевић, Иво Курјачки, Јовица Безуљевић, Светозар Шемић, „Мира Маре“, Крањчевићева | done (partially) | see git log |
+| 6 | next ideas: Karađorđeva vs Cara Lazara conflict; Pančevac archive / Narodni muzej publications; Službeni list grada Pančeva 2018–2019 (official decision text with explanations) | todo | |
 | 5 | rest of staropancevo.rs (offset 100000): Код пет шева→Максима Горког, Паунова→Моше Пијаде, Frucht Gasse→6. октобра, Црквена→Браће Јовановића, Старчевачка→Жарка Зрењанина, Велика пијаца/Главни трг→Трг краља Петра I, Новосељански пут→Ослобођења, Parade/Coronini Platz→Трг слободе (`batch5.py`) | done | see git log |
 
 ## Notes for next batches
