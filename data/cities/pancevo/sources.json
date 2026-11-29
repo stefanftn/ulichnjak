@@ -138,5 +138,32 @@
     "author": "Википедија (CC BY-SA 4.0)",
     "url": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D0%B0%D0%B2%D1%99%D0%B5%D0%B2%D0%B8%D1%9B_%28%D1%81%D0%BB%D0%B8%D0%BA%D0%B0%D1%80%29",
     "type": "wikipedia"
+  },
+  "espreso-2019": {
+    "title": "Pored Plavog čuperka i Starih fenjera, Pančevo će dobiti i ulicu Tošeta Proeskog",
+    "author": "Espreso",
+    "year": 2019,
+    "url": "https://www.espreso.co.rs/vesti/drustvo/469503/pored-plavog-cuperka-i-starih-fenjera-pancevo-ce-dobiti-i-ulicu-toseta-proeskog",
+    "type": "clanak"
+  },
+  "013info-sudarski": {
+    "title": "Preminuo Vitomir Sudarski",
+    "author": "013info",
+    "url": "https://013info.rs/pancevo/drustvo/preminuo-vitomir-sudarski/",
+    "type": "clanak"
+  },
+  "mojkraj-zpetrovic": {
+    "title": "Istorija: Slikar, vajar i pisac Zoran Petrović",
+    "author": "Pančevo MOJKraj",
+    "year": 2022,
+    "url": "https://pancevomojkraj.rs/kultura/17/07/2022/istorija-slikar-vajar-i-pisac-zoran-petrovic/",
+    "type": "clanak"
+  },
+  "sl-34-2019": {
+    "title": "Службени лист града Панчева, бр. 34/2019 (одлуке Скупштине града од 25. 11. 2019)",
+    "author": "Град Панчево",
+    "year": 2019,
+    "url": "https://www.pancevo.rs/?wpfb_dl=3597",
+    "type": "odluka"
   }
 }
