@@ -1,6 +1,6 @@
 # Нови Сад — research progress
 
-Status: **batch 2 done.** Next: batch 3. Streets fetched: 914 (OSM relation 9273976, naselje Novi Sad, admin_level 9); 737 already have an OSM etymology tag; 36 have OSM old_name (mostly temporary names „Сајлово N“, „Нова N“).
+Status: **batch 3 done.** Next: batch 3b / 4. Streets fetched: 914 (OSM relation 9273976, naselje Novi Sad, admin_level 9); 737 already have an OSM etymology tag; 36 have OSM old_name (mostly temporary names „Сајлово N“, „Нова N“).
 
 ## Sources found
 
@@ -21,7 +21,8 @@ Status: **batch 2 done.** Next: batch 3. Streets fetched: 914 (OSM relation 9273
 |---|---|---|---|
 | 1 | current-name origin for all 914 streets (`batch1.py`): 737 from OSM etymology (confirmed), 29 Wikidata matches, 47 descriptive/temporary, 101 people still unknown (`unknown_people.txt`) | done | see git log |
 | 2 | former Hungarian/German names from Е. Андрић 2022 (Годишњак ФФ XLVII-2, DOI 10.19090/gff.2022.2.253-276), `andric2022.tsv` + `batch2.py`: ~260 former names on ~190 streets, all unconfirmed (no years; extraction via summarising tool — check against the PDF); 6 streets not found in OSM (`andric2022_unmatched.txt`) | done | see git log |
-| 3 | Serbian/Yugoslav-era names (1918–1941, 1944–1990s renamings) — source needed: Mirosavljević „Бревијар“, „Нови Сад некад и сад“, 021.rs news; streets named after women: Јаковљевић Шевић 2020 | todo | |
+| 3 | dated histories from 11 sr.wikipedia articles (`wikipedia/`, `batch3.py`): Булевар ослобођења, Дунавска, Светозара Милетића, Трг Марије Трандафил, Трг младенаца, Трг слободе, Трифковићев трг, Његошева, Змај Јовина, Матице српске, Русинска | done | see git log |
+| 3b | more Serbian/Yugoslav-era names (1918–1941, 1944–1990s) — sources: Mirosavljević „Бревијар“ (offline), „Нови Сад некад и сад“, 021.rs news; women: Јаковљевић Шевић 2020 | todo | |
 | 4 | 101 unknown local people (`unknown_people.txt`), ~25 per batch | todo | |
 | 3+ | local personalities and remaining streets, ~20–40 per batch | todo | |
 

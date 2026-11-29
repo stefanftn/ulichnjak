@@ -2222,20 +2222,33 @@
   ]
  },
  "novi-sad/bulevar-oslobodjenja": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 3,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Булевар ослобођења",
-    "from": null,
+    "from": 1991,
     "to": null,
     "named_after": [
      "Q24238946"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-bulevar-oslobodjenja"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Булевар је грађен у фазама од 1962. до касних седамдесетих."
+   },
+   {
+    "name": "Булевар 23. октобра",
+    "from": null,
+    "to": 1991,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "У част 23. октобра 1944, дана ослобођења Новог Сада.",
+    "sources": [
+     "wp-bulevar-oslobodjenja"
+    ]
    }
   ]
  },
@@ -4419,8 +4432,8 @@
   ]
  },
  "novi-sad/dunavska": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 3,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Дунавска",
@@ -4430,9 +4443,33 @@
      "Q1653"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-dunavska"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Коначно име Дунавска добила је крајем XVIII века (нем. Donau-Gasse, мађ. Duna utca)."
+   },
+   {
+    "name": "Auf den Brucken (Улица на ћупријама)",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Назив са карата с почетка XVIII века, по дрвеним мостићима преко бара.",
+    "sources": [
+     "wp-dunavska"
+    ]
+   },
+   {
+    "name": "Петроварадинска улица",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Најстарији назив на картама, јер је улица водила ка понтонском мосту и Петроварадину.",
+    "sources": [
+     "wp-dunavska"
+    ]
    }
   ]
  },
@@ -9222,20 +9259,65 @@
   ]
  },
  "novi-sad/matice-srpske": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
     "name": "Матице српске",
-    "from": null,
+    "from": 1944,
     "to": null,
     "named_after": [
      "Q617343"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-matice-srpske"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Иринеја Јаноша",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "За време окупације.",
+    "sources": [
+     "wp-matice-srpske"
+    ]
+   },
+   {
+    "name": "Соколска",
+    "from": null,
+    "to": 1941,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "После Првог светског рата.",
+    "sources": [
+     "wp-matice-srpske"
+    ]
+   },
+   {
+    "name": "Хански плац",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Друга половина XIX века, после рушења хана.",
+    "sources": [
+     "wp-matice-srpske"
+    ]
+   },
+   {
+    "name": "Ханска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "По „Турском хану“.",
+    "sources": [
+     "wp-matice-srpske"
+    ]
    },
    {
     "name": "Irinyi János utca",
@@ -11164,20 +11246,66 @@
   ]
  },
  "novi-sad/njegoseva": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
     "name": "Његошева",
-    "from": null,
+    "from": 1944,
     "to": null,
     "named_after": [
      "Q362081"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-njegoseva"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Име Његошева први пут је добила после Првог светског рата."
+   },
+   {
+    "name": "Андрашијева",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "За време окупације.",
+    "sources": [
+     "wp-njegoseva"
+    ]
+   },
+   {
+    "name": "Његошева",
+    "from": null,
+    "to": 1941,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Назив дат после Првог светског рата; тачна година није наведена.",
+    "sources": [
+     "wp-njegoseva"
+    ]
+   },
+   {
+    "name": "Андрашијева",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "По грофу Ђули Андрашију; назив дат 90-их година XIX века.",
+    "sources": [
+     "wp-njegoseva"
+    ]
+   },
+   {
+    "name": "Фазанова",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "По гостионици „Код фазана“.",
+    "sources": [
+     "wp-njegoseva"
+    ]
    },
    {
     "name": "Fehérhajó utca",
@@ -13713,7 +13841,7 @@
   ]
  },
  "novi-sad/rusinska": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
@@ -13724,20 +13852,22 @@
      "Q140420"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-rusinska"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Названа по Русинима гркокатолицима који су ту живели."
    },
    {
-    "name": "Orosz utca",
+    "name": "Orosz utca / Руска улица / Russische Gasse",
     "from": null,
     "to": null,
     "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Тако уписана на Сауеровом плану из 1885.",
     "sources": [
-     "andric-2022"
-    ],
-    "status": "nepotvrdjeno",
-    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+     "wp-rusinska"
+    ]
    }
   ]
  },
@@ -16221,20 +16351,55 @@
   ]
  },
  "novi-sad/svetozara-miletica": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
     "name": "Светозара Милетића",
-    "from": null,
+    "from": 1944,
     "to": null,
     "named_after": [
      "Q1255113"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-svetozara-miletica"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Име по Светозару Милетићу улица је први пут добила после Првог светског рата."
+   },
+   {
+    "name": "Kossuth Lajos utca",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "За време мађарске окупације.",
+    "sources": [
+     "wp-svetozara-miletica"
+    ]
+   },
+   {
+    "name": "Милетићева",
+    "from": null,
+    "to": 1941,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Назив дат после Првог светског рата; тачна година није наведена.",
+    "sources": [
+     "wp-svetozara-miletica"
+    ]
+   },
+   {
+    "name": "Лебарски сокак",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Назив из средине XVIII века, по продавцима хлеба.",
+    "sources": [
+     "wp-svetozara-miletica"
+    ]
    },
    {
     "name": "Ágyú utca",
@@ -16973,20 +17138,63 @@
   ]
  },
  "novi-sad/trg-marije-trandafil": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
     "name": "Трг Марије Трандафил",
-    "from": null,
+    "from": 2001,
     "to": null,
     "named_after": [
      "Q16086796"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-trg-marije-trandafil"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Трг Светозара Марковића",
+    "from": 1944,
+    "to": 2001,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "sources": [
+     "wp-trg-marije-trandafil"
+    ]
+   },
+   {
+    "name": "Житни трг",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "За време окупације.",
+    "sources": [
+     "wp-trg-marije-trandafil"
+    ]
+   },
+   {
+    "name": "Трг кнегиње Зорке",
+    "from": 1927,
+    "to": 1941,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "sources": [
+     "wp-trg-marije-trandafil"
+    ]
+   },
+   {
+    "name": "Житни трг",
+    "from": null,
+    "to": 1927,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Од формирања трга крајем XVIII века.",
+    "sources": [
+     "wp-trg-marije-trandafil"
+    ]
    },
    {
     "name": "Rét utca",
@@ -17002,7 +17210,7 @@
   ]
  },
  "novi-sad/trg-mladenaca": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
@@ -17013,9 +17221,55 @@
      "Q2983261"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-trg-mladenaca"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Данашње име по матичарском уреду на тргу."
+   },
+   {
+    "name": "Лењинов трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Године нису наведене у извору.",
+    "sources": [
+     "wp-trg-mladenaca"
+    ]
+   },
+   {
+    "name": "Вилсонов трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Године нису наведене у извору.",
+    "sources": [
+     "wp-trg-mladenaca"
+    ]
+   },
+   {
+    "name": "Јелисаветин трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Године нису наведене у извору.",
+    "sources": [
+     "wp-trg-mladenaca"
+    ]
+   },
+   {
+    "name": "Брашнарски трг (Трг брашнарске ваге)",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Док је на тргу била житна пијаца.",
+    "sources": [
+     "wp-trg-mladenaca"
+    ]
    },
    {
     "name": "Lisztmérő tér",
@@ -17104,7 +17358,7 @@
   ]
  },
  "novi-sad/trg-slobode": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
@@ -17115,20 +17369,33 @@
      "Q2979"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-trg-slobode"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Данашње име трг је добио после Другог светског рата."
    },
    {
-    "name": "Ferencz József tér",
+    "name": "Трг ослобођења",
     "from": null,
     "to": null,
     "named_after": [],
+    "status": "potvrdjeno",
+    "note": "После Првог светског рата; тачне године нису наведене.",
     "sources": [
-     "andric-2022"
-    ],
-    "status": "nepotvrdjeno",
-    "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
+     "wp-trg-slobode"
+    ]
+   },
+   {
+    "name": "Трг Фрање Јосифа (Ferencz József tér)",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "За време Аустроугарске.",
+    "sources": [
+     "wp-trg-slobode"
+    ]
    },
    {
     "name": "Országzászló tér",
@@ -17172,20 +17439,87 @@
   ]
  },
  "novi-sad/trifkovicev-trg": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 3,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трифковићев трг",
-    "from": null,
+    "from": 1944,
     "to": null,
     "named_after": [
      "Q6433450"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-trifkovicev-trg"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Деаков трг",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "За време окупације.",
+    "sources": [
+     "wp-trifkovicev-trg"
+    ]
+   },
+   {
+    "name": "Трг Косте Трифковића",
+    "from": null,
+    "to": 1941,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "После Првог светског рата; тачна година није наведена.",
+    "sources": [
+     "wp-trifkovicev-trg"
+    ]
+   },
+   {
+    "name": "Деаков трг",
+    "from": 1900,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Назив дат око 1900. године.",
+    "sources": [
+     "wp-trifkovicev-trg"
+    ]
+   },
+   {
+    "name": "Позоришни трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Док је ту било прво новосадско позориште.",
+    "sources": [
+     "wp-trifkovicev-trg"
+    ]
+   },
+   {
+    "name": "Улица Доброг пастира",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Тако означено и на Сауеровом плану из 1889.",
+    "sources": [
+     "wp-trifkovicev-trg"
+    ]
+   },
+   {
+    "name": "Јарчев трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Најстарије име; порекло није познато.",
+    "sources": [
+     "wp-trifkovicev-trg"
+    ]
    }
   ]
  },
@@ -19037,20 +19371,116 @@
   ]
  },
  "novi-sad/zmaj-jovina": {
-  "batch": 2,
+  "batch": 3,
   "history_status": "partial",
   "periods": [
    {
     "name": "Змај Јовина",
-    "from": null,
+    "from": 1949,
     "to": null,
     "named_after": [
      "Q362089"
     ],
     "sources": [
-     "osm"
+     "osm",
+     "wp-zmaj-jovina"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Улица маршала Тита",
+    "from": null,
+    "to": 1949,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Улица краља Петра I",
+    "from": 1944,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Кратко после ослобођења.",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Mussolini utca (Бенита Мусолинија)",
+    "from": 1941,
+    "to": 1944,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Улица краља Петра I",
+    "from": 1918,
+    "to": 1941,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Kossuth Lajos utca",
+    "from": null,
+    "to": 1918,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Fő utca",
+    "from": 1867,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Мађарски назив после Нагодбе 1867.",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Hauptgasse (Главна улица)",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Немачки назив у XIX веку.",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Магазинска",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Један од ранијих назива, по трговачким магазинима.",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
+   },
+   {
+    "name": "Auf den Platz",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "status": "potvrdjeno",
+    "note": "Простор на плану из 1745.",
+    "sources": [
+     "wp-zmaj-jovina"
+    ]
    },
    {
     "name": "Zmaj Jovánovics utca",
@@ -19062,17 +19492,6 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору."
-   },
-   {
-    "name": "Mussolini utca",
-    "from": null,
-    "to": null,
-    "named_after": [],
-    "sources": [
-     "andric-2022"
-    ],
-    "status": "nepotvrdjeno",
-    "note": "Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене."
    }
   ]
  },
