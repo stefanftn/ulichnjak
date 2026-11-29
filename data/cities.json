@@ -1,3 +1,10 @@
 [
-  { "id": "pancevo", "name": "Панчево" }
+  {
+    "id": "novi-sad",
+    "name": "Нови Сад"
+  },
+  {
+    "id": "pancevo",
+    "name": "Панчево"
+  }
 ]
