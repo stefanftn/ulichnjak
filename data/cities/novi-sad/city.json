@@ -1,12 +1,18 @@
 {
   "id": "novi-sad",
   "name": "Нови Сад",
-  "osm_relation_id": null,
+  "osm_relation_id": 9273976,
   "center": [
     19.8335,
     45.2671
   ],
   "zoom": 13,
   "geometry_format": "pmtiles",
-  "scope_note": "Само градско насеље Нови Сад (без Петроварадина, Сремске Каменице и приградских насеља)"
+  "scope_note": "Само градско насеље Нови Сад (без Петроварадина, Сремске Каменице и приградских насеља)",
+  "osm_relation_candidates": [
+    {
+      "id": 9273976,
+      "admin_level": 9
+    }
+  ]
 }
