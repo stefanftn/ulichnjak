@@ -39,12 +39,12 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | 2 | former names: wp-lista (38), OSM old_name (6), 2017–2019 renamings, staropancevo (`batch2.py`) | done | see git log |
 | 3 | local personalities via sr.wikipedia (`batch3.py`): Браца Петров, Милекер, Ђурковић, Милосављевић, Жестић, Максин, Барајевац, Драгичевићи, Јанкулов, Фогараш, Параушић, Флора, Ранков?; Губец→Илкић 1946–2018 | done | see git log |
 | 4 | still unknown (web search 28 Nov 2026 found nothing usable for Шемић, Сударски, Шипош, Николајевић; next: Pančevac archive, Narodni muzej, Gradska biblioteka): Божидар Вујић, Бора Радић, Борислав Шипош, Витомир Сударски, Ђура Николајевић, Зоран Душковић, Зоран Петровић, Иво Курјачки, Јовица Безуљевић, Коста Милутиновић, Миливоје Ђорђевић, Мита Петровић, Светозар Шемић, Стојан Ристић Нерон, „Мира Маре“, Крањчевићева (песник или виолиниста?) | todo | |
-| 5 | rest of staropancevo.rs (offset 100000), more 19th/20th c. names | todo | |
+| 5 | rest of staropancevo.rs (offset 100000): Код пет шева→Максима Горког, Паунова→Моше Пијаде, Frucht Gasse→6. октобра, Црквена→Браће Јовановића, Старчевачка→Жарка Зрењанина, Велика пијаца/Главни трг→Трг краља Петра I, Новосељански пут→Ослобођења, Parade/Coronini Platz→Трг слободе (`batch5.py`) | done | see git log |
 
 ## Notes for next batches
 
 - Batch 2: wp-lista gives the same old names (Király utca, Floriani Gasse) for both Karađorđeva and Cara Lazara → marked unconfirmed, needs another source.
-- staropancevo.rs: only the first 100k characters were read; the rest (offset 100000) may contain more 19th-century names.
+- staropancevo.rs: fully read (batch 2 + batch 5).
 
 - Batch 1 notes: 2019 list names not found in OSM: „Banatskih vetrenjača“, „Đorđa Vlajića“ (maybe outside the boundary or not yet mapped).
 - Kranjčevićeva: poet Silvije Strahimir Kranjčević or Pančevo violinist Dragomir Krančević? (2019 list, Pančevo-themed batch → probably the violinist; needs a source).

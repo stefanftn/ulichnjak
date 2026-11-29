@@ -1,7 +1,7 @@
 {
  "pancevo/6-oktobra": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "6. октобра",
@@ -13,6 +13,17 @@
     ],
     "status": "potvrdjeno",
     "note": "Датум ослобођења Панчева у Другом светском рату (6. октобар 1944)."
+   },
+   {
+    "name": "Frucht Gasse (Житна пијаца)",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 3. децембра 1861."
    }
   ]
  },
@@ -591,8 +602,8 @@
   ]
  },
  "pancevo/brace-jovanovica": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Браће Јовановића",
@@ -606,6 +617,17 @@
      "wp-lista"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Црквена улица",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 11. новембра 1870."
    }
   ]
  },
@@ -3847,8 +3869,8 @@
   ]
  },
  "pancevo/maksima-gorkog": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Максима Горког",
@@ -3861,6 +3883,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "„Код пет шева“",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 13. априла 1851."
    }
   ]
  },
@@ -4838,8 +4871,8 @@
   ]
  },
  "pancevo/mose-pijade": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Моше Пијаде",
@@ -4852,6 +4885,17 @@
      "osm"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Паунова улица",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 29. јануара 1854."
    }
   ]
  },
@@ -5242,8 +5286,8 @@
   ]
  },
  "pancevo/oslobodjenja": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Ослобођења",
@@ -5255,6 +5299,17 @@
     ],
     "status": "nepotvrdjeno",
     "note": "Посвећена ослобођењу."
+   },
+   {
+    "name": "Новосељански пут",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 18. јуна 1922."
    }
   ]
  },
@@ -7188,8 +7243,8 @@
   ]
  },
  "pancevo/trg-kralja-petra-i": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Трг краља Петра I",
@@ -7203,6 +7258,17 @@
      "wp-lista"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Велика пијаца / Главни трг",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Као Велика пијаца помиње се од 1851. до 1927, као Главни трг 1890."
    }
   ]
  },
@@ -7224,7 +7290,7 @@
   ]
  },
  "pancevo/trg-slobode": {
-  "batch": 2,
+  "batch": 5,
   "history_status": "partial",
   "periods": [
    {
@@ -7323,6 +7389,17 @@
      "wp-lista"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Parade Platz / Coronini Platz",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 18. октобра 1857."
    },
    {
     "name": "Kleiner Platz",
@@ -8006,8 +8083,8 @@
   ]
  },
  "pancevo/zarka-zrenjanina": {
-  "batch": 1,
-  "history_status": "todo",
+  "batch": 5,
+  "history_status": "partial",
   "periods": [
    {
     "name": "Жарка Зрењанина",
@@ -8021,6 +8098,17 @@
      "wp-lista"
     ],
     "status": "potvrdjeno"
+   },
+   {
+    "name": "Старчевачка улица",
+    "from": null,
+    "to": null,
+    "named_after": [],
+    "sources": [
+     "staropancevo"
+    ],
+    "status": "potvrdjeno",
+    "note": "Помиње се 1871, 1872. и 1923."
    }
   ]
  },

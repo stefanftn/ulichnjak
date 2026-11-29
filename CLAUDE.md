@@ -57,7 +57,7 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 
 | Grad | Grana | Ulica | Istraženo | Napredak |
 |------|-------|-------|-----------|----------|
-| Pančevo (samo gradsko naselje) | `main` / `city/pancevo` | 393 | 393 (poreklo današnjeg naziva), 46 sa starim nazivima | `research/pancevo/PROGRESS.md` |
+| Pančevo (samo gradsko naselje) | `main` / `city/pancevo` | 393 | 393 (poreklo današnjeg naziva), 53 sa starim nazivima | `research/pancevo/PROGRESS.md` |
 
 ## Struktura repoa
 
