@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Uličnjak — zašto se ulica tako zove</title>
+  <title>Uličnjak - zašto se ulica tako zove</title>
   <meta name="description" content="Mapa grada: kliknite na ulicu i saznajte po kome se zove i kako se ranije zvala.">
-  <meta name="theme-color" content="#1d3f72">
+  <meta name="theme-color" content="#2c5a69">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="app/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="app/icons/icon-192.png">
@@ -14,24 +14,25 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
-      <span class="brand-plate" data-t="Уличњак">Уличњак</span>
+    <div class="bar">
+      <span class="logo" aria-hidden="true">U</span>
       <span class="brand-city" id="cityName"></span>
       <select id="cityPicker" class="city-picker" aria-label="Grad" hidden></select>
+      <div class="search">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="search" type="search" autocomplete="off" spellcheck="false" data-tp="Пронађи улицу…" placeholder="Пронађи улицу…" aria-label="Pretraga ulica">
+      </div>
     </div>
-    <div class="search">
-      <input id="search" type="search" autocomplete="off" spellcheck="false" data-tp="Пронађи улицу…" placeholder="Пронађи улицу…" aria-label="Pretraga ulica">
-      <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
-    </div>
+    <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
   </header>
 
   <main id="map" aria-label="Mapa"></main>
 
   <div class="legend" id="legend">
-    <div><i class="sw sw-history"></i><span data-t="Позната историја назива">Позната историја назива</span></div>
-    <div><i class="sw sw-current"></i><span data-t="Познато порекло назива">Познато порекло назива</span></div>
-    <div><i class="sw sw-none"></i><span data-t="Још није истражено">Још није истражено</span></div>
-    <div class="legend-stats" id="stats"></div>
+    <span class="chip"><i class="dot sw-history"></i><span data-t="Стари називи">Стари називи</span></span>
+    <span class="chip"><i class="dot sw-current"></i><span data-t="Познато порекло">Познато порекло</span></span>
+    <span class="chip"><i class="dot sw-none"></i><span data-t="Није истражено">Није истражено</span></span>
+    <span class="chip chip-stats" id="stats"></span>
   </div>
 
   <aside id="card" class="card" hidden aria-live="polite">

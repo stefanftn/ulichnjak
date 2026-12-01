@@ -3,7 +3,7 @@
 // Usage: node tests/smoke.mjs <siteDir>
 //
 // For every city it checks that the map loads, streets are rendered, clicking (selecting) a street opens the card,
-// switching Cyrillic/Latin works and nothing is logged to the console as an error.
+// search results stay on top, no Cyrillic or long dashes reach the screen and nothing is logged to the console as an error.
 // The external basemap is replaced by an empty style so the test does not depend on third-party servers.
 // Env: CHROME_PATH to use an installed Chrome instead of Playwright's Chromium.
 import http from 'node:http';
@@ -82,7 +82,18 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       const CYRILLIC = /[Ѐ-ӿ]/;
       const visible = await page.evaluate(() => document.body.innerText);
       if (CYRILLIC.test(visible)) fail(`${label}: Cyrillic text in the UI near "${visible.match(/\S*[Ѐ-ӿ]\S*/)[0]}"`);
+      if (/[\u2013\u2014]/.test(visible)) fail(`${label}: long dash in the UI near "${visible.match(/.{0,20}[\u2013\u2014].{0,20}/)[0]}"`);
       const plate2 = plate;
+
+      // Search results must be drawn above the open card
+      await page.fill('#search', plate2.slice(0, 4));
+      await page.waitForSelector('#searchResults li[data-id]', { timeout: 5000 });
+      const onTop = await page.evaluate(() => {
+        const r = document.querySelector('#searchResults li[data-id]').getBoundingClientRect();
+        return !!document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.closest('#searchResults');
+      });
+      if (!onTop) fail(`${label}: search results are covered by another element`);
+      await page.fill('#search', '');
 
       // Search finds the selected street
       await page.click('#card .card-close');

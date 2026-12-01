@@ -17,9 +17,9 @@ CITY = ROOT / 'data/cities/pancevo'
 BATCH = 1
 
 SOURCES = {
-    'osm': {'title': 'OpenStreetMap — ознака name:etymology:wikidata', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
-    'osm-naziv': {'title': 'OpenStreetMap — назив улице', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
-    'wikidata': {'title': 'Wikidata — поклапање назива улице са особом/појмом (проверено ручно)', 'url': 'https://www.wikidata.org', 'type': 'wikidata'},
+    'osm': {'title': 'OpenStreetMap - ознака name:etymology:wikidata', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
+    'osm-naziv': {'title': 'OpenStreetMap - назив улице', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
+    'wikidata': {'title': 'Wikidata - поклапање назива улице са особом/појмом (проверено ручно)', 'url': 'https://www.wikidata.org', 'type': 'wikidata'},
     'wp-lista': {'title': 'Списак улица у Панчеву', 'author': 'Википедија (CC BY-SA 4.0)', 'year': 2026,
                  'url': 'https://sr.wikipedia.org/w/index.php?title=%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D1%83_%D0%9F%D0%B0%D0%BD%D1%87%D0%B5%D0%B2%D1%83&oldid=31603342',
                  'type': 'wikipedia', 'revision': 31603342},
@@ -101,8 +101,8 @@ person('Лазаревих кћери', None, 'Кћери кнеза Лазар�
 person('Крањчевићева', None, 'Није сигурно да ли је названа по песнику Силвију Страхимиру Крањчевићу или по панчевачком виолинисти Драгомиру Крањчевићу (који има и посебну улицу).')
 person('Стевана Милосављевића', None, 'На Wikidata постоје лекар и сликар овог имена; није утврђено по коме је улица названа.')
 person('Зорана Петровића', None, 'Назив по особи Зоран Петровић; има више особа тог имена, није утврђено о коме је реч.')
-person('Николе Ђурковића', None, 'Вероватно по композитору Николи Ђурковићу (1812–1876); треба потврдити.')
-person('Др Васе Богданова', None, 'Васа Богданов (1902–1967), историчар.')
+person('Николе Ђурковића', None, 'Вероватно по композитору Николи Ђурковићу (1812-1876); треба потврдити.')
+person('Др Васе Богданова', None, 'Васа Богданов (1902-1967), историчар.')
 
 for n, who in {
     'Божидара Вујића': 'Божидар Вујић', 'Боре Радића': 'Бора Радић', 'Борислава Петрова Браце': 'Борислав Петров Браца',

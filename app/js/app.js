@@ -2,7 +2,7 @@ import { toLatin } from './translit.js';
 
 /* global maplibregl, pmtiles */
 const BASEMAP = 'https://tiles.openfreemap.org/styles/positron';
-const COLORS = { history: '#1d5fbf', current: '#d08a12', none: '#a3a9b1', selected: '#e4472b' };
+const COLORS = { history: '#2f86a6', current: '#f0a030', none: '#b3bcc2', selected: '#e4472b' };
 const MOBILE_MAX = 700;
 
 const state = {
@@ -24,7 +24,8 @@ const state = {
 function loadPref(k, fb) { try { return localStorage.getItem('ulichnjak:' + k) || fb; } catch { return fb; } }
 function savePref(k, v) { try { localStorage.setItem('ulichnjak:' + k, v); } catch { /* storage unavailable */ } }
 // UI strings and data are stored in Cyrillic and always shown in Latin script
-const t = (s) => (s == null ? '' : toLatin(String(s)));
+// Long dashes are never shown: they are replaced by a plain hyphen
+const t = (s) => (s == null ? '' : toLatin(String(s)).replace(/[\u2013\u2014]/g, '-'));
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const T = (s) => esc(t(s));
 const norm = (s) => toLatin(s || '').toLowerCase().replace(/đ/g, 'dj').normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -45,7 +46,7 @@ function kindOf(props) {
 }
 function years(p) {
   if (p.from == null && p.to == null) return 'период непознат';
-  return `${p.from ?? '?'} – ${p.to ?? 'данас'}`;
+  return `${p.from ?? '?'} - ${p.to ?? 'данас'}`;
 }
 
 // ---------- URL state: #city=<id>&street=<street_id> ----------
@@ -136,7 +137,7 @@ function addCityLayers() {
   if (state.boundary) {
     map.addSource('boundary', { type: 'geojson', data: state.boundary });
     map.addLayer({ id: 'boundary', type: 'line', source: 'boundary',
-      paint: { 'line-color': '#1d3f72', 'line-opacity': 0.35, 'line-width': 1.5, 'line-dasharray': [3, 2] } }, firstSymbol);
+      paint: { 'line-color': '#2c5a69', 'line-opacity': 0.4, 'line-width': 1.5, 'line-dasharray': [3, 2] } }, firstSymbol);
   }
   if (!state.index.streets.length) return; // streets not fetched yet
   const base = new URL(`data/cities/${state.city.id}/`, location.href).href;
@@ -205,7 +206,7 @@ function selectStreet(id, { fly = true } = {}) {
   if (fly) {
     const mobile = window.innerWidth <= MOBILE_MAX;
     map.fitBounds([[s.bbox[0], s.bbox[1]], [s.bbox[2], s.bbox[3]]], {
-      padding: mobile ? { top: 40, bottom: window.innerHeight * 0.55, left: 30, right: 30 } : { top: 60, bottom: 60, left: 60, right: 440 },
+      padding: mobile ? { top: 40, bottom: window.innerHeight * 0.55, left: 30, right: 30 } : { top: 60, bottom: 60, left: 440, right: 60 },
       maxZoom: 17, duration: 700,
     });
   }
@@ -245,21 +246,22 @@ async function renderCard() {
     ? `<span class="badge ok">${T('потврђено')}</span>`
     : `<span class="badge unsure">${T('непотврђено')}</span>`;
 
-  let html = `<div class="street-plate">${T(current?.name || s.name)}</div>
-    <p class="street-kind">${T(kindOf(props))} · ${T(state.city.name)}</p>`;
+  const hint = { history: 'Познати су и стари називи', current: 'Познато порекло назива', none: 'Још није истражено' }[streetStatus(id)];
+  let html = `<div class="card-hero"><div class="street-plate">${T(current?.name || s.name)}</div>
+    <div class="hero-meta"><span>${T(kindOf(props))}</span><span>${T(state.city.name)}</span><span>${T(hint)}</span></div></div>`;
 
   if (!entry) {
-    html += `<h3>${T('Порекло назива')}</h3><div class="empty-state">${T('За ову улицу још немамо истражене податке.')}`;
+    html += `<section class="section"><h3>${T('Порекло назива')}</h3><div class="empty-state">${T('За ову улицу још немамо истражене податке.')}`;
     const q = props.etym?.split(';')[0];
     if (q && state.wd[q]) {
-      html += `<div class="osm-hint">${T('Према OpenStreetMap-у, назив је по:')} <b>${T(state.wd[q].label_sr || state.wd[q].label_en)}</b>${state.wd[q].description_sr ? ' — ' + T(state.wd[q].description_sr) : ''} <span class="badge unsure">${T('непотврђено')}</span></div>`;
+      html += `<div class="osm-hint">${T('Према OpenStreetMap-у, назив је по:')} <b>${T(state.wd[q].label_sr || state.wd[q].label_en)}</b>${state.wd[q].description_sr ? ' - ' + T(state.wd[q].description_sr) : ''} <span class="badge unsure">${T('непотврђено')}</span></div>`;
     }
     if (s.old?.length) html += `<div class="osm-hint">${T('Ранији назив према OpenStreetMap-у:')} ${T(s.old.join(', '))}</div>`;
-    html += `</div>`;
+    html += `</div></section>`;
     body.innerHTML = html;
   } else {
-    html += `<h3>${T('По коме носи назив')} ${badge(current)}</h3><div id="namesakes"></div>`;
-    html += `<h3>${T('Историја назива')}</h3><ol class="timeline">`;
+    html += `<section class="section"><h3>${T('По коме носи назив')} ${badge(current)}</h3><div id="namesakes"></div></section>`;
+    html += `<section class="section"><h3>${T('Историја назива')}</h3><ol class="timeline">`;
     periods.forEach((per, i) => {
       html += `<li class="${per.to == null ? 'now' : ''}">
         <div class="tl-years">${T(years(per))}</div>
@@ -269,14 +271,14 @@ async function renderCard() {
         <div class="src-refs">${refs(per.sources)}</div>
       </li>`;
     });
-    html += `</ol>`;
+    html += `</ol></section>`;
     if (srcOrder.length) {
-      html += `<h3>${T('Извори')}</h3><ol class="sources">` + srcOrder.map((src, i) => {
+      html += `<section class="section"><h3>${T('Извори')}</h3><ol class="sources">` + srcOrder.map((src, i) => {
         const x = state.sources[src] || { title: src };
         const meta = [x.author, x.year].filter(Boolean).join(', ');
         const title = x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${T(x.title)}</a>` : T(x.title);
-        return `<li id="src-${i + 1}">${title}${meta ? ' — ' + T(meta) : ''}</li>`;
-      }).join('') + `</ol>`;
+        return `<li id="src-${i + 1}">${title}${meta ? ', ' + T(meta) : ''}</li>`;
+      }).join('') + `</ol></section>`;
     }
     body.innerHTML = html;
 
@@ -296,7 +298,7 @@ async function renderCard() {
       if (!list.length) continue;
       const ps = await Promise.all(list.map(getPerson));
       if (state.selected !== id) return;
-      el.innerHTML = T('По: ') + ps.map((x) => `<b>${T(x.name)}</b>${x.born || x.died ? ` (${x.born ?? '?'}–${x.died ?? ''})` : ''}`).join(', ');
+      el.innerHTML = T('По: ') + ps.map((x) => `<b>${T(x.name)}</b>${x.born || x.died ? ` (${x.born ?? '?'}-${x.died ?? ''})` : ''}`).join(', ');
     }
   }
   card.hidden = false;
@@ -306,13 +308,13 @@ async function renderCard() {
 
 function namesakeHtml(p) {
   const img = p.image?.commons_file
-    ? `<img loading="lazy" alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.image.commons_file)}?width=160">` : '';
-  const yrs = p.born || p.died ? `${p.born ?? '?'} – ${p.died ?? ''}` : '';
+    ? `<img loading="lazy" alt="" onerror="this.remove()" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.image.commons_file)}?width=160">` : '';
+  const yrs = p.born || p.died ? `${p.born ?? '?'} - ${p.died ?? ''}` : '';
   return `<div class="namesake">${img}<div>
     <div class="namesake-name">${T(p.name)}</div>
     ${yrs ? `<div class="namesake-years">${esc(yrs)}</div>` : ''}
     ${p.short_bio ? `<p class="namesake-bio">${T(p.short_bio)}</p>` : ''}
-    ${p.wikipedia_sr ? `<a href="${esc(p.wikipedia_sr)}" target="_blank" rel="noopener">${T('Википедија')} →</a>` : ''}
+    ${p.wikipedia_sr ? `<a class="btn-link" href="${esc(p.wikipedia_sr)}" target="_blank" rel="noopener">${T('Прочитај на Википедији')}</a>` : ''}
   </div></div>`;
 }
 
@@ -409,7 +411,7 @@ function applyScript() {
   translitTree(document.getElementById('about'));
   if (state.city) {
     document.getElementById('cityName').textContent = t(state.city.name);
-    document.title = `${t('Уличњак')} — ${t(state.city.name)}`;
+    document.title = `${t('Уличњак')} - ${t(state.city.name)}`;
   }
   renderCityPicker();
   if (map.isStyleLoaded() && baseLabelLayers.length) applyBaseLabels();
