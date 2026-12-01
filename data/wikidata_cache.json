@@ -759,6 +759,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B0%D1%98%D0%B5%D0%B2%D0%BE",
     "fetched": "2026-12-01"
   },
+  "Q111993": {
+    "label_sr": "Флоримунд Мерси",
+    "label_en": "Count Claude Florimond de Mercy",
+    "description_sr": null,
+    "description_en": "Austrian Imperial field marshal (1666-1734)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1666,
+    "died": 1734,
+    "gender": "m",
+    "image": "Claude Florimond de Mercy.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D0%BB%D0%BE%D1%80%D0%B8%D0%BC%D1%83%D0%BD%D0%B4_%D0%9C%D0%B5%D1%80%D1%81%D0%B8",
+    "fetched": "2026-12-01"
+  },
   "Q11218575": {
     "label_sr": "Васо Мискин Црни",
     "label_en": "Vaso Miskin Crni",
@@ -787,6 +802,21 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%93%D0%B0%D1%80%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8",
+    "fetched": "2026-12-01"
+  },
+  "Q112400": {
+    "label_sr": null,
+    "label_en": "Johann Baptist Coronini-Cronberg",
+    "description_sr": null,
+    "description_en": "Croatian noble (1794-1880)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1794,
+    "died": 1880,
+    "gender": "m",
+    "image": "Johann Coronini-Cronberg Litho.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-01"
   },
   "Q112443": {
@@ -5338,6 +5368,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B8%D0%BD%D0%B0",
     "fetched": "2026-12-01"
   },
+  "Q188634": {
+    "label_sr": "Матија Корвин",
+    "label_en": "Matthias Corvinus",
+    "description_sr": "угарски краљ и реформатор",
+    "description_en": "King of Hungary and Bohemia, Duke of Austria (1443–1490)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1443,
+    "died": 1490,
+    "gender": "m",
+    "image": "Mátyás Király arcmása.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%9A%D0%BE%D1%80%D0%B2%D0%B8%D0%BD",
+    "fetched": "2026-12-01"
+  },
   "Q189164": {
     "label_sr": "Фјодор Шаљапин",
     "label_en": "Feodor Chaliapin",
@@ -6383,6 +6428,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD",
     "fetched": "2026-12-01"
   },
+  "Q231871": {
+    "label_sr": "Жизела од Аустрије",
+    "label_en": "Archduchess Gisela of Austria",
+    "description_sr": null,
+    "description_en": "Austrian Imperial and Royal",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1856,
+    "died": 1932,
+    "gender": "z",
+    "image": "Rudolf Krziwanek - Gisela, Ezherzogin von Österreich - 02 (2).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%96%D0%B8%D0%B7%D0%B5%D0%BB%D0%B0_%D0%BE%D0%B4_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%98%D0%B5",
+    "fetched": "2026-12-01"
+  },
   "Q2338801": {
     "label_sr": "Мачва",
     "label_en": "Mačva",
@@ -6411,6 +6471,21 @@
     "gender": "z",
     "image": "Maria Valeria austria 1890.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8%D1%98%D0%B0_%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%BE%D0%B4_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%98%D0%B5",
+    "fetched": "2026-12-01"
+  },
+  "Q2346983": {
+    "label_sr": "Кумановска битка",
+    "label_en": "Battle of Kumanovo",
+    "description_sr": "Битка из Првог балканског рата",
+    "description_en": "1912 first Balkan War battle",
+    "instance_of": [
+      "Q178561"
+    ],
+    "born": null,
+    "died": null,
+    "gender": null,
+    "image": "Kumanovo1912 marcossouza.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D1%83%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0",
     "fetched": "2026-12-01"
   },
   "Q23522": {
@@ -7329,6 +7404,21 @@
     "gender": "m",
     "image": "Stefan Nemanja.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_%D0%9D%D0%B5%D0%BC%D0%B0%D1%9A%D0%B0",
+    "fetched": "2026-12-01"
+  },
+  "Q298845": {
+    "label_sr": "Свети Флоријан",
+    "label_en": "Saint Florian",
+    "description_sr": null,
+    "description_en": "Austrian Catholic martyr and saint",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 250,
+    "died": 304,
+    "gender": "m",
+    "image": "Saint Florian.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A4%D0%BB%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D0%BD",
     "fetched": "2026-12-01"
   },
   "Q2992525": {
