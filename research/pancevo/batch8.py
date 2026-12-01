@@ -94,3 +94,30 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# Batch 9: former-name namesakes linked from wikidata_search.json ('СТАРИ: ...' queries), checked by hand
+LINKS = {
+    'Mercy Gasse': 'Q111993', 'Мерцијева': 'Q111993', 'Merczy utcza / Mercy Gasse / Мерцијева улица': 'Q111993',
+    'Корвинска': 'Q188634', 'Гизелина': 'Q231871', 'Gizela utcza / Gizella Gasse / Гизелина улица': 'Q231871',
+    'Parade Platz / Coronini Platz': 'Q112400', 'Спољна Петефијева': 'Q81219', 'Кумановска': 'Q2346983',
+    'Floriani Gasse': 'Q298845',
+}
+
+
+def link():
+    d = json.loads(F.read_text())
+    n = 0
+    for e in d.values():
+        for p in e['periods'][1:]:
+            q = LINKS.get(p['name'])
+            if q and q not in p['named_after']:
+                p['named_after'].append(q)
+                e['batch'] = 9
+                n += 1
+    F.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+    print(f'{n} former names linked to their namesake')
+
+
+if __name__ == '__main__' and 'link' in __import__('sys').argv:
+    link()

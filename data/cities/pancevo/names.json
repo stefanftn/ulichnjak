@@ -713,7 +713,7 @@
   ]
  },
  "pancevo/bratstva-jedinstva": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -733,7 +733,9 @@
     "name": "Спољна Петефијева",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q81219"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -779,7 +781,7 @@
   ]
  },
  "pancevo/cara-dusana": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -811,7 +813,9 @@
     "name": "Mercy Gasse",
     "from": 1941,
     "to": 1944,
-    "named_after": [],
+    "named_after": [
+     "Q111993"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -834,7 +838,9 @@
     "name": "Мерцијева",
     "from": 1918,
     "to": 1921,
-    "named_after": [],
+    "named_after": [
+     "Q111993"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -845,7 +851,9 @@
     "name": "Merczy utcza / Mercy Gasse / Мерцијева улица",
     "from": 1891,
     "to": 1918,
-    "named_after": [],
+    "named_after": [
+     "Q111993"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -866,7 +874,7 @@
   ]
  },
  "pancevo/cara-lazara": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -931,7 +939,9 @@
     "name": "Floriani Gasse",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q298845"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -1534,7 +1544,7 @@
   ]
  },
  "pancevo/dr-svetislava-kasapinovica": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -1554,7 +1564,9 @@
     "name": "Корвинска",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q188634"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -2926,7 +2938,7 @@
   ]
  },
  "pancevo/karadjordjeva": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -2957,7 +2969,9 @@
     "name": "Floriani Gasse",
     "from": 1855,
     "to": 1891,
-    "named_after": [],
+    "named_after": [
+     "Q298845"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -4729,7 +4743,7 @@
   ]
  },
  "pancevo/mite-topalovica": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -4749,7 +4763,9 @@
     "name": "Кумановска",
     "from": 1944,
     "to": 1946,
-    "named_after": [],
+    "named_after": [
+     "Q2346983"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -4770,7 +4786,9 @@
     "name": "Кумановска",
     "from": 1921,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q2346983"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -6542,7 +6560,7 @@
   ]
  },
  "pancevo/sokace": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -6596,7 +6614,9 @@
     "name": "Гизелина",
     "from": 1918,
     "to": 1921,
-    "named_after": [],
+    "named_after": [
+     "Q231871"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -6607,7 +6627,9 @@
     "name": "Gizela utcza / Gizella Gasse / Гизелина улица",
     "from": 1891,
     "to": 1918,
-    "named_after": [],
+    "named_after": [
+     "Q231871"
+    ],
     "sources": [
      "wp-lista"
     ],
@@ -7387,7 +7409,7 @@
   ]
  },
  "pancevo/trg-slobode": {
-  "batch": 8,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -7491,7 +7513,9 @@
     "name": "Parade Platz / Coronini Platz",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q112400"
+    ],
     "sources": [
      "staropancevo"
     ],

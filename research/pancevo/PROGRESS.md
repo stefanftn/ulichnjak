@@ -42,7 +42,8 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | 6 | official 2019 decision, Sl. list grada Pančeva 34/2019 (https://www.pancevo.rs/?wpfb_dl=3597, adopted 25 Nov 2019): official source added to 87 streets; Штросмајерова→Милоша Црњанског confirmed; Бановић Страхиње, Добрих суседа, Зеленог рузмарина, Секеља из Буковине are new streets in the decision (OSM old_name probably unofficial). The decision has NO explanations of the names (`batch6.py`) | done | see git log |
 | 7 | next ideas: Karađorđeva vs Cara Lazara conflict (web search 29 Nov 2026: nothing found — needs Rankov 1982 or the 1941 German street list); Pančevac archive / Narodni muzej publications for the remaining locals | todo | |
 | 8 | short explanations of 62 former names (translations of German/Hungarian names, descriptive and temporary names, likely namesakes), `batch8.py`; person queries `СТАРИ: …` added to queries.tsv for linking (Mercy, Korvin, Gisela, Coronini, Petőfi…) | done | see git log |
-| 9 | link the former-name namesakes from `wikidata_search.json` (`СТАРИ:` keys); unexplained: Громонова, Симе Чабраје, Мите Богојевског, Georg Daxner Gasse, Anton Hauber Gasse, Almasi utca | todo | |
+| 9 | 12 former names linked to namesakes (Мерси, Матија Корвин, Гизела, Коронини, Петефи, Кумановска битка, Св. Флоријан), `batch8.py link` | done | see git log |
+| 10 | still unexplained former names: Громонова, Симе Чабраје, Мите Богојевског, Georg Daxner Gasse, Anton Hauber Gasse, Almasi utca | todo | |
 | 5 | rest of staropancevo.rs (offset 100000): Код пет шева→Максима Горког, Паунова→Моше Пијаде, Frucht Gasse→6. октобра, Црквена→Браће Јовановића, Старчевачка→Жарка Зрењанина, Велика пијаца/Главни трг→Трг краља Петра I, Новосељански пут→Ослобођења, Parade/Coronini Platz→Трг слободе (`batch5.py`) | done | see git log |
 
 ## Notes for next batches
