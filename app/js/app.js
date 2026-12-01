@@ -88,6 +88,8 @@ async function getPerson(id) {
     p = { born: w.born, died: w.died, wikipedia_sr: w.wikipedia_sr, image: w.image ? { commons_file: w.image } : null, ...p };
   }
   if (!p) p = { id, name: id, unknown: true };
+  if (!state.extractIndex) state.extractIndex = new Set(await getJson('data/extracts/index.json', []));
+  if (state.extractIndex.has(id)) p = { ...p, extract: await getJson(`data/extracts/${encodeURIComponent(id)}.json`, null) };
   state.people.set(id, p);
   return p;
 }
@@ -235,17 +237,6 @@ async function renderCard() {
   const card = document.getElementById('card');
   const body = document.getElementById('cardBody');
 
-  // Sources get numbers in order of first appearance
-  const srcOrder = [];
-  for (const per of periods) for (const src of per.sources || []) if (!srcOrder.includes(src)) srcOrder.push(src);
-  const refs = (list) => (list || []).map((src) => {
-    const n = srcOrder.indexOf(src) + 1;
-    return `<a href="#" data-src="${n}" title="${esc(t(state.sources[src]?.title || src))}">[${n}]</a>`;
-  }).join('');
-  const badge = (per) => per.status === 'potvrdjeno'
-    ? `<span class="badge ok">${T('потврђено')}</span>`
-    : `<span class="badge unsure">${T('непотврђено')}</span>`;
-
   const hint = { history: 'Познати су и стари називи', current: 'Познато порекло назива', none: 'Још није истражено' }[streetStatus(id)];
   let html = `<div class="card-hero"><div class="street-plate">${T(current?.name || s.name)}</div>
     <div class="hero-meta"><span>${T(kindOf(props))}</span><span>${T(state.city.name)}</span><span>${T(hint)}</span></div></div>`;
@@ -254,32 +245,36 @@ async function renderCard() {
     html += `<section class="section"><h3>${T('Порекло назива')}</h3><div class="empty-state">${T('За ову улицу још немамо истражене податке.')}`;
     const q = props.etym?.split(';')[0];
     if (q && state.wd[q]) {
-      html += `<div class="osm-hint">${T('Према OpenStreetMap-у, назив је по:')} <b>${T(state.wd[q].label_sr || state.wd[q].label_en)}</b>${state.wd[q].description_sr ? ' - ' + T(state.wd[q].description_sr) : ''} <span class="badge unsure">${T('непотврђено')}</span></div>`;
+      html += `<div class="osm-hint">${T('Према OpenStreetMap-у, назив је по:')} <b>${T(state.wd[q].label_sr || state.wd[q].label_en)}</b>${state.wd[q].description_sr ? ', ' + T(state.wd[q].description_sr) : ''}</div>`;
     }
     if (s.old?.length) html += `<div class="osm-hint">${T('Ранији назив према OpenStreetMap-у:')} ${T(s.old.join(', '))}</div>`;
     html += `</div></section>`;
     body.innerHTML = html;
   } else {
-    html += `<section class="section"><h3>${T('По коме носи назив')} ${badge(current)}</h3><div id="namesakes"></div></section>`;
-    html += `<section class="section"><h3>${T('Историја назива')}</h3><ol class="timeline">`;
-    periods.forEach((per, i) => {
-      html += `<li class="${per.to == null ? 'now' : ''}">
-        <div class="tl-years">${T(years(per))}</div>
-        <div class="tl-name">${T(per.name)} ${i > 0 ? badge(per) : ''}</div>
-        <div class="tl-after" data-after="${i > 0 ? esc((per.named_after || []).join(',')) : ''}"></div>
-        ${per.note ? `<div class="tl-note">${T(per.note)}</div>` : ''}
-        <div class="src-refs">${refs(per.sources)}</div>
-      </li>`;
-    });
-    html += `</ol></section>`;
-    if (srcOrder.length) {
-      html += `<section class="section"><h3>${T('Извори')}</h3><ol class="sources">` + srcOrder.map((src, i) => {
+    html += `<section class="section"><h3>${T('По коме носи назив')}</h3><div id="namesakes"></div></section>`;
+    if (periods.length > 1) {
+      html += `<section class="section"><h3>${T('Ранији називи')}</h3><ol class="timeline">`;
+      periods.slice(1).forEach((per) => {
+        html += `<li>
+          <div class="tl-years">${T(years(per))}</div>
+          <div class="tl-name">${T(per.name)}</div>
+          <div class="tl-after" data-after="${esc((per.named_after || []).join(','))}"></div>
+          ${per.note ? `<div class="tl-note">${T(per.note)}</div>` : ''}
+        </li>`;
+      });
+      html += `</ol></section>`;
+    }
+    // Sources and reliability are kept out of the way, in a collapsed section
+    const srcOrder = [];
+    for (const per of periods) for (const src of per.sources || []) if (!srcOrder.includes(src)) srcOrder.push(src);
+    html += `<details class="section details"><summary>${T('Извори и поузданост')}</summary>
+      <ul class="reliability">${periods.map((per) => `<li><span>${T(per.name)}</span><span class="${per.status === 'potvrdjeno' ? 'ok' : 'unsure'}">${T(per.status === 'potvrdjeno' ? 'потврђено' : 'непотврђено')}</span></li>`).join('')}</ul>
+      <ol class="sources">${srcOrder.map((src) => {
         const x = state.sources[src] || { title: src };
         const meta = [x.author, x.year].filter(Boolean).join(', ');
         const title = x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${T(x.title)}</a>` : T(x.title);
-        return `<li id="src-${i + 1}">${title}${meta ? ', ' + T(meta) : ''}</li>`;
-      }).join('') + `</ol></section>`;
-    }
+        return `<li>${title}${meta ? ', ' + T(meta) : ''}</li>`;
+      }).join('')}</ol></details>`;
     body.innerHTML = html;
 
     // People behind the current name
@@ -290,15 +285,15 @@ async function renderCard() {
     } else {
       const persons = await Promise.all(ids.map(getPerson));
       if (state.selected !== id) return;
-      box.innerHTML = persons.map(namesakeHtml).join('');
+      box.innerHTML = persons.map((p) => namesakeHtml(p, true)).join('');
     }
-    // People behind former names
+    // People behind former names: short line, full paragraph on demand
     for (const el of body.querySelectorAll('.tl-after')) {
       const list = el.dataset.after ? el.dataset.after.split(',') : [];
       if (!list.length) continue;
       const ps = await Promise.all(list.map(getPerson));
       if (state.selected !== id) return;
-      el.innerHTML = T('По: ') + ps.map((x) => `<b>${T(x.name)}</b>${x.born || x.died ? ` (${x.born ?? '?'}-${x.died ?? ''})` : ''}`).join(', ');
+      el.innerHTML = ps.map((p) => namesakeHtml(p, false)).join('');
     }
   }
   card.hidden = false;
@@ -306,24 +301,36 @@ async function renderCard() {
   document.body.classList.add('card-open');
 }
 
-function namesakeHtml(p) {
-  const img = p.image?.commons_file
-    ? `<img loading="lazy" alt="" onerror="this.remove()" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.image.commons_file)}?width=160">` : '';
-  const yrs = p.born || p.died ? `${p.born ?? '?'} - ${p.died ?? ''}` : '';
-  return `<div class="namesake">${img}<div>
-    <div class="namesake-name">${T(p.name)}</div>
-    ${yrs ? `<div class="namesake-years">${esc(yrs)}</div>` : ''}
-    ${p.short_bio ? `<p class="namesake-bio">${T(p.short_bio)}</p>` : ''}
-    ${p.wikipedia_sr ? `<a class="btn-link" href="${esc(p.wikipedia_sr)}" target="_blank" rel="noopener">${T('Прочитај на Википедији')}</a>` : ''}
-  </div></div>`;
+const lifeYears = (p) => (p.born || p.died ? `${p.born ?? '?'} - ${p.died ?? ''}` : '');
+function wikiNote(x) {
+  const url = `https://sr.wikipedia.org/w/index.php?title=${encodeURIComponent(x.title.replace(/ /g, '_'))}${x.revision ? '&oldid=' + x.revision : ''}`;
+  return `<div class="wiki-note">${T('Текст')}: <a href="${esc(url)}" target="_blank" rel="noopener">${T('Википедија')}</a>, CC BY-SA 4.0</div>`;
+}
+const paragraphs = (text) => text.split('\n').map((p) => `<p>${T(p)}</p>`).join('');
+
+// full: the person behind today's name (photo + paragraph); otherwise a compact block for a former name
+function namesakeHtml(p, full) {
+  const yrs = lifeYears(p);
+  const short = p.short_bio ? `<p class="namesake-bio">${T(p.short_bio)}</p>` : '';
+  const ex = p.extract;
+  if (full) {
+    const img = p.image?.commons_file
+      ? `<img loading="lazy" alt="" onerror="this.remove()" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.image.commons_file)}?width=200">` : '';
+    return `<div class="namesake"><div class="namesake-head">${img}<div>
+        <div class="namesake-name">${T(p.name)}</div>
+        ${yrs ? `<div class="namesake-years">${esc(yrs)}</div>` : ''}
+      </div></div>
+      ${ex ? `<div class="namesake-text">${paragraphs(ex.text)}</div>${wikiNote(ex)}` : short}
+      ${p.wikipedia_sr ? `<a class="btn-link" href="${esc(p.wikipedia_sr)}" target="_blank" rel="noopener">${T('Цео чланак на Википедији')}</a>` : ''}
+    </div>`;
+  }
+  return `<div class="mini-person">
+    <div><b>${T(p.name)}</b>${yrs ? ` <span class="mini-years">${esc(yrs)}</span>` : ''}</div>
+    ${short || (ex ? `<p class="namesake-bio">${T(ex.text.split('\n')[0].split(/(?<=\.)\s/)[0])}</p>` : '')}
+    ${ex ? `<details class="more"><summary>${T('Више')}</summary><div class="namesake-text">${paragraphs(ex.text)}</div>${wikiNote(ex)}</details>` : ''}
+  </div>`;
 }
 
-document.getElementById('cardBody').addEventListener('click', (e) => {
-  const a = e.target.closest('a[data-src]');
-  if (!a) return;
-  e.preventDefault();
-  document.getElementById('src-' + a.dataset.src)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-});
 
 // ---------- search ----------
 function buildSearchIndex() {

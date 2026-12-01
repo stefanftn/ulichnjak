@@ -74,6 +74,7 @@ scripts/add-city.mjs                      novi grad (kostur fajlova)
 scripts/wikidata-search.mjs               pretraga Wikidata za research/<grad>/queries.tsv (radi u Actions)
 scripts/wikipedia-category.mjs            preuzima tekstove članaka iz kategorije sr.wikipedia (research/<grad>/wikipedia_category.txt → research/<grad>/wikipedia/)
 scripts/wikipedia-search.mjs              pretraga celog teksta sr.wikipedia (research/<grad>/wikipedia_queries.tsv → wikipedia_search.json)
+scripts/wikipedia-extracts.mjs            uvodni pasus sa sr.wikipedia za svaku osobu/pojam (→ data/extracts/, poziva ga fetch-city)
 tests/smoke.mjs                           test u pravom browseru (Playwright)
 research/<grad>/PROGRESS.md               dokle se stiglo sa istraživanjem
 .github/workflows/                        ci.yml, deploy.yml, fetch-city.yml
@@ -87,6 +88,7 @@ data/
   people/<id>.json            osobe i pojmovi, ZAJEDNIČKI za sve gradove
   categories.json             zatvoren spisak kategorija (ne izmišljaj nove bez potrebe)
   wikidata_cache.json         GENERISANO — Wikidata podaci za sve pomenute Q-ID-jeve
+  extracts/<id>.json          GENERISANO — uvodni pasus članka sa sr.wikipedia (CC BY-SA, prikazuje se uz navod izvora)
   cities/<grad>/
     city.json                 podešavanja grada
     streets.geojson           GENERISANO iz OSM-a — ne menjaj ručno
@@ -154,6 +156,8 @@ Primer ispod je izmišljen i služi samo da pokaže format.
 ```
 `type`: `osoba`, `mesto`, `dogadjaj`, `pojam`. `gender` samo za osobe (`m`/`z`).
 Ako za Q-ID ne postoji fajl, aplikacija koristi `wikidata_cache.json` (naziv, opis, godine, slika).
+Duži tekst o osobi (pasus) aplikacija uzima iz `data/extracts/<id>.json` i uvek ga prikazuje sa navodom „Tekst: Vikipedija, CC BY-SA 4.0“ i linkom na reviziju.
+`short_bio` (svojim rečima) služi kao kratak opis kod starih naziva i kad pasusa nema.
 
 ### `sources.json`
 ```json
@@ -206,6 +210,12 @@ Redosled batch-eva za grad:
 - Ista osoba se upisuje jednom u `people/`. Pre dodavanja proveri da li već postoji.
 - Nazivi se pišu onako kako su zvanično glasili u tom periodu, na ćirilici (strani nazivi iz prošlosti, npr. `Herrengasse`, ostaju u originalu).
 - Lokalno okruženje u kom Claude radi obično **nema pristup** OSM-u, Wikidata-i ni sajtu. Za Wikidata/Wikipedia API može da posluži browser (fetch iz stranice na wikidata.org), a OSM radi GitHub Actions.
+
+## Izgled kartice (dogovor sa Stefanom)
+
+- Kartica je "čista": nema oznaka potvrđeno/nepotvrđeno ni brojeva izvora uz svaki naziv. Status i izvori su u podacima i prikazuju se samo u sklopljenom delu „Izvori i pouzdanost“ na dnu (kasnije i kao filter).
+- Osoba po kojoj se ulica danas zove: slika, godine i pasus teksta. Stari nazivi: ko je osoba (kratko, sa „Više“) ili šta naziv znači (`note`).
+- Nigde se ne koristi duga crta (— ili –), samo obična `-`; test to proverava.
 
 ## Provera (pre nego što se grana proglasi spremnom)
 

@@ -34,6 +34,10 @@ for (const item of ['index.html', 'manifest.webmanifest', 'app', 'data']) {
 const peopleDir = path.join(out, 'data', 'people');
 const peopleIds = fs.existsSync(peopleDir) ? fs.readdirSync(peopleDir).filter((f) => f.endsWith('.json') && f !== 'index.json').map((f) => f.slice(0, -5)) : [];
 fs.writeFileSync(path.join(peopleDir, 'index.json'), JSON.stringify(peopleIds));
+// Same for the Wikipedia lead paragraphs (data/extracts/<id>.json)
+const extractsDir = path.join(out, 'data', 'extracts');
+fs.mkdirSync(extractsDir, { recursive: true });
+fs.writeFileSync(path.join(extractsDir, 'index.json'), JSON.stringify(fs.readdirSync(extractsDir).filter((f) => f.endsWith('.json') && f !== 'index.json').map((f) => f.slice(0, -5))));
 
 // Derived per-city data
 const cities = readJson(path.join(root, 'data', 'cities.json'));
