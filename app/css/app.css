@@ -112,6 +112,7 @@ body.card-open .legend { display: none; }
 .wiki-note a { color: var(--muted); }
 .mini-person { margin-top: 6px; font-size: 14px; }
 .mini-person + .mini-person { margin-top: 10px; }
+.mini-person.same { color: var(--muted); }
 .mini-years { color: var(--muted); font-size: 12.5px; }
 .more summary { display: inline-block; margin-top: 4px; font-size: 13px; font-weight: 600; color: var(--primary); cursor: pointer; list-style: none; }
 .more summary::-webkit-details-marker { display: none; }

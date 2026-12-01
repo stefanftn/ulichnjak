@@ -293,7 +293,9 @@ async function renderCard() {
       if (!list.length) continue;
       const ps = await Promise.all(list.map(getPerson));
       if (state.selected !== id) return;
-      el.innerHTML = ps.map((p) => namesakeHtml(p, false)).join('');
+      // The same person as today's name is not described twice
+      const same = (current.named_after || []);
+      el.innerHTML = ps.map((p) => (same.includes(p.id) ? `<div class="mini-person same">${T('По истој особи као данашњи назив.')}</div>` : namesakeHtml(p, false))).join('');
     }
   }
   card.hidden = false;
