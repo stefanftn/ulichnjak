@@ -912,6 +912,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D1%83%D1%88%D0%BA%D0%B0_%D0%B3%D0%BE%D1%80%D0%B0",
     "fetched": "2026-12-02"
   },
+  "Q117144": {
+    "label_sr": "Миклош Хорти",
+    "label_en": "Miklós Horthy",
+    "description_sr": "регент Краљевине Мађарске (1920—1944)",
+    "description_en": "Regent of Hungary from 1920 to 1944 (1868-1957)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1868,
+    "died": 1957,
+    "gender": "m",
+    "image": "Horthy Miklós 1930.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D0%BB%D0%BE%D1%88_%D0%A5%D0%BE%D1%80%D1%82%D0%B8",
+    "fetched": "2026-12-02"
+  },
   "Q11728661": {
     "label_sr": "Јован Андрејевић",
     "label_en": "Jovan Andrejević",
@@ -3695,6 +3710,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%8B%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q1394": {
+    "label_sr": "Владимир Лењин",
+    "label_en": "Vladimir Lenin",
+    "description_sr": "руски револуционар",
+    "description_en": "Russian revolutionary, politician, political theorist, and founder of the Soviet Union (1870–1924)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1870,
+    "died": 1924,
+    "gender": "m",
+    "image": "Vladímir Lenin (fotografía coloreada).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9B%D0%B5%D1%9A%D0%B8%D0%BD",
+    "fetched": "2026-12-02"
+  },
   "Q1399070": {
     "label_sr": "Вратко Немањић",
     "label_en": "Vratko Nemanjić",
@@ -3846,6 +3876,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9A%D0%BE%D0%B2%D0%B0%D1%87%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q1461209": {
+    "label_sr": "Сава Вуковић",
+    "label_en": "Sebő Vukovics",
+    "description_sr": "мађарск политичар",
+    "description_en": "Serbian politician from Kingdom of Hungary (1811-1872)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1811,
+    "died": 1872,
+    "gender": "m",
+    "image": "Vukovics Sebő.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B2%D0%B0_%D0%92%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B0%D1%80)",
+    "fetched": "2026-12-02"
+  },
   "Q14624896": {
     "label_sr": "Милан Симовић",
     "label_en": null,
@@ -3919,6 +3964,21 @@
     "gender": "m",
     "image": "Ivan Ribar by 1945.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%A0%D0%B8%D0%B1%D0%B0%D1%80",
+    "fetched": "2026-12-02"
+  },
+  "Q149415": {
+    "label_sr": null,
+    "label_en": "József Katona",
+    "description_sr": "Мађарски писац, песник",
+    "description_en": "Hungarian writer (1791-1830)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1791,
+    "died": 1830,
+    "gender": "m",
+    "image": "Katona József Barabás.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q150782": {
@@ -4343,6 +4403,21 @@
     "gender": "m",
     "image": "Mihovil Pavlek Miškina pjesnik.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%BE%D0%B2%D0%B8%D0%BB_%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5%D0%BA_%D0%9C%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%D0%B0",
+    "fetched": "2026-12-02"
+  },
+  "Q157040": {
+    "label_sr": "Лајош Кошут",
+    "label_en": "Lajos Kossuth",
+    "description_sr": null,
+    "description_en": "Hungarian politician (1802–1894)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1802,
+    "died": 1894,
+    "gender": "m",
+    "image": "Portrait of Lajos Kossuth, 1852.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D1%98%D0%BE%D1%88_%D0%9A%D0%BE%D1%88%D1%83%D1%82",
     "fetched": "2026-12-02"
   },
   "Q157131": {
@@ -5201,6 +5276,21 @@
     "gender": null,
     "image": "Pravoslavna crkva u Žablju.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%96%D0%B0%D0%B1%D0%B0%D1%99",
+    "fetched": "2026-12-02"
+  },
+  "Q177610": {
+    "label_sr": "Пал Телеки",
+    "label_en": "Pál Teleki",
+    "description_sr": null,
+    "description_en": "Prime Minister of Hungary (1879–1941)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1879,
+    "died": 1941,
+    "gender": "m",
+    "image": "Pál Teleki (1879 – 1941).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB_%D0%A2%D0%B5%D0%BB%D0%B5%D0%BA%D0%B8",
     "fetched": "2026-12-02"
   },
   "Q1782745": {
@@ -6340,6 +6430,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%A2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_(%D1%81%D0%BB%D0%B8%D0%BA%D0%B0%D1%80)",
     "fetched": "2026-12-02"
   },
+  "Q221903": {
+    "label_sr": "Géza Gárdonyi",
+    "label_en": "Géza Gárdonyi",
+    "description_sr": "мађарски писац (1863-1922)",
+    "description_en": "Hungarian writer (1863–1922)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1863,
+    "died": 1922,
+    "gender": "m",
+    "image": "Geza gardonyi.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q22211421": {
     "label_sr": "Олга Хаџић",
     "label_en": "Olga Hadžić",
@@ -6415,6 +6520,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A3%D1%80%D0%BE%D1%88_%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q22670": {
+    "label_sr": "Фридрих Шилер",
+    "label_en": "Friedrich Schiller",
+    "description_sr": "немачки песник, драматург, филозоф и историчар",
+    "description_en": "German playwright, poet, philosopher and historian (1759–1805)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1759,
+    "died": 1805,
+    "gender": "m",
+    "image": "Friedrich Schiller by Ludovike Simanowiz.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%A8%D0%B8%D0%BB%D0%B5%D1%80",
+    "fetched": "2026-12-02"
+  },
+  "Q226738": {
+    "label_sr": "Зорка Карађорђевић",
+    "label_en": "Princess Zorka of Montenegro",
+    "description_sr": null,
+    "description_en": "Princess of Montenegro (1864-1890); mother of Alexander I of Yugoslavia",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1864,
+    "died": 1890,
+    "gender": "z",
+    "image": "Princess Zorka of Montenegro.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%97%D0%BE%D1%80%D0%BA%D0%B0_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
   "Q22731": {
     "label_sr": "камен",
     "label_en": "stone",
@@ -6441,6 +6576,21 @@
     "gender": "z",
     "image": "Rudolf Krziwanek - Gisela, Ezherzogin von Österreich - 02 (2).jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%96%D0%B8%D0%B7%D0%B5%D0%BB%D0%B0_%D0%BE%D0%B4_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%98%D0%B5",
+    "fetched": "2026-12-02"
+  },
+  "Q232031": {
+    "label_sr": "Света Маргарета Угарска",
+    "label_en": "Margaret of Hungary",
+    "description_sr": null,
+    "description_en": "Hungarian princess and saint (1242-1270)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1242,
+    "died": 1270,
+    "gender": "z",
+    "image": "Arpadhazi szent margit.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B0_%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B5%D1%82%D0%B0_%D0%A3%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0",
     "fetched": "2026-12-02"
   },
   "Q2338801": {
@@ -6504,6 +6654,21 @@
     "gender": null,
     "image": "Karte Suedosteuropa 03 01.png",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD",
+    "fetched": "2026-12-02"
+  },
+  "Q23559": {
+    "label_sr": "Бенито Мусолини",
+    "label_en": null,
+    "description_sr": "италијански политичар, новинар и вођа Националне фашистичке странке",
+    "description_en": "Prime minister of Italy from 1922 to 1943; (1883–1945)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1883,
+    "died": 1945,
+    "gender": "m",
+    "image": "Mussolini mezzobusto.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B5%D0%BD%D0%B8%D1%82%D0%BE_%D0%9C%D1%83%D1%81%D0%BE%D0%BB%D0%B8%D0%BD%D0%B8",
     "fetched": "2026-12-02"
   },
   "Q23564": {
@@ -6692,6 +6857,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9E%D1%82%D0%BE%D0%BA%D0%B0%D1%80_%D0%9A%D0%B5%D1%80%D1%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8",
     "fetched": "2026-12-02"
   },
+  "Q252311": {
+    "label_sr": null,
+    "label_en": "Farkas Bolyai",
+    "description_sr": null,
+    "description_en": "Hungarian mathematician",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1775,
+    "died": 1856,
+    "gender": "m",
+    "image": "Farkas Bolyai.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q25243": {
     "label_sr": "бреза",
     "label_en": null,
@@ -6856,6 +7036,36 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B0%D1%80)",
+    "fetched": "2026-12-02"
+  },
+  "Q254737": {
+    "label_sr": "Калман Тиса",
+    "label_en": "Kálmán Tisza",
+    "description_sr": "Мађарски политичар",
+    "description_en": "Hungarian prime minister (1830-1902)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1830,
+    "died": 1902,
+    "gender": "m",
+    "image": "Tisza Kálmán Horowitz.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%BC%D0%B0%D0%BD_%D0%A2%D0%B8%D1%81%D0%B0",
+    "fetched": "2026-12-02"
+  },
+  "Q255": {
+    "label_sr": "Лудвиг ван Бетовен",
+    "label_en": "Ludwig van Beethoven",
+    "description_sr": "немачки композитор класицизма и романтизма",
+    "description_en": "German composer (1770-1827)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1770,
+    "died": 1827,
+    "gender": "m",
+    "image": "Beethoven.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D1%83%D0%B4%D0%B2%D0%B8%D0%B3_%D0%B2%D0%B0%D0%BD_%D0%91%D0%B5%D1%82%D0%BE%D0%B2%D0%B5%D0%BD",
     "fetched": "2026-12-02"
   },
   "Q2569900": {
@@ -7344,6 +7554,21 @@
     "gender": null,
     "image": "La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0",
+    "fetched": "2026-12-02"
+  },
+  "Q298298": {
+    "label_sr": "Геза",
+    "label_en": "Géza",
+    "description_sr": null,
+    "description_en": "Grand Prince of the Hungarians (c.940–997)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 940,
+    "died": 997,
+    "gender": "m",
+    "image": "Geza-ChroniconPictum.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%B5%D0%B7%D0%B0",
     "fetched": "2026-12-02"
   },
   "Q2983199": {
@@ -7856,6 +8081,36 @@
     "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
+  "Q313494": {
+    "label_sr": "Габор Бетлен",
+    "label_en": "Gabriel Bethlen",
+    "description_sr": "угарски краљ",
+    "description_en": "Elected King of Hungary, Prince of Transylvania and Hungarian Protestant military leader (1580–1629)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1580,
+    "died": 1629,
+    "gender": "m",
+    "image": "GabrielBethlen.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%B0%D0%B1%D0%BE%D1%80_%D0%91%D0%B5%D1%82%D0%BB%D0%B5%D0%BD",
+    "fetched": "2026-12-02"
+  },
+  "Q313557": {
+    "label_sr": "Ђула Андраши Старији",
+    "label_en": "Gyula Andrássy",
+    "description_sr": "премијер Мађарске (1867-1871) и министар спољних послова Аустроугарске (1871-1879)",
+    "description_en": "Hungarian statesman (1823–1890)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1823,
+    "died": 1890,
+    "gender": "m",
+    "image": "Andrássy Gyula foto.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D0%BB%D0%B0_%D0%90%D0%BD%D0%B4%D1%80%D0%B0%D1%88%D0%B8_%D0%A1%D1%82%D0%B0%D1%80%D0%B8%D1%98%D0%B8",
+    "fetched": "2026-12-02"
+  },
   "Q313829": {
     "label_sr": "Милан Обреновић",
     "label_en": "Milan I Obrenović",
@@ -7992,6 +8247,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D0%9A%D1%80%D0%B0%D1%99%D0%B5%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q316530": {
+    "label_sr": "Стефан Бочкај",
+    "label_en": "Stephen Bocskai",
+    "description_sr": null,
+    "description_en": "Prince of Transylvania (1557–1606)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1557,
+    "died": 1606,
+    "gender": "m",
+    "image": "4k ref portre bocskai.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_%D0%91%D0%BE%D1%87%D0%BA%D0%B0%D1%98",
+    "fetched": "2026-12-02"
+  },
   "Q316556": {
     "label_sr": "Јанош Арањ",
     "label_en": "János Arany",
@@ -8005,6 +8275,21 @@
     "gender": "m",
     "image": "Barabas-arany.jpg",
     "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
+  "Q316820": {
+    "label_sr": "Ференц Еркел",
+    "label_en": "Ferenc Erkel",
+    "description_sr": null,
+    "description_en": "Hungarian composer, conductor and pianist (1810–1893)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1810,
+    "died": 1893,
+    "gender": "m",
+    "image": "Erkel Ferenc Györgyi Alajos.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B5%D0%BD%D1%86_%D0%95%D1%80%D0%BA%D0%B5%D0%BB",
     "fetched": "2026-12-02"
   },
   "Q317399": {
@@ -8050,6 +8335,21 @@
     "gender": "z",
     "image": "Јелисавета Начић.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B5%D0%BB%D0%B8%D1%81%D0%B0%D0%B2%D0%B5%D1%82%D0%B0_%D0%9D%D0%B0%D1%87%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q32607": {
+    "label_sr": "Јован I Запоља",
+    "label_en": "John Zápolya",
+    "description_sr": null,
+    "description_en": "King of Hungary, Prince of Transylvania",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1487,
+    "died": 1540,
+    "gender": "m",
+    "image": "Szapolyai János fametszet.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_I_%D0%97%D0%B0%D0%BF%D0%BE%D1%99%D0%B0",
     "fetched": "2026-12-02"
   },
   "Q327055": {
@@ -8174,6 +8474,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%BE%D1%87",
     "fetched": "2026-12-02"
   },
+  "Q332484": {
+    "label_sr": "Михаљ Верешмарти",
+    "label_en": "Mihály Vörösmarty",
+    "description_sr": null,
+    "description_en": "Hungarian writer (1800-1855)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1800,
+    "died": 1855,
+    "gender": "m",
+    "image": "Barabas-vorosmarty.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D1%99_%D0%92%D0%B5%D1%80%D0%B5%D1%88%D0%BC%D0%B0%D1%80%D1%82%D0%B8",
+    "fetched": "2026-12-02"
+  },
   "Q3334840": {
     "label_sr": "Надела",
     "label_en": "Nadela",
@@ -8217,6 +8532,21 @@
     "gender": null,
     "image": "Novosadski sajam - panoramio.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B0%D0%B4%D1%81%D0%BA%D0%B8_%D1%81%D0%B0%D1%98%D0%B0%D0%BC",
+    "fetched": "2026-12-02"
+  },
+  "Q336493": {
+    "label_sr": "Иштван Тиса",
+    "label_en": "István Tisza",
+    "description_sr": null,
+    "description_en": "Hungarian politician (1861–1918)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1861,
+    "died": 1918,
+    "gender": "m",
+    "image": "Istvan Tisza.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%98%D1%88%D1%82%D0%B2%D0%B0%D0%BD_%D0%A2%D0%B8%D1%81%D0%B0",
     "fetched": "2026-12-02"
   },
   "Q336531": {
@@ -8534,6 +8864,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B0_%D0%9F%D0%B0%D0%BD%D0%B4%D1%83%D1%80%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q350552": {
+    "label_sr": "Калман Миксат",
+    "label_en": "Kálmán Mikszáth",
+    "description_sr": "мађарски писац и политичар  (1847-1910)",
+    "description_en": "Hungarian writer and politician (1847–1910)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1847,
+    "died": 1910,
+    "gender": "m",
+    "image": "Benczúr Gyula Mikszáth Kálmán.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q3509236": {
     "label_sr": "Стефан Стратимировић",
     "label_en": "Stefan Stratimirović",
@@ -8547,6 +8892,21 @@
     "gender": "m",
     "image": "Portret Stefana Stratimirovića (1757 - 1836).jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82_%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_(%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%9B)",
+    "fetched": "2026-12-02"
+  },
+  "Q352": {
+    "label_sr": "Адолф Хитлер",
+    "label_en": "Adolf Hitler",
+    "description_sr": "аустријски политичар, вођа Немачке од 1933. до 1945.",
+    "description_en": "Dictator of Germany from 1933 to 1945 (1889–1945)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1889,
+    "died": 1945,
+    "gender": "m",
+    "image": "Adolf Hitler cropped restored 3x4.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%90%D0%B4%D0%BE%D0%BB%D1%84_%D0%A5%D0%B8%D1%82%D0%BB%D0%B5%D1%80",
     "fetched": "2026-12-02"
   },
   "Q352617": {
@@ -8668,6 +9028,21 @@
     "gender": "m",
     "image": "Станоје Станојевић.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D0%BE%D1%98%D0%B5_%D0%A1%D1%82%D0%B0%D0%BD%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q366331": {
+    "label_sr": null,
+    "label_en": "Imre Madách",
+    "description_sr": null,
+    "description_en": "Hungarian writer (1823-1864)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1820,
+    "died": 1864,
+    "gender": "m",
+    "image": "Madach Morelli (127620886).jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q366978": {
@@ -8839,6 +9214,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%A8%D1%83%D0%BF%D1%99%D0%B8%D0%BA%D0%B0%D1%86",
     "fetched": "2026-12-02"
   },
+  "Q379599": {
+    "label_sr": "Балинт Балаши",
+    "label_en": "Bálint Balassi",
+    "description_sr": null,
+    "description_en": "Hungarian poet, writer, soldier",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1554,
+    "died": 1594,
+    "gender": "m",
+    "image": "Balassi Bálint költő.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%B8%D0%BD%D1%82_%D0%91%D0%B0%D0%BB%D0%B0%D1%88%D0%B8",
+    "fetched": "2026-12-02"
+  },
+  "Q379621": {
+    "label_sr": "Mór Jókai",
+    "label_en": "Mór Jókai",
+    "description_sr": "мађарски писац (1825-1904)",
+    "description_en": "Hungarian writer (1825–1904)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1825,
+    "died": 1904,
+    "gender": "m",
+    "image": "Mór Jókai.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q380071": {
     "label_sr": "Вукашин Мрњавчевић",
     "label_en": "Vukašin Mrnjavčević",
@@ -8867,6 +9272,21 @@
     "gender": "m",
     "image": "Marin Držić - monument in Dubrovnik.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%94%D1%80%D0%B6%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q381865": {
+    "label_sr": "Казинци Ференц",
+    "label_en": "Ferenc Kazinczy",
+    "description_sr": "мађарски лингвиста и писац",
+    "description_en": "Hungarian linguist and writer (1759-1831)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1759,
+    "died": 1831,
+    "gender": "m",
+    "image": "Donát Kazinczy 1812 A.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B5%D0%BD%D1%86_%D0%9A%D0%B0%D0%B7%D0%B8%D0%BD%D1%86%D0%B8",
     "fetched": "2026-12-02"
   },
   "Q382120": {
@@ -9371,6 +9791,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD_%D0%A5%D1%83%D1%81",
     "fetched": "2026-12-02"
   },
+  "Q440057": {
+    "label_sr": "Ференц Келчеи",
+    "label_en": "Ferenc Kölcsey",
+    "description_sr": null,
+    "description_en": "Hungarian politician and writer (1790-1838)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1790,
+    "died": 1838,
+    "gender": "m",
+    "image": "Kolcsey ferenc.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B5%D0%BD%D1%86_%D0%9A%D0%B5%D0%BB%D1%87%D0%B5%D0%B8",
+    "fetched": "2026-12-02"
+  },
   "Q4421": {
     "label_sr": "шума",
     "label_en": "forest",
@@ -9636,6 +10071,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BE%D0%BD%D0%B8%D0%B4%D0%B0",
     "fetched": "2026-12-02"
   },
+  "Q469996": {
+    "label_sr": "József Eötvös",
+    "label_en": "József Eötvös",
+    "description_sr": "мађарски писац и политичар (1813-1871)",
+    "description_en": "Hungarian politician (1813-1871)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1813,
+    "died": 1871,
+    "gender": "m",
+    "image": "Eötvös József (Ellinger Ede felvétele).jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q470074": {
     "label_sr": "Драгослав Срејовић",
     "label_en": "Dragoslav Srejović",
@@ -9761,6 +10211,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B5%D1%87%D0%B5%D1%98",
     "fetched": "2026-12-02"
   },
+  "Q47906": {
+    "label_sr": "Херман Геринг",
+    "label_en": "Hermann Göring",
+    "description_sr": "немачки политичар, пилот, војни заповједник и високи функционер НСДАП-а",
+    "description_en": "German Nazi politician, military leader, and convicted war criminal (1893–1946)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1893,
+    "died": 1946,
+    "gender": "m",
+    "image": "Hermann Göring - Röhr.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B5%D1%80%D0%BC%D0%B0%D0%BD_%D0%93%D0%B5%D1%80%D0%B8%D0%BD%D0%B3",
+    "fetched": "2026-12-02"
+  },
   "Q4863685": {
     "label_sr": "Социјалистички савез радног народа Југославије",
     "label_en": "Socialist Alliance of Working People of Yugoslavia",
@@ -9847,6 +10312,21 @@
     "gender": "m",
     "image": "Portrait of Ferenc Deák.jpg",
     "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
+  "Q51056": {
+    "label_sr": "Франц Јозеф I",
+    "label_en": "Franz Joseph I of Austria",
+    "description_sr": "цар Аустрије и краљ Угарске (1830—1916)",
+    "description_en": "Emperor of Austria and King of Hungary (1830–1916)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1830,
+    "died": 1916,
+    "gender": "m",
+    "image": "Franz Joseph I of Austria.1910 (cropped).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86_%D0%88%D0%BE%D0%B7%D0%B5%D1%84",
     "fetched": "2026-12-02"
   },
   "Q5121486": {
@@ -10001,6 +10481,36 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE_%D0%B8_%D1%98%D0%B5%D0%B4%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%BE",
     "fetched": "2026-12-02"
   },
+  "Q53998": {
+    "label_sr": "Лајош I Анжујски",
+    "label_en": "Louis I of Hungary",
+    "description_sr": null,
+    "description_en": "King of Hungary, Poland and Croatia",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1326,
+    "died": 1382,
+    "gender": "m",
+    "image": "Louis I (Chronica Hungarorum).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D1%98%D0%BE%D1%88_I_%D0%90%D0%BD%D0%B6%D1%83%D1%98%D1%81%D0%BA%D0%B8",
+    "fetched": "2026-12-02"
+  },
+  "Q540184": {
+    "label_sr": null,
+    "label_en": "Kelemen Mikes",
+    "description_sr": null,
+    "description_en": "Hungarian essayist",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1690,
+    "died": 1761,
+    "gender": "m",
+    "image": "Mikes Kelemen olajkép.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q540772": {
     "label_sr": "Бранко Радичевић",
     "label_en": "Branko Radičević",
@@ -10014,6 +10524,21 @@
     "gender": "m",
     "image": "Branko Radičević 2.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A0%D0%B0%D0%B4%D0%B8%D1%87%D0%B5%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q541054": {
+    "label_sr": null,
+    "label_en": "József Bajza",
+    "description_sr": null,
+    "description_en": "Hungarian writer (1804–1858)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1804,
+    "died": 1858,
+    "gender": "m",
+    "image": "Bajza Morelli (127621010).jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q541470": {
@@ -10090,6 +10615,21 @@
     "gender": null,
     "image": "Maulbronn Hof und Kirche.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%93%D0%B8%D0%BC%D0%BD%D0%B0%D0%B7%D0%B8%D1%98%D0%B0",
+    "fetched": "2026-12-02"
+  },
+  "Q551652": {
+    "label_sr": null,
+    "label_en": "Mihály Munkácsy",
+    "description_sr": null,
+    "description_en": "Hungarian painter (1844-1900)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1844,
+    "died": 1900,
+    "gender": "m",
+    "image": "Munkácsy Mihály.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q55388863": {
@@ -10228,6 +10768,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BA%D0%BE%D0%B2_%D0%98%D0%B3%D1%9A%D0%B0%D1%82%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q57124": {
+    "label_sr": "Жигмунд Луксембуршки",
+    "label_en": "Sigismund",
+    "description_sr": null,
+    "description_en": "Monarch from the House of Luxemburg (1368-1437)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1368,
+    "died": 1437,
+    "gender": "m",
+    "image": "Pisanello 024b.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%96%D0%B8%D0%B3%D0%BC%D1%83%D0%BD%D0%B4_%D0%9B%D1%83%D0%BA%D1%81%D0%B5%D0%BC%D0%B1%D1%83%D1%80%D1%88%D0%BA%D0%B8",
+    "fetched": "2026-12-02"
+  },
   "Q572237": {
     "label_sr": "Каћ",
     "label_en": "Kać",
@@ -10287,6 +10842,21 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%88%D0%BE%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q5879": {
+    "label_sr": "Јохан Волфганг Гете",
+    "label_en": "Johann Wolfgang von Goethe",
+    "description_sr": "немачки писац, политичар, песник, научник и филозоф",
+    "description_en": "German writer, artist, natural scientist and politician (1749–1832)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1749,
+    "died": 1832,
+    "gender": "m",
+    "image": "Goethe (Stieler 1828).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D1%85%D0%B0%D0%BD_%D0%92%D0%BE%D0%BB%D1%84%D0%B3%D0%B0%D0%BD%D0%B3_%D0%93%D0%B5%D1%82%D0%B5",
     "fetched": "2026-12-02"
   },
   "Q594440": {
@@ -11067,6 +11637,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BC%D0%BE%D1%99%D0%B5",
     "fetched": "2026-12-02"
   },
+  "Q632046": {
+    "label_sr": null,
+    "label_en": "Gyula Benczúr",
+    "description_sr": null,
+    "description_en": "Hungarian artist (1844–1920)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1844,
+    "died": 1920,
+    "gender": "m",
+    "image": "Gyula Benczúr - Self-portrait.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q640347": {
     "label_sr": "Степа Степановић",
     "label_en": "Stepa Stepanović",
@@ -11606,6 +12191,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D1%82%D1%80%D0%B0%D1%85%D0%B8%D1%9A%D0%B0",
     "fetched": "2026-12-02"
   },
+  "Q702016": {
+    "label_sr": "Лајош Батјани",
+    "label_en": "Lajos Batthyány",
+    "description_sr": "први премијер Мађарске",
+    "description_en": "Hungarian politician (1807–1849)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1807,
+    "died": 1849,
+    "gender": "m",
+    "image": "Barabas-batthyany.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D1%98%D0%BE%D1%88_%D0%91%D0%B0%D1%9B%D0%B0%D1%9A%D0%B8",
+    "fetched": "2026-12-02"
+  },
   "Q703200": {
     "label_sr": "Станко Пауновић Вељко",
     "label_en": "Stanko Paunović",
@@ -11756,6 +12356,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%93%D1%83%D0%B1%D0%B5%D1%86",
     "fetched": "2026-12-02"
   },
+  "Q716145": {
+    "label_sr": "Михаило Витковић",
+    "label_en": "Mihailo Vitković",
+    "description_sr": null,
+    "description_en": "Serbian poet",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1778,
+    "died": 1829,
+    "gender": "m",
+    "image": "Vitkovicsmihaly.jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%BE_%D0%92%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
   "Q7186": {
     "label_sr": "Марија Кири",
     "label_en": null,
@@ -11814,6 +12429,21 @@
     "gender": "m",
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D0%B8%D1%98%D0%B0%D0%BD",
+    "fetched": "2026-12-02"
+  },
+  "Q721991": {
+    "label_sr": null,
+    "label_en": "Dániel Berzsenyi",
+    "description_sr": null,
+    "description_en": "Hungarian poet (1776–1836)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1776,
+    "died": 1836,
+    "gender": "m",
+    "image": "Berzsenyi Morelli (127620764).jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q7243": {
@@ -12225,6 +12855,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D1%80_%D0%93%D1%80%D1%83%D1%98%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q774280": {
+    "label_sr": "Ferenc Móra",
+    "label_en": "Ferenc Móra",
+    "description_sr": "мађарски писац (1879-1934)",
+    "description_en": "Hungarian writer (1879–1934)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1879,
+    "died": 1934,
+    "gender": "m",
+    "image": "Móra Ferenc mellképe (crop).jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q782381": {
     "label_sr": "Филип Филиповић",
     "label_en": "Filip Filipović",
@@ -12253,6 +12898,36 @@
     "gender": "m",
     "image": "MasarykFotoPrvniPoselstviTGM.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D0%B0%D1%88_%D0%9C%D0%B0%D1%81%D0%B0%D1%80%D0%B8%D0%BA",
+    "fetched": "2026-12-02"
+  },
+  "Q78535": {
+    "label_sr": null,
+    "label_en": "Archduke Joseph August of Austria",
+    "description_sr": null,
+    "description_en": "Archduke of Austria (1872-1962)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1872,
+    "died": 1962,
+    "gender": "m",
+    "image": "Archduke Joseph August 1943.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
+  "Q78578": {
+    "label_sr": null,
+    "label_en": "Archduke Eugen of Austria",
+    "description_sr": null,
+    "description_en": "Austrian archduke and military officer (1863-1954)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1863,
+    "died": 1954,
+    "gender": "m",
+    "image": "Eugene, Archduke of Austria.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q790075": {
@@ -12666,6 +13341,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%B8%D0%BD_%D0%9C%D0%B0%D1%81%D0%BB%D0%B5%D1%88%D0%B0",
     "fetched": "2026-12-02"
   },
+  "Q83066": {
+    "label_sr": "Коломан",
+    "label_en": "Coloman",
+    "description_sr": null,
+    "description_en": "king of Hungary (1095-1116)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1070,
+    "died": 1116,
+    "gender": "m",
+    "image": "Coloman (Chronica Hungarorum).jpg",
+    "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%B0%D0%BD",
+    "fetched": "2026-12-02"
+  },
   "Q833147": {
     "label_sr": "Видовдан",
     "label_en": "Vidovdan",
@@ -12815,6 +13505,21 @@
     "gender": null,
     "image": null,
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D1%92%D0%B0%D0%BD%D1%81%D0%BA%D0%B5_%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B5_%D0%9D%D0%9E%D0%92%D0%88",
+    "fetched": "2026-12-02"
+  },
+  "Q854150": {
+    "label_sr": null,
+    "label_en": "János Irinyi",
+    "description_sr": null,
+    "description_en": "inventor of the noiseless match (1817-1895)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1817,
+    "died": 1895,
+    "gender": "m",
+    "image": "Irinyi janos.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q854560": {
@@ -13044,6 +13749,21 @@
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0%D0%BD_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
     "fetched": "2026-12-02"
   },
+  "Q897099": {
+    "label_sr": null,
+    "label_en": "Ede Szigligeti",
+    "description_sr": null,
+    "description_en": "Hungarian writer (1814–1878)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1814,
+    "died": 1878,
+    "gender": "m",
+    "image": "Szigligeti Ede.jpg",
+    "wikipedia_sr": null,
+    "fetched": "2026-12-02"
+  },
   "Q898942": {
     "label_sr": "Ковиљ",
     "label_en": "Kovilj",
@@ -13241,6 +13961,21 @@
     "gender": "z",
     "image": "Milena Dravić in 1969.jpg",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B5%D0%BD%D0%B0_%D0%94%D1%80%D0%B0%D0%B2%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q927190": {
+    "label_sr": null,
+    "label_en": "Károly Kisfaludy",
+    "description_sr": null,
+    "description_en": "Hungarian writer (1788-1830)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1788,
+    "died": 1830,
+    "gender": "m",
+    "image": "Kisfaludy Karoly (cropped) (127620810).jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q9286452": {
@@ -13617,6 +14352,21 @@
     "gender": "z",
     "image": "Eustahija Arsic (1776-1843).png",
     "wikipedia_sr": "https://sr.wikipedia.org/wiki/%D0%95%D0%B2%D1%81%D1%82%D0%B0%D1%85%D0%B8%D1%98%D0%B0_%D0%90%D1%80%D1%81%D0%B8%D1%9B",
+    "fetched": "2026-12-02"
+  },
+  "Q995552": {
+    "label_sr": null,
+    "label_en": "János Fadrusz",
+    "description_sr": null,
+    "description_en": "Hungarian sculptor (1858–1903)",
+    "instance_of": [
+      "Q5"
+    ],
+    "born": 1858,
+    "died": 1903,
+    "gender": "m",
+    "image": "Fadrusz János.jpg",
+    "wikipedia_sr": null,
     "fetched": "2026-12-02"
   },
   "Q997126": {
