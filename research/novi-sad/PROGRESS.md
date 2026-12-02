@@ -26,7 +26,7 @@ Status: **batch 4 done.** Next: batch 4b / 3b. Streets fetched: 914 (OSM relatio
 | 4 | 101 unknown people: sr.wikipedia full-text search (`wikipedia_queries.tsv` → `wikipedia_search.json`, `batch4.py`); 11 identified by exact article match (only Вера Павловић confirmed by the article; others `nepotvrdjeno`), local person files `data/people/L-*.json` | done | see git log |
 | 4b | remaining 90 unknown people (no exact Wikipedia article): local news (021.rs, novisad.rs city assembly decisions), Службени лист Града Новог Сада | todo | |
 | 5 | explanations for 191 former names (translations of Hungarian/German names, places, inns), `batch5.py`; 80 namesake queries `СТАРИ: …` added to queries.tsv | done | see git log |
-| 6 | link former-name namesakes from `wikidata_search.json` (`СТАРИ:` keys), `batch5.py` + check by hand | todo | |
+| 6 | former names linked to 76 namesakes (`batch5.py --link`); left out: Báthory utca (which Báthory?), Szinnyei Merse utca, Szenteleki Kornél utca (no Wikidata match) + unexplained local names (Alekszai, Bogdán, Dr. Wilt Vilmos, Flat Endre, Fáth Ferenc, Müller Gyula, Parchetich Félix, Peics, Pümer Sándor, Riviczai, Tóth Bagi István, Иринеја Јаноша) | done | see git log |
 | 3+ | local personalities and remaining streets, ~20–40 per batch | todo | |
 
 ## Open questions

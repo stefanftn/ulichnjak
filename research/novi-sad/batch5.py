@@ -142,4 +142,41 @@ def queries():
 
 
 if __name__ == '__main__':
-    queries() if '--queries' in sys.argv else main()
+    if '--queries' in sys.argv:
+        queries()
+    elif '--link' not in sys.argv:
+        main()
+
+
+# Batch 6: link former names to namesakes. Picks checked by hand in wikidata_search.json; ambiguous ones left out
+# (Báthory utca - which Báthory is unknown; Szinnyei Merse, Szenteleki Kornél - no Wikidata match).
+SKIP = {'Báthory utca'}
+CHOICE = {'Милетићева': 'Q1255113', 'Андрашијева': 'Q313557'}
+
+
+def link():
+    import json as _j
+    found = _j.loads((ROOT / 'research/novi-sad/wikidata_search.json').read_text())
+    pick = {}
+    for name in PERSON:
+        if name in SKIP:
+            continue
+        res = found.get(f'СТАРИ: {name}', {}).get('results', [])
+        q = CHOICE.get(name) or (res[0]['id'] if res else None)
+        if q:
+            pick[name] = q
+    d = json.loads(F.read_text())
+    n = 0
+    for e in d.values():
+        for p in e['periods'][1:]:
+            q = pick.get(p['name'])
+            if q and q not in p['named_after']:
+                p['named_after'].append(q)
+                e['batch'] = 6
+                n += 1
+    F.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+    print(f'{n} former names linked ({len(pick)} namesakes)')
+
+
+if __name__ == '__main__' and '--link' in sys.argv:
+    link()

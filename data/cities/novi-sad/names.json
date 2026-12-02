@@ -1987,7 +1987,7 @@
   ]
  },
  "novi-sad/branka-radicevica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -2006,7 +2006,9 @@
     "name": "Radicsevics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q540772"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -2193,7 +2195,7 @@
   ]
  },
  "novi-sad/bulevar-mihajla-pupina": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -2212,7 +2214,9 @@
     "name": "Horthy Miklós sugárút",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q117144"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -2325,7 +2329,7 @@
   ]
  },
  "novi-sad/cara-dusana": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -2344,7 +2348,9 @@
     "name": "József főherceg utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q78535"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -2869,7 +2875,7 @@
   ]
  },
  "novi-sad/dimitrija-avramovica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -2888,7 +2894,9 @@
     "name": "Kisfaludy utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q927190"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -3574,7 +3582,7 @@
   ]
  },
  "novi-sad/dositejeva": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -3593,7 +3601,9 @@
     "name": "Doszitej Obrádovics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q347659"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -3801,7 +3811,7 @@
   ]
  },
  "novi-sad/dr-jovana-andrejevica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -3820,7 +3830,9 @@
     "name": "Bajza József utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q541054"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -3866,7 +3878,7 @@
   ]
  },
  "novi-sad/dr-laze-stanojevica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -3885,7 +3897,9 @@
     "name": "Beethoven utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q255"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -4055,7 +4069,7 @@
   ]
  },
  "novi-sad/dr-svetislava-kasapinovica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -4074,7 +4088,9 @@
     "name": "Benczúr utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q632046"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -5007,7 +5023,7 @@
   ]
  },
  "novi-sad/geri-karolja": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -5026,7 +5042,9 @@
     "name": "Szigligeti Ede utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q897099"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -5065,7 +5083,7 @@
   ]
  },
  "novi-sad/gogoljeva": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -5084,7 +5102,9 @@
     "name": "Nagy Lajos utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q53998"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -5329,7 +5349,7 @@
   ]
  },
  "novi-sad/hadzic-svetica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -5348,7 +5368,9 @@
     "name": "Hadzits-Szvetics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q1101697"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -5369,7 +5391,7 @@
   ]
  },
  "novi-sad/hajduk-veljkova": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -5399,7 +5421,9 @@
     "name": "Ferencz József út",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q51056"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -5599,7 +5623,7 @@
   ]
  },
  "novi-sad/ilije-bircanina": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -5618,7 +5642,9 @@
     "name": "Erkel Ferenc utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q316820"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -5664,7 +5690,7 @@
   ]
  },
  "novi-sad/ilije-ognjanovica-abukazema": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -5683,7 +5709,9 @@
     "name": "Gróf Teleki Pál utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q177610"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -6033,7 +6061,7 @@
   ]
  },
  "novi-sad/jadranska": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -6052,7 +6080,9 @@
     "name": "Zápolyai utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q32607"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -6487,7 +6517,7 @@
   ]
  },
  "novi-sad/jirecekova": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -6506,7 +6536,9 @@
     "name": "Balassy Bálint utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q379599"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -6886,7 +6918,7 @@
   ]
  },
  "novi-sad/jovana-subotica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -6916,7 +6948,9 @@
     "name": "Ferenc József utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q51056"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -6996,7 +7030,7 @@
   ]
  },
  "novi-sad/jozef-atile": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -7015,7 +7049,9 @@
     "name": "Gróf Tisza István utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q336493"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -7529,7 +7565,7 @@
   ]
  },
  "novi-sad/kis-ernea": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -7548,7 +7584,9 @@
     "name": "Mikszáth Kálmán utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q350552"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -7799,7 +7837,7 @@
   ]
  },
  "novi-sad/kornelija-stankovica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -7818,7 +7856,9 @@
     "name": "Berzsenyi Dániel utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q721991"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -7846,7 +7886,7 @@
   ]
  },
  "novi-sad/kosancic-ivana": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -7865,7 +7905,9 @@
     "name": "Kölcsey utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q440057"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8167,7 +8209,7 @@
   ]
  },
  "novi-sad/kralja-aleksandra": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8186,7 +8228,9 @@
     "name": "Kossuth Lajos utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q157040"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8208,7 +8252,9 @@
     "name": "Hitler Adolf utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q352"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8330,7 +8376,7 @@
   ]
  },
  "novi-sad/krilova": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8349,7 +8395,9 @@
     "name": "Zsigmond király utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q57124"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8395,7 +8443,7 @@
   ]
  },
  "novi-sad/lasla-gala": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8414,7 +8462,9 @@
     "name": "Petőfi utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q81219"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8425,7 +8475,9 @@
     "name": "Tisza Kálmán utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q254737"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8488,7 +8540,7 @@
   ]
  },
  "novi-sad/laze-kostica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8507,7 +8559,9 @@
     "name": "Szécsényi utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q279397"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8535,7 +8589,7 @@
   ]
  },
  "novi-sad/laze-nancica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8554,7 +8608,9 @@
     "name": "Móra Ferenc utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q774280"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -8912,7 +8968,7 @@
   ]
  },
  "novi-sad/lukijana-musickog": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -8931,7 +8987,9 @@
     "name": "Jenő főherceg utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q78578"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -9214,7 +9272,7 @@
   ]
  },
  "novi-sad/masarikova": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -9233,7 +9291,9 @@
     "name": "Arany János utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q316556"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -9244,7 +9304,9 @@
     "name": "Eötvös tér",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q469996"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -9265,7 +9327,7 @@
   ]
  },
  "novi-sad/matice-srpske": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -9329,7 +9391,9 @@
     "name": "Irinyi János utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q854150"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -9379,7 +9443,7 @@
   ]
  },
  "novi-sad/micurinova": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -9398,7 +9462,9 @@
     "name": "Gárdonyi Géza utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q221903"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -10810,7 +10876,7 @@
   ]
  },
  "novi-sad/narodnih-heroja": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -10829,7 +10895,9 @@
     "name": "Kossuth Lajos utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q157040"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -11117,7 +11185,7 @@
   ]
  },
  "novi-sad/nikole-pasica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -11136,7 +11204,9 @@
     "name": "Jókai Mór utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q379621"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -11258,7 +11328,7 @@
   ]
  },
  "novi-sad/njegoseva": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -11279,7 +11349,9 @@
     "name": "Андрашијева",
     "from": 1941,
     "to": 1944,
-    "named_after": [],
+    "named_after": [
+     "Q313557"
+    ],
     "status": "potvrdjeno",
     "note": "За време окупације.",
     "sources": [
@@ -11290,7 +11362,9 @@
     "name": "Његошева",
     "from": null,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q362081"
+    ],
     "status": "potvrdjeno",
     "note": "Назив дат после Првог светског рата; тачна година није наведена.",
     "sources": [
@@ -11301,7 +11375,9 @@
     "name": "Андрашијева",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q313557"
+    ],
     "status": "potvrdjeno",
     "note": "По грофу Ђули Андрашију; назив дат 90-их година XIX века.",
     "sources": [
@@ -12120,7 +12196,7 @@
   ]
  },
  "novi-sad/patrijarha-carnojevica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -12139,7 +12215,9 @@
     "name": "Csarnojevics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q1280568"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -12601,7 +12679,7 @@
   ]
  },
  "novi-sad/petra-kocica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -12620,7 +12698,9 @@
     "name": "Vitkovics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q716145"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -12980,7 +13060,7 @@
   ]
  },
  "novi-sad/presernova": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -12999,7 +13079,9 @@
     "name": "Munkácsy Mihály utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q551652"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -13737,7 +13819,7 @@
   ]
  },
  "novi-sad/romanijska": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -13756,7 +13838,9 @@
     "name": "Könyves Kálmán utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q83066"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -14024,7 +14108,7 @@
   ]
  },
  "novi-sad/sarajevska": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -14043,7 +14127,9 @@
     "name": "Bocskay utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q316530"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -14244,7 +14330,7 @@
   ]
  },
  "novi-sad/save-vukovica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -14274,7 +14360,9 @@
     "name": "Vukovics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q1461209"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -15340,7 +15428,7 @@
   ]
  },
  "novi-sad/stefana-stefanovica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -15359,7 +15447,9 @@
     "name": "Rákóczy köz",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q181333"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -15470,7 +15560,7 @@
   ]
  },
  "novi-sad/stevana-branovackog": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -15489,7 +15579,9 @@
     "name": "Kosztolányi Dezső utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q27610"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -15624,7 +15716,7 @@
   ]
  },
  "novi-sad/stevana-milovanova": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -15643,7 +15735,9 @@
     "name": "Zápolyai utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q32607"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -15771,7 +15865,7 @@
   ]
  },
  "novi-sad/stevana-sremca": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -15790,7 +15884,9 @@
     "name": "Rákóczy utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q181333"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -15801,7 +15897,9 @@
     "name": "Mikes Kelemen utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q540184"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -15918,7 +16016,7 @@
   ]
  },
  "novi-sad/stratimiroviceva": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -15937,7 +16035,9 @@
     "name": "Schiller utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q22670"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -16303,7 +16403,7 @@
   ]
  },
  "novi-sad/svetozara-markovica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -16322,7 +16422,9 @@
     "name": "Jókai Mór utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q379621"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -16372,7 +16474,7 @@
   ]
  },
  "novi-sad/svetozara-miletica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -16393,7 +16495,9 @@
     "name": "Kossuth Lajos utca",
     "from": 1941,
     "to": 1944,
-    "named_after": [],
+    "named_after": [
+     "Q157040"
+    ],
     "status": "potvrdjeno",
     "note": "За време мађарске окупације.",
     "sources": [
@@ -16404,7 +16508,9 @@
     "name": "Милетићева",
     "from": null,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q1255113"
+    ],
     "status": "potvrdjeno",
     "note": "Назив дат после Првог светског рата; тачна година није наведена.",
     "sources": [
@@ -16717,7 +16823,7 @@
   ]
  },
  "novi-sad/tihomira-ostojica": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -16736,7 +16842,9 @@
     "name": "Bólyai Farkas utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q252311"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -16918,7 +17026,7 @@
   ]
  },
  "novi-sad/toplice-milana": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -16937,7 +17045,9 @@
     "name": "Katona József utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q149415"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -17084,7 +17194,7 @@
   ]
  },
  "novi-sad/trg-galerija": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -17102,7 +17212,9 @@
     "name": "Goethe utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q5879"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -17159,7 +17271,7 @@
   ]
  },
  "novi-sad/trg-marije-trandafil": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -17179,7 +17291,9 @@
     "name": "Трг Светозара Марковића",
     "from": 1944,
     "to": 2001,
-    "named_after": [],
+    "named_after": [
+     "Q376036"
+    ],
     "status": "potvrdjeno",
     "sources": [
      "wp-trg-marije-trandafil"
@@ -17200,7 +17314,9 @@
     "name": "Трг кнегиње Зорке",
     "from": 1927,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q226738"
+    ],
     "status": "potvrdjeno",
     "sources": [
      "wp-trg-marije-trandafil"
@@ -17231,7 +17347,7 @@
   ]
  },
  "novi-sad/trg-mladenaca": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -17252,7 +17368,9 @@
     "name": "Лењинов трг",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q1394"
+    ],
     "status": "potvrdjeno",
     "note": "Године нису наведене у извору.",
     "sources": [
@@ -17263,7 +17381,9 @@
     "name": "Вилсонов трг",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q34296"
+    ],
     "status": "potvrdjeno",
     "note": "Године нису наведене у извору.",
     "sources": [
@@ -17274,7 +17394,9 @@
     "name": "Јелисаветин трг",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q150782"
+    ],
     "status": "potvrdjeno",
     "note": "Године нису наведене у извору.",
     "sources": [
@@ -17379,7 +17501,7 @@
   ]
  },
  "novi-sad/trg-slobode": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -17411,7 +17533,9 @@
     "name": "Трг Фрање Јосифа (Ferencz József tér)",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q51056"
+    ],
     "status": "potvrdjeno",
     "note": "За време Аустроугарске.",
     "sources": [
@@ -17460,7 +17584,7 @@
   ]
  },
  "novi-sad/trifkovicev-trg": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -17480,7 +17604,9 @@
     "name": "Деаков трг",
     "from": 1941,
     "to": 1944,
-    "named_after": [],
+    "named_after": [
+     "Q508823"
+    ],
     "status": "potvrdjeno",
     "note": "За време окупације.",
     "sources": [
@@ -17491,7 +17617,9 @@
     "name": "Трг Косте Трифковића",
     "from": null,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q6433450"
+    ],
     "status": "potvrdjeno",
     "note": "После Првог светског рата; тачна година није наведена.",
     "sources": [
@@ -17502,7 +17630,9 @@
     "name": "Деаков трг",
     "from": 1900,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q508823"
+    ],
     "status": "potvrdjeno",
     "note": "Назив дат око 1900. године.",
     "sources": [
@@ -18042,7 +18172,7 @@
   ]
  },
  "novi-sad/vase-stajica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18061,7 +18191,9 @@
     "name": "Boldog Margit utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q232031"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18072,7 +18204,9 @@
     "name": "Göring utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q47906"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18100,7 +18234,7 @@
   ]
  },
  "novi-sad/vatroslava-jagica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18119,7 +18253,9 @@
     "name": "Bocskay utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q316530"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18240,7 +18376,7 @@
   ]
  },
  "novi-sad/veselina-maslese": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18259,7 +18395,9 @@
     "name": "Kazinczy utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q381865"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18269,7 +18407,7 @@
   ]
  },
  "novi-sad/veternicka": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18288,7 +18426,9 @@
     "name": "Bethlen utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q313494"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18745,7 +18885,7 @@
   ]
  },
  "novi-sad/vojvode-putnika": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18764,7 +18904,9 @@
     "name": "Madách Imre utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q366331"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18774,7 +18916,7 @@
   ]
  },
  "novi-sad/vojvode-supljikca": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18793,7 +18935,9 @@
     "name": "Batthyányi utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q702016"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18879,7 +19023,7 @@
   ]
  },
  "novi-sad/vrsacka": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18898,7 +19042,9 @@
     "name": "Fadrusz János utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q995552"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -18925,7 +19071,7 @@
   ]
  },
  "novi-sad/vuka-karadzica": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -18944,7 +19090,9 @@
     "name": "Vörösmarty Mihály utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q332484"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -19008,7 +19156,7 @@
   ]
  },
  "novi-sad/zaharija-orfelina": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -19027,7 +19175,9 @@
     "name": "Géza fejedelem utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q298298"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -19130,7 +19280,7 @@
   ]
  },
  "novi-sad/zeleznicka": {
-  "batch": 2,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -19149,7 +19299,9 @@
     "name": "Petőfi utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q81219"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -19404,7 +19556,7 @@
   ]
  },
  "novi-sad/zmaj-jovina": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -19424,7 +19576,9 @@
     "name": "Улица маршала Тита",
     "from": null,
     "to": 1949,
-    "named_after": [],
+    "named_after": [
+     "Q9161"
+    ],
     "status": "potvrdjeno",
     "sources": [
      "wp-zmaj-jovina"
@@ -19434,7 +19588,9 @@
     "name": "Улица краља Петра I",
     "from": 1944,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q211827"
+    ],
     "status": "potvrdjeno",
     "note": "Кратко после ослобођења.",
     "sources": [
@@ -19445,7 +19601,9 @@
     "name": "Mussolini utca (Бенита Мусолинија)",
     "from": 1941,
     "to": 1944,
-    "named_after": [],
+    "named_after": [
+     "Q23559"
+    ],
     "status": "potvrdjeno",
     "sources": [
      "wp-zmaj-jovina"
@@ -19455,7 +19613,9 @@
     "name": "Улица краља Петра I",
     "from": 1918,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q211827"
+    ],
     "status": "potvrdjeno",
     "sources": [
      "wp-zmaj-jovina"
@@ -19465,7 +19625,9 @@
     "name": "Kossuth Lajos utca",
     "from": null,
     "to": 1918,
-    "named_after": [],
+    "named_after": [
+     "Q157040"
+    ],
     "status": "potvrdjeno",
     "sources": [
      "wp-zmaj-jovina"
@@ -19519,7 +19681,9 @@
     "name": "Zmaj Jovánovics utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q362089"
+    ],
     "sources": [
      "andric-2022"
     ],
@@ -19529,7 +19693,7 @@
   ]
  },
  "novi-sad/zmaj-ognjena-vuka": {
-  "batch": 5,
+  "batch": 6,
   "history_status": "partial",
   "periods": [
    {
@@ -19548,7 +19712,9 @@
     "name": "Liszt Ferenc utca",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q41309"
+    ],
     "sources": [
      "andric-2022"
     ],
