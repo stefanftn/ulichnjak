@@ -44,9 +44,12 @@ function kindOf(props) {
   if (props.highway === 'pedestrian') return 'Пешачка зона';
   return 'Улица';
 }
-function years(p) {
+// former: for a former name an open end means "unknown", not "until today"
+function years(p, former = false) {
   if (p.from == null && p.to == null) return 'период непознат';
-  return `${p.from ?? '?'} - ${p.to ?? 'данас'}`;
+  if (former && p.to == null) return `од ${p.from}`;
+  if (p.from == null) return `до ${p.to}`;
+  return `${p.from} - ${p.to ?? 'данас'}`;
 }
 
 // ---------- URL state: #city=<id>&street=<street_id> ----------
@@ -258,7 +261,7 @@ async function renderCard() {
       html += `<section class="section"><h3>${T('Ранији називи')}</h3><ol class="timeline">`;
       periods.slice(1).forEach((per) => {
         html += `<li>
-          <div class="tl-years">${T(years(per))}</div>
+          <div class="tl-years">${T(years(per, true))}</div>
           <div class="tl-name">${T(per.name)}</div>
           <div class="tl-after" data-after="${esc((per.named_after || []).join(','))}"></div>
           ${per.note ? `<div class="tl-note">${T(per.note)}</div>` : ''}
