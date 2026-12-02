@@ -25,6 +25,8 @@ Status: **batch 4 done.** Next: batch 4b / 3b. Streets fetched: 914 (OSM relatio
 | 3b | more Serbian/Yugoslav-era names (1918–1941, 1944–1990s) — sources: Mirosavljević „Бревијар“ (offline), „Нови Сад некад и сад“, 021.rs news; women: Јаковљевић Шевић 2020 | todo | |
 | 4 | 101 unknown people: sr.wikipedia full-text search (`wikipedia_queries.tsv` → `wikipedia_search.json`, `batch4.py`); 11 identified by exact article match (only Вера Павловић confirmed by the article; others `nepotvrdjeno`), local person files `data/people/L-*.json` | done | see git log |
 | 4b | remaining 90 unknown people (no exact Wikipedia article): local news (021.rs, novisad.rs city assembly decisions), Службени лист Града Новог Сада | todo | |
+| 5 | explanations for 191 former names (translations of Hungarian/German names, places, inns), `batch5.py`; 80 namesake queries `СТАРИ: …` added to queries.tsv | done | see git log |
+| 6 | link former-name namesakes from `wikidata_search.json` (`СТАРИ:` keys), `batch5.py` + check by hand | todo | |
 | 3+ | local personalities and remaining streets, ~20–40 per batch | todo | |
 
 ## Open questions
