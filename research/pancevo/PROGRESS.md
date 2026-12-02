@@ -44,6 +44,7 @@ Ambiguous or not found (need web research): Божидар Вујић, Бора 
 | 8 | short explanations of 62 former names (translations of German/Hungarian names, descriptive and temporary names, likely namesakes), `batch8.py`; person queries `СТАРИ: …` added to queries.tsv for linking (Mercy, Korvin, Gisela, Coronini, Petőfi…) | done | see git log |
 | 9 | 12 former names linked to namesakes (Мерси, Матија Корвин, Гизела, Коронини, Петефи, Кумановска битка, Св. Флоријан), `batch8.py link` | done | see git log |
 | 10 | still unexplained former names: Громонова, Симе Чабраје, Мите Богојевског, Georg Daxner Gasse, Anton Hauber Gasse, Almasi utca | todo | |
+| 11 | 6 local namesakes still unknown (Бора Радић, Борислав Шипош, Ђура Николајевић, Иво Курјачки, Јовица Безуљевић, Светозар Шемић): web search 2 Dec 2026 found nothing usable (only a school „Бора Радић“ in Баваниште, not enough to identify him); needs Pančevac archive, city assembly decisions or Narodni muzej Pančevo | todo | |
 | 5 | rest of staropancevo.rs (offset 100000): Код пет шева→Максима Горког, Паунова→Моше Пијаде, Frucht Gasse→6. октобра, Црквена→Браће Јовановића, Старчевачка→Жарка Зрењанина, Велика пијаца/Главни трг→Трг краља Петра I, Новосељански пут→Ослобођења, Parade/Coronini Platz→Трг слободе (`batch5.py`) | done | see git log |
 
 ## Notes for next batches

@@ -83,7 +83,7 @@ def main():
             per.update(named_after=[], sources=['osm-naziv'], status='nepotvrdjeno', note=DESC[name])
         elif name in queries:
             per.update(named_after=[], sources=['osm-naziv'], status='nepotvrdjeno',
-                       note=f'Назив по особи {queries[name]}; ко је била ова особа још није истражено.')
+                       note=f'Улица носи име особе: {queries[name]}. Више података о овој особи још немамо.')
             unknown.append(name)
         else:
             print('NO DECISION:', name)

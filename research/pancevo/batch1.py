@@ -61,7 +61,7 @@ MENTIONED_2019 = {'Кајмакчаланска', 'Коларчева', 'Сте�
 
 # Decisions for streets WITHOUT an OSM etymology tag.
 # value: (named_after list, status, note) ; status 'p' = potvrdjeno (only with wp-lista or another real source), 'n' = nepotvrdjeno
-LOCAL_UNKNOWN = 'Назив по особи {}; ко је била ова особа још није истражено.'
+LOCAL_UNKNOWN = 'Улица носи име особе: {}. Више података о овој особи још немамо.'
 D = {}
 def person(name, qid, note=None): D[name] = ([qid] if qid else [], 'n', note)
 def desc(name, note): D[name] = ([], 'n', note)
