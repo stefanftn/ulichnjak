@@ -83,6 +83,12 @@ body.card-open .legend { display: none; }
   background: var(--bg); border-radius: var(--radius); overflow: auto; box-shadow: var(--shadow); overscroll-behavior: contain;
 }
 .card[hidden] { display: none; }
+.card { animation: card-in-side .28s cubic-bezier(.2, .8, .2, 1); transition: max-height .25s ease, transform .2s ease; }
+@keyframes card-in-side { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
+@keyframes card-in-up { from { transform: translateY(40%); } to { transform: none; } }
+@keyframes fade-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.search-results:not([hidden]) { animation: fade-in .15s ease-out; }
+.section { animation: fade-in .25s ease-out both; }
 .card-handle { display: none; }
 .card-close {
   position: absolute; top: 12px; right: 12px; z-index: 2; width: 36px; height: 36px; border: 0; border-radius: 50%;
@@ -152,7 +158,10 @@ body.card-open .legend { display: none; }
 .empty-state { font-size: 14px; line-height: 1.5; color: var(--muted); }
 .osm-hint { margin-top: 10px; color: var(--ink); }
 
-.loading { position: fixed; inset: 0; display: grid; place-items: center; background: var(--bg); z-index: 50; color: var(--muted); font-weight: 600; }
+.loading { position: fixed; inset: 0; display: flex; flex-direction: column; gap: 14px; align-items: center; justify-content: center; background: var(--bg); z-index: 50; color: var(--muted); font-weight: 600; }
+.loading .logo { width: 56px; height: 56px; border-radius: 18px; font-size: 28px; animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(.92); opacity: .75; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .loading[hidden] { display: none; }
 
 /* Map controls */
@@ -173,9 +182,12 @@ body.card-open .legend { display: none; }
   .legend { left: 10px; right: 10px; bottom: 20px; max-width: none; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .legend::-webkit-scrollbar { display: none; }
   .card {
-    top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 72vh; border-radius: 24px 24px 0 0;
-    padding-bottom: env(safe-area-inset-bottom);
+    top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 58vh; border-radius: 24px 24px 0 0;
+    padding-bottom: env(safe-area-inset-bottom); animation: card-in-up .3s cubic-bezier(.2, .8, .2, 1);
   }
+  .card.expanded { max-height: calc(100vh - 80px - env(safe-area-inset-top)); }
+  .card.dragging { transition: none; }
+  .card-hero { touch-action: none; cursor: grab; }
   .card-handle {
     display: block; position: absolute; z-index: 2; top: 8px; left: 50%; transform: translateX(-50%);
     width: 40px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .5);

@@ -219,7 +219,9 @@ function selectStreet(id, { fly = true } = {}) {
 function closeCard() {
   if (state.selected) map.setFeatureState(featureRef(state.selected), { selected: false });
   state.selected = null;
-  document.getElementById('card').hidden = true;
+  const card = document.getElementById('card');
+  card.hidden = true;
+  card.classList.remove('expanded');
   document.body.classList.remove('card-open');
   writeHash();
 }
@@ -429,6 +431,38 @@ function applyScript() {
   if (!resultsEl.hidden) runSearch();
 }
 document.getElementById('cardClose').addEventListener('click', closeCard);
+
+// Phone bottom sheet: drag the header up to expand, down to collapse or close
+(() => {
+  const card = document.getElementById('card');
+  let startY = null;
+  let dy = 0;
+  const isSheet = () => window.matchMedia('(max-width: 700px)').matches;
+  card.addEventListener('pointerdown', (e) => {
+    if (!isSheet() || !e.target.closest('.card-hero, .card-handle') || e.target.closest('button, a')) return;
+    startY = e.clientY;
+    dy = 0;
+    card.classList.add('dragging');
+    card.setPointerCapture(e.pointerId);
+  });
+  card.addEventListener('pointermove', (e) => {
+    if (startY == null) return;
+    dy = e.clientY - startY;
+    card.style.transform = dy > 0 ? `translateY(${dy}px)` : '';
+  });
+  const end = () => {
+    if (startY == null) return;
+    startY = null;
+    card.classList.remove('dragging');
+    card.style.transform = '';
+    if (dy < -40) card.classList.add('expanded');
+    else if (dy > 120 && !card.classList.contains('expanded')) closeCard();
+    else if (dy > 40) card.classList.remove('expanded');
+    else if (Math.abs(dy) < 5) card.classList.toggle('expanded');
+  };
+  card.addEventListener('pointerup', end);
+  card.addEventListener('pointercancel', end);
+})();
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.activeElement !== searchEl) closeCard(); });
 
 function updateStats() {
