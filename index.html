@@ -28,6 +28,12 @@
 
   <main id="map" aria-label="Mapa"></main>
 
+  <button id="nearMe" class="near-me" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
+    <span data-t="Око мене">Око мене</span>
+  </button>
+  <div id="toast" class="toast" role="status" hidden></div>
+
   <div class="legend" id="legend">
     <span class="chip"><i class="dot sw-history"></i><span data-t="Стари називи">Стари називи</span></span>
     <span class="chip"><i class="dot sw-current"></i><span data-t="Познато порекло">Познато порекло</span></span>

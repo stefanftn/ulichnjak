@@ -164,6 +164,27 @@ body.card-open .legend { display: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .loading[hidden] { display: none; }
 
+/* "Oko mene" button and toast */
+.near-me {
+  position: fixed; z-index: 6; right: 12px; bottom: 34px; display: inline-flex; align-items: center; gap: 8px;
+  height: 48px; padding: 0 18px 0 14px; border: 0; border-radius: 24px; background: var(--surface); color: var(--primary);
+  font: 700 15px var(--sans); box-shadow: var(--shadow); cursor: pointer;
+}
+.near-me svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; }
+.near-me[aria-pressed="true"] { background: var(--primary); color: #fff; }
+.near-me.busy svg { animation: pulse 1s ease-in-out infinite; }
+.toast {
+  position: fixed; z-index: 45; left: 50%; top: calc(84px + env(safe-area-inset-top)); transform: translateX(-50%);
+  max-width: min(92vw, 420px); padding: 10px 16px; border-radius: 16px; background: var(--ink); color: #fff;
+  font-size: 14px; line-height: 1.4; box-shadow: var(--shadow); animation: fade-in .2s ease-out; text-align: center;
+}
+.toast[hidden] { display: none; }
+.here-badge {
+  display: inline-flex; align-items: center; gap: 6px; margin-bottom: 10px; padding: 4px 10px; border-radius: 12px;
+  background: #fff; color: var(--primary); font-size: 12.5px; font-weight: 700;
+}
+.here-badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #2f7df6; box-shadow: 0 0 0 3px rgba(47, 125, 246, .25); }
+
 /* Map controls */
 .maplibregl-ctrl-group { border-radius: 14px !important; box-shadow: var(--shadow) !important; overflow: hidden; }
 .maplibregl-ctrl-group button { width: 40px !important; height: 40px !important; }
@@ -179,6 +200,8 @@ body.card-open .legend { display: none; }
   .brand-city { display: none; }
   .city-picker { max-width: 120px; }
   .maplibregl-ctrl-top-right { top: calc(72px + env(safe-area-inset-top)); right: 0; }
+  .near-me { right: 10px; bottom: 64px; }
+  body.card-open .near-me { display: none; }
   .legend { left: 10px; right: 10px; bottom: 20px; max-width: none; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .legend::-webkit-scrollbar { display: none; }
   .card {

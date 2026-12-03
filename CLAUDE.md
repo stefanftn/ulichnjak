@@ -51,7 +51,7 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 | 3 | Vremenski klizač (mapa prikazuje nazive važeće u izabranoj godini) | — |
 | 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | — |
 | 5 | Tematske šetnje (ruta na mapi + tekst) | — |
-| 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | — |
+| 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | gotovo na grani `feature/location`: dugme „Oko mene“, plava tačka, najbliža ulica do 60 m otvara karticu sa oznakom „Ovde si sada“, praćenje dok hodaš (provera na ~15 m), sam prelazi u drugi grad (bbox iz build-ovanog `cities.json`) |
 
 ## Gradovi
 

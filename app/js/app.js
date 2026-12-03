@@ -109,7 +109,6 @@ const map = new maplibregl.Map({
   attributionControl: { compact: true, customAttribution: `<a href="#" id="aboutLink">${toLatin('О пројекту и изворима')}</a>` },
 });
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-map.addControl(new maplibregl.GeolocateControl({ trackUserLocation: false }), 'top-right');
 
 const baseLabelLayers = [];
 function rememberBaseLabels() {
@@ -243,7 +242,7 @@ async function renderCard() {
   const body = document.getElementById('cardBody');
 
   const hint = { history: 'Познати су и стари називи', current: 'Познато порекло назива', none: 'Још није истражено' }[streetStatus(id)];
-  let html = `<div class="card-hero"><div class="street-plate">${T(current?.name || s.name)}</div>
+  let html = `<div class="card-hero">${state.here === id ? `<div class="here-badge">${T('Овде си сада')}</div>` : ''}<div class="street-plate">${T(current?.name || s.name)}</div>
     <div class="hero-meta"><span>${T(kindOf(props))}</span><span>${T(state.city.name)}</span><span>${T(hint)}</span></div></div>`;
 
   if (!entry) {
@@ -512,7 +511,158 @@ document.getElementById('aboutClose').addEventListener('click', () => document.g
 });
 
 // Hooks for automated tests (tests/smoke.mjs)
+// ---------- "Oko mene": where am I and why is this street called like that ----------
+const nearMeBtn = document.getElementById('nearMe');
+const toastEl = document.getElementById('toast');
+const near = { watch: null, follow: true, pos: null, lastCheck: null };
+let toastTimer = null;
+
+function toast(msg, ms = 4000) {
+  toastEl.textContent = t(msg);
+  toastEl.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toastEl.hidden = true; }, ms);
+}
+
+function meters(a, b) {
+  const R = 6371000, rad = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * rad, dLon = (b[0] - a[0]) * rad;
+  const x = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+}
+
+function setMeOnMap(lngLat, accuracy) {
+  const data = { type: 'FeatureCollection', features: [{ type: 'Feature', properties: { acc: accuracy || 0 }, geometry: { type: 'Point', coordinates: lngLat } }] };
+  if (map.getSource('me')) { map.getSource('me').setData(data); return; }
+  map.addSource('me', { type: 'geojson', data });
+  // accuracy halo: radius in pixels from meters at the current zoom and latitude
+  const k = 40075016.686 * Math.cos((lngLat[1] * Math.PI) / 180); // meters per pixel = k / 2^(zoom + 9)
+  const px = (z) => ['max', 12, ['*', ['get', 'acc'], 2 ** (z + 9) / k]];
+  map.addLayer({ id: 'me-halo', type: 'circle', source: 'me', paint: {
+    'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 10, px(10), 22, px(22)], 'circle-color': '#2f7df6', 'circle-opacity': 0.12 } });
+  map.addLayer({ id: 'me-dot', type: 'circle', source: 'me', paint: { 'circle-radius': 7, 'circle-color': '#2f7df6', 'circle-stroke-color': '#fff', 'circle-stroke-width': 3 } });
+}
+function removeMe() {
+  for (const id of ['me-dot', 'me-halo']) if (map.getLayer(id)) map.removeLayer(id);
+  if (map.getSource('me')) map.removeSource('me');
+}
+
+// Nearest rendered street to a point, in meters (works for geojson and pmtiles cities)
+function nearestStreet(lngLat) {
+  const p = map.project(lngLat);
+  const r = 80;
+  const feats = map.queryRenderedFeatures([[p.x - r, p.y - r], [p.x + r, p.y + r]], { layers: ['streets-hit'] });
+  const mpp = (40075016.686 * Math.cos((lngLat[1] * Math.PI) / 180)) / 2 ** (map.getZoom() + 9);
+  let best = null;
+  const segDist = (a, b) => {
+    const dx = b.x - a.x, dy = b.y - a.y;
+    const k = dx || dy ? Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / (dx * dx + dy * dy))) : 0;
+    return Math.hypot(a.x + k * dx - p.x, a.y + k * dy - p.y);
+  };
+  for (const f of feats) {
+    const lines = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates;
+    for (const line of lines) {
+      const pts = line.map((c) => map.project(c));
+      for (let i = 1; i < pts.length; i++) {
+        const d = segDist(pts[i - 1], pts[i]) * mpp;
+        if (!best || d < best.d) best = { id: f.properties.street_id, d };
+      }
+    }
+  }
+  return best;
+}
+
+function cityAt(lngLat) {
+  return state.cities.find((c) => c.bbox && lngLat[0] >= c.bbox[0] && lngLat[0] <= c.bbox[2] && lngLat[1] >= c.bbox[1] && lngLat[1] <= c.bbox[3]);
+}
+
+async function locate(lngLat) {
+  const here = cityAt(lngLat);
+  if (!here) {
+    toast('Ван си градова које Уличњак покрива.');
+    map.easeTo({ center: lngLat, zoom: Math.max(map.getZoom(), 14), duration: 600 });
+    return;
+  }
+  if (here.id !== state.city.id) {
+    toast(`Прелазим на град ${here.name}.`, 2500);
+    await switchCity(here.id);
+    for (const id of ['me-halo', 'me-dot']) if (map.getLayer(id)) map.moveLayer(id);
+  }
+  const mobile = window.innerWidth <= MOBILE_MAX;
+  map.jumpTo({ center: lngLat, zoom: 17, padding: mobile ? { top: 0, bottom: window.innerHeight * 0.45, left: 0, right: 0 } : { top: 0, bottom: 0, left: 420, right: 0 } });
+  await new Promise((res) => (map.loaded() && !map.isMoving() ? res() : map.once('idle', res)));
+  checkStreet(lngLat);
+}
+
+function checkStreet(lngLat) {
+  near.lastCheck = lngLat;
+  const best = nearestStreet(lngLat);
+  if (!best || best.d > 60) {
+    if (state.here) { state.here = null; if (state.selected) renderCard(); }
+    toast('Не налазиш се у некој од улица на мапи.');
+    return;
+  }
+  if (best.id === state.here && state.selected === best.id) return;
+  state.here = best.id;
+  selectStreet(best.id, { fly: false });
+}
+
+function onPosition(pos) {
+  const lngLat = [pos.coords.longitude, pos.coords.latitude];
+  const first = !near.pos;
+  near.pos = lngLat;
+  nearMeBtn.classList.remove('busy');
+  setMeOnMap(lngLat, pos.coords.accuracy);
+  if (first) { locate(lngLat); return; }
+  if (near.follow) map.easeTo({ center: lngLat, duration: 500 });
+  // While walking: re-check the street every ~15 m
+  if (!near.lastCheck || meters(near.lastCheck, lngLat) > 15) {
+    if (cityAt(lngLat)?.id === state.city.id) {
+      map.once('idle', () => {
+        // only when the position is on screen (the user may have moved the map away)
+        const p = map.project(lngLat), c = map.getCanvas();
+        if (p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight) checkStreet(lngLat);
+      });
+    }
+  }
+}
+
+function onPositionError(err) {
+  stopNearMe();
+  toast(err.code === 1 ? 'Дозволи приступ локацији у подешавањима прегледача.' : 'Локација тренутно није доступна.');
+}
+
+function startNearMe() {
+  if (!('geolocation' in navigator)) { toast('Овај уређај не подржава локацију.'); return; }
+  near.follow = true;
+  near.pos = null;
+  near.lastCheck = null;
+  nearMeBtn.setAttribute('aria-pressed', 'true');
+  nearMeBtn.classList.add('busy');
+  near.watch = navigator.geolocation.watchPosition(onPosition, onPositionError, { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 });
+}
+function stopNearMe() {
+  if (near.watch != null) navigator.geolocation.clearWatch(near.watch);
+  near.watch = null;
+  near.pos = null;
+  nearMeBtn.setAttribute('aria-pressed', 'false');
+  nearMeBtn.classList.remove('busy');
+  removeMe();
+  if (state.here) { state.here = null; if (state.selected) renderCard(); }
+}
+nearMeBtn.addEventListener('click', () => (near.watch != null ? stopNearMe() : startNearMe()));
+// Moving the map by hand stops following (the dot stays)
+map.on('dragstart', () => { near.follow = false; });
+
 window.__ulichnjak = {
+  // a point in the middle of a rendered segment of the street (for the "Oko mene" test)
+  pointOnStreet(id) {
+    const f = map.queryRenderedFeatures({ layers: ['streets-line'] }).find((x) => x.properties.street_id === id);
+    if (!f) return null;
+    const line = f.geometry.type === 'LineString' ? f.geometry.coordinates : f.geometry.coordinates[0];
+    const i = Math.max(1, Math.floor(line.length / 2));
+    return [(line[i - 1][0] + line[i][0]) / 2, (line[i - 1][1] + line[i][1]) / 2];
+  },
   get ready() { return state.ready; },
   get city() { return state.city?.id; },
   get cities() { return state.cities.map((c) => c.id); },
