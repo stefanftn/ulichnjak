@@ -2,7 +2,7 @@
 """Batch 2 for Pančevo: FORMER names.
 
 Sources: sr.wikipedia „Списак улица у Панчеву“ (revision 31603342, CC BY-SA), OSM old_name tags,
-news about the 2017–2019 renamings, and staropancevo.rs (archival first mentions).
+news about the 2017-2019 renamings, and staropancevo.rs (archival first mentions).
 Periods from the Wikipedia list with explicit years are marked confirmed; undated ones unconfirmed.
 
 Run from the repo root after batch1.py: python3 research/pancevo/batch2.py
@@ -15,12 +15,12 @@ CITY = ROOT / 'data/cities/pancevo'
 BATCH = 2
 
 SOURCES = {
-    'osm-old': {'title': 'OpenStreetMap — ознака old_name', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
+    'osm-old': {'title': 'OpenStreetMap - ознака old_name', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
     '021-2019': {'title': 'Pančevo briše Štrosmajerovu, dobija Lalošku ulicu', 'author': '021.rs / 013info', 'year': 2019,
                  'url': 'https://www.021.rs/info/vojvodina/212645/pancevo-brise-strosmajerovu-dobija-lalosku-ulicu', 'type': 'clanak'},
     'tportal-2019': {'title': 'Banatski Hrvati prosvjeduju zbog promjene naziva ulica u Pančevu', 'author': 'tportal.hr', 'year': 2019,
                      'url': 'https://www.tportal.hr/vijesti/clanak/banatski-hrvati-prosvjeduju-zbog-promjene-naziva-ulica-u-pancevu-20190530', 'type': 'clanak'},
-    'staropancevo': {'title': 'ArhiVesnik — pančevačke vesti iz daleke prošlosti', 'author': 'Staro Pančevo',
+    'staropancevo': {'title': 'ArhiVesnik - pančevačke vesti iz daleke prošlosti', 'author': 'Staro Pančevo',
                      'url': 'https://staropancevo.rs/a', 'type': 'web'},
 }
 
@@ -52,7 +52,7 @@ H = {
         P('Народног фронта', 1946, None, note='Крај периода није наведен у извору.'),
         P('Војводе Мишића', 1944, 1946, ['Q1138038']),
         P('Franz List Gasse', 1941, 1944, ['Q41309']),
-        P('Деакова', 1918, 1921, ['Q508823'], note='Период 1921–1941 није наведен у извору.'),
+        P('Деакова', 1918, 1921, ['Q508823'], note='Период 1921-1941 није наведен у извору.'),
         P('Deák utcza / Deak Gasse / Деакова улица', 1891, 1918, ['Q508823']),
         P('Krebs Gasse', 1855, 1891)]),
     'Војводе Радомира Путника': (None, None, None, [
@@ -85,7 +85,7 @@ H = {
         P('Sieben Schwaben Gasse', 1822, 1855, src=['wp-lista', 'staropancevo'],
           note='„Седам Шваба“; улица се помиње већ у вези са пожаром из 1818.')]),
     'Кнеза Михаила Обреновића': (None, None, None, [P('Пролетерских бригада', after=['Q12757918'], note='Период није наведен у извору.')]),
-    'Косовска': (1944, 'Исти назив улица је носила и 1921–1941.', W, [
+    'Косовска': (1944, 'Исти назив улица је носила и 1921-1941.', W, [
         P('Georg Daxner Gasse', 1941, 1944), P('Косовска', 1921, 1941, ['Q1231']),
         P('Валеријина', 1918, 1921, ['Q234002']),
         P('Valerija utcza / Valerija Gasse / Валеријина улица', 1891, 1918, ['Q234002'])]),
@@ -118,7 +118,7 @@ H = {
         P('Kleiner Platz', None, None, src=['staropancevo'], status='potvrdjeno', note='Мали трг; у званичним документима први пут се помиње 1822.')]),
     'Хаџи Проданова': (None, None, None, [P('Лава Толстоја', after=['Q7243'], note='Период није наведен у извору.')]),
     'Цара Душана': (1946, None, W, [
-        P('Цара Душана – доња', 1944, 1946, ['Q207303']), P('Mercy Gasse', 1941, 1944), P('Цара Душана – доња', 1921, 1941, ['Q207303']),
+        P('Цара Душана - доња', 1944, 1946, ['Q207303']), P('Mercy Gasse', 1941, 1944), P('Цара Душана - доња', 1921, 1941, ['Q207303']),
         P('Мерцијева', 1918, 1921), P('Merczy utcza / Mercy Gasse / Мерцијева улица', 1891, 1918), P('Drei Jäger Gasse', 1855, 1891)]),
     'Цара Лазара': (1944, None, W, [
         P('Adam Müller Gutenbrunn Gasse', 1941, 1944, ['Q79061']), P('Цара Лазара', 1921, 1941, ['Q310197']),
@@ -150,7 +150,7 @@ H = {
     'Драгутина Илкића Бирте': (None, 'Према изворима, улица је добила ово име уместо Улице Матије Гупца (одлука комисије из 2017, у поступку 2019).',
                                ['pancevocity-2017', 'tportal-2019'], [
         P('Матије Гупца', None, None, ['Q715968'], src=['pancevocity-2017', 'tportal-2019'], status='potvrdjeno',
-          note='Година промене није сигурна (2017–2019).')]),
+          note='Година промене није сигурна (2017-2019).')]),
 }
 
 

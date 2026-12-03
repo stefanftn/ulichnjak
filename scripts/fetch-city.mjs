@@ -211,3 +211,5 @@ if (!onlyWikidata) {
 const qids = new Set((streets?.features || []).map((f) => f.properties.osm_etymology_wikidata).filter(Boolean).flatMap((v) => v.split(';')));
 for (const s of Object.values(names)) for (const p of s.periods || []) for (const q of p.named_after || []) qids.add(q);
 await fetchWikidata(qids);
+// 4) Lead paragraphs from sr.wikipedia for the people/terms in the cache
+await import('./wikipedia-extracts.mjs');

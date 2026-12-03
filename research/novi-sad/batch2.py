@@ -2,7 +2,7 @@
 """Batch 2 for Novi Sad: former Hungarian/German street names from E. Andrić (2022), see andric2022.tsv.
 
 Every former name is added as an older period without years (the paper does not date individual renamings;
-most Hungarian names are from 1867–1918 or 1941–1944). Status is unconfirmed because the list was extracted
+most Hungarian names are from 1867-1918 or 1941-1944). Status is unconfirmed because the list was extracted
 through a summarising tool and needs checking against the paper.
 
 Run from the repo root: python3 research/novi-sad/batch2.py
@@ -17,8 +17,8 @@ BATCH = 2
 SRC = 'andric-2022'
 SOURCE = {SRC: {'title': 'Мађарски називи улица у Новом Саду', 'author': 'Едита Андрић, Годишњак Филозофског факултета у Новом Саду XLVII-2',
                 'year': 2022, 'url': 'https://doi.org/10.19090/gff.2022.2.253-276', 'type': 'clanak'}}
-NOTE_HU = 'Мађарски назив (из периода 1867–1918 или 1941–1944); тачне године нису наведене у извору.'
-NOTE_DE = 'Назив из периода окупације 1941–1944 (према извору); тачне године нису наведене.'
+NOTE_HU = 'Мађарски назив (из периода 1867-1918 или 1941-1944); тачне године нису наведене у извору.'
+NOTE_DE = 'Назив из периода окупације 1941-1944 (према извору); тачне године нису наведене.'
 GERMAN = {'Beethoven utca', 'Goethe utca', 'Schiller utca', 'Hitler Adolf utca', 'Göring utca', 'Mussolini utca'}
 
 

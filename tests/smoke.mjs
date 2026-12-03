@@ -3,7 +3,7 @@
 // Usage: node tests/smoke.mjs <siteDir>
 //
 // For every city it checks that the map loads, streets are rendered, clicking (selecting) a street opens the card,
-// switching Cyrillic/Latin works and nothing is logged to the console as an error.
+// search results stay on top, no Cyrillic or long dashes reach the screen and nothing is logged to the console as an error.
 // The external basemap is replaced by an empty style so the test does not depend on third-party servers.
 // Env: CHROME_PATH to use an installed Chrome instead of Playwright's Chromium.
 import http from 'node:http';
@@ -82,12 +82,41 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       const CYRILLIC = /[Ѐ-ӿ]/;
       const visible = await page.evaluate(() => document.body.innerText);
       if (CYRILLIC.test(visible)) fail(`${label}: Cyrillic text in the UI near "${visible.match(/\S*[Ѐ-ӿ]\S*/)[0]}"`);
+      if (/[\u2013\u2014]/.test(visible)) fail(`${label}: long dash in the UI near "${visible.match(/.{0,20}[\u2013\u2014].{0,20}/)[0]}"`);
       const plate2 = plate;
+
+      // Search results must be drawn above the open card
+      await page.fill('#search', plate2.slice(0, 4));
+      await page.waitForSelector('#searchResults li[data-id]', { timeout: 5000 });
+      const onTop = await page.evaluate(() => {
+        const r = document.querySelector('#searchResults li[data-id]').getBoundingClientRect();
+        return !!document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.closest('#searchResults');
+      });
+      if (!onTop) fail(`${label}: search results are covered by another element`);
+      await page.fill('#search', '');
 
       // Search finds the selected street
       await page.click('#card .card-close');
       await page.fill('#search', plate2.slice(0, 4));
       await page.waitForSelector('#searchResults li[data-id]', { timeout: 5000 }).catch(() => fail(`${label}: search returned nothing for "${plate2.slice(0, 4)}"`));
+
+      // "Oko mene": a GPS position on a street opens that street's card with the "you are here" badge
+      await page.fill('#search', '');
+      const pt = await page.evaluate((id) => { window.__ulichnjak.select(id); return null; }, first)
+        .then(() => page.waitForTimeout(1200))
+        .then(() => page.evaluate((id) => window.__ulichnjak.pointOnStreet(id), first));
+      if (!pt) fail(`${label}: could not find a point on "${first}" for the location test`);
+      else {
+        await page.click('#card .card-close');
+        await context.grantPermissions(['geolocation']);
+        await context.setGeolocation({ longitude: pt[0], latitude: pt[1], accuracy: 10 });
+        await page.click('#nearMe');
+        await page.waitForSelector('#card:not([hidden]) .here-badge', { timeout: 10000 })
+          .catch(() => fail(`${label}: "Oko mene" did not open the card of the street at the user's position`));
+        await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-near-me.png`) });
+        await page.click('#card .card-close');
+        if (await page.isVisible('#nearMe')) await page.click('#nearMe');
+      }
 
       await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}.png`) });
       const relevant = errors.filter((e) => !/favicon|Failed to load resource.*(204|commons)/i.test(e));

@@ -1,6 +1,6 @@
 {
  "pancevo/6-oktobra": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -23,7 +23,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 3. децембра 1861."
+    "note": "Немачки: Житна улица, по житној пијаци. Помиње се 3. децембра 1861."
    }
   ]
  },
@@ -63,7 +63,7 @@
   ]
  },
  "pancevo/aksentija-maksimovica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -87,7 +87,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Један од назива по годишњим добима."
    },
    {
     "name": "Herbst Gasse",
@@ -97,7 +98,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Јесења улица."
    },
    {
     "name": "Јесења",
@@ -107,7 +109,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Један од назива по годишњим добима."
    }
   ]
  },
@@ -131,7 +134,7 @@
   ]
  },
  "pancevo/augustinciceva": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -156,7 +159,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив по оближњем аеродрому фабрике авиона Утва. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -446,12 +449,12 @@
      "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Бора Радић; ко је била ова особа још није истражено."
+    "note": "Улица носи име особе: Бора Радић. Више података о овој особи још немамо."
    }
   ]
  },
  "pancevo/bore-stankovica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -476,7 +479,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив по насељу Стрелиште и положају уз пругу. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -512,7 +515,7 @@
      "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Борислав Шипош; ко је била ова особа још није истражено."
+    "note": "Улица носи име особе: Борислав Шипош. Више података о овој особи још немамо."
    }
   ]
  },
@@ -606,7 +609,7 @@
   ]
  },
  "pancevo/brace-jovanovica": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -631,7 +634,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 11. новембра 1870."
+    "note": "Назив по цркви у улици. Помиње се 11. новембра 1870."
    }
   ]
  },
@@ -710,7 +713,7 @@
   ]
  },
  "pancevo/bratstva-jedinstva": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -730,12 +733,14 @@
     "name": "Спољна Петефијева",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q81219"
+    ],
     "sources": [
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1968."
+    "note": "Наставак Петефијеве улице, назване по мађарском песнику Шандору Петефију. Према извору, назив је коришћен пре 1968."
    }
   ]
  },
@@ -776,7 +781,7 @@
   ]
  },
  "pancevo/cara-dusana": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -793,7 +798,7 @@
     "status": "potvrdjeno"
    },
    {
-    "name": "Цара Душана – доња",
+    "name": "Цара Душана - доња",
     "from": 1944,
     "to": 1946,
     "named_after": [
@@ -808,14 +813,17 @@
     "name": "Mercy Gasse",
     "from": 1941,
     "to": 1944,
-    "named_after": [],
+    "named_after": [
+     "Q111993"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Мерцијева улица, по грофу Клаудију Флоримунду Мерсију, управнику Баната у XVIII веку."
    },
    {
-    "name": "Цара Душана – доња",
+    "name": "Цара Душана - доња",
     "from": 1921,
     "to": 1941,
     "named_after": [
@@ -830,21 +838,27 @@
     "name": "Мерцијева",
     "from": 1918,
     "to": 1921,
-    "named_after": [],
+    "named_after": [
+     "Q111993"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "По грофу Клаудију Флоримунду Мерсију, првом управнику Тамишког Баната (XVIII век)."
    },
    {
     "name": "Merczy utcza / Mercy Gasse / Мерцијева улица",
     "from": 1891,
     "to": 1918,
-    "named_after": [],
+    "named_after": [
+     "Q111993"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "По грофу Клаудију Флоримунду Мерсију, првом управнику Тамишког Баната."
    },
    {
     "name": "Drei Jäger Gasse",
@@ -854,12 +868,13 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Улица три ловца, вероватно по називу гостионице."
    }
   ]
  },
  "pancevo/cara-lazara": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -918,18 +933,20 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Википедија исти стари назив наводи и за Карађорђеву улицу; треба проверити."
+    "note": "Мађарски: Краљева улица. Википедија исти стари назив наводи и за Карађорђеву улицу; треба проверити."
    },
    {
     "name": "Floriani Gasse",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q298845"
+    ],
     "sources": [
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Помиње се 1855. Википедија исти назив наводи и за Карађорђеву улицу."
+    "note": "Немачки: Флоријанова улица, по Светом Флоријану, заштитнику од пожара. Помиње се 1855. Википедија исти назив наводи и за Карађорђеву улицу."
    }
   ]
  },
@@ -973,7 +990,7 @@
   ]
  },
  "pancevo/crnogorska": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -998,12 +1015,12 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1969."
+    "note": "Назив по старом насипу. Према извору, назив је коришћен пре 1969."
    }
   ]
  },
  "pancevo/cumiceva": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1039,7 +1056,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Један од назива по годишњим добима."
    },
    {
     "name": "Winter Gasse",
@@ -1049,7 +1067,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Зимска улица."
    },
    {
     "name": "Зимска",
@@ -1059,7 +1078,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Један од назива по годишњим добима."
    },
    {
     "name": "Tél utcza / Winter Gasse / Зимска улица",
@@ -1069,7 +1089,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Мађарски и немачки: Зимска улица."
    }
   ]
  },
@@ -1093,7 +1114,7 @@
   ]
  },
  "pancevo/cvijiceva": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1118,7 +1139,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: пети ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -1159,7 +1180,7 @@
   ]
  },
  "pancevo/delfe-ivanic": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1183,7 +1204,7 @@
      "osm-old"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према OpenStreetMap-у; период није познат."
+    "note": "Просек је пролаз између улица; назив по ружи. Према OpenStreetMap-у; период није познат."
    }
   ]
  },
@@ -1363,7 +1384,7 @@
      "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Ђура Николајевић; ко је била ова особа још није истражено."
+    "note": "Улица носи име особе: Ђура Николајевић. Више података о овој особи још немамо."
    }
   ]
  },
@@ -1493,7 +1514,7 @@
   ]
  },
  "pancevo/dr-sinise-stankovica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1518,12 +1539,12 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: трећи ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
  "pancevo/dr-svetislava-kasapinovica": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -1543,12 +1564,14 @@
     "name": "Корвинска",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q188634"
+    ],
     "sources": [
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Период није наведен у извору."
+    "note": "По Матији Корвину, угарском краљу из XV века. Период није наведен у извору."
    },
    {
     "name": "Schiffgasse",
@@ -1559,12 +1582,12 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се у предрачуну за калдрмисање из 1835."
+    "note": "Немачки: Бродска улица, по бродовима и пристаништу на Тамишу. Помиње се у предрачуну за калдрмисање из 1835."
    }
   ]
  },
  "pancevo/dr-vase-bogdanova": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1577,7 +1600,7 @@
      "wp-lista"
     ],
     "status": "potvrdjeno",
-    "note": "Васа Богданов (1902–1967), историчар."
+    "note": "Васа Богданов (1902-1967), историчар."
    },
    {
     "name": "Стрелиште III ред",
@@ -1588,7 +1611,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: трећи ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -1628,7 +1651,7 @@
   ]
  },
  "pancevo/dragomira-kranjcevica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1653,7 +1676,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: пети ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -1924,7 +1947,7 @@
   ]
  },
  "pancevo/gorana-kovacica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -1949,7 +1972,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив по оближњем аеродрому фабрике авиона Утва. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -2065,7 +2088,7 @@
   ]
  },
  "pancevo/gunduliceva": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -2090,7 +2113,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: трећи ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -2215,7 +2238,7 @@
   ]
  },
  "pancevo/ibarska": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -2239,7 +2262,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Период није наведен у извору."
+    "note": "По реци Вардар. Период није наведен у извору."
    }
   ]
  },
@@ -2342,7 +2365,7 @@
   ]
  },
  "pancevo/isidore-sekulic": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -2367,12 +2390,12 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив у насељу Стрелиште, по положају између првог и седмог реда. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
  "pancevo/ivana-cankara": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -2397,12 +2420,12 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Период није наведен у извору."
+    "note": "Привремени назив: први ред у насељу Стрелиште, уз пругу. Период није наведен у извору."
    }
   ]
  },
  "pancevo/ive-andrica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -2427,7 +2450,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив у насељу Стрелиште, по положају између првог и седмог реда. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -2444,7 +2467,7 @@
      "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Иво Курјачки; ко је била ова особа још није истражено."
+    "note": "Улица носи име особе: Иво Курјачки. Више података о овој особи још немамо."
    }
   ]
  },
@@ -2688,7 +2711,7 @@
   ]
  },
  "pancevo/josifa-pancica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -2713,7 +2736,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: трећи ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -2856,7 +2879,7 @@
      "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Јовица Безуљевић; ко је била ова особа још није истражено."
+    "note": "Улица носи име особе: Јовица Безуљевић. Више података о овој особи још немамо."
    }
   ]
  },
@@ -2915,7 +2938,7 @@
   ]
  },
  "pancevo/karadjordjeva": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -2940,18 +2963,20 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Википедија исти стари назив наводи и за Улицу цара Лазара; треба проверити."
+    "note": "Мађарски: Краљева улица. Википедија исти стари назив наводи и за Улицу цара Лазара; треба проверити."
    },
    {
     "name": "Floriani Gasse",
     "from": 1855,
     "to": 1891,
-    "named_after": [],
+    "named_after": [
+     "Q298845"
+    ],
     "sources": [
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Википедија исти стари назив наводи и за Улицу цара Лазара; треба проверити."
+    "note": "Немачки: Флоријанова улица, по Светом Флоријану, заштитнику од пожара. Википедија исти стари назив наводи и за Улицу цара Лазара; треба проверити."
    },
    {
     "name": "Sieben Schwaben Gasse",
@@ -2963,7 +2988,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "„Седам Шваба“; улица се помиње већ у вези са пожаром из 1818."
+    "note": "Немачки: Улица седам Шваба, вероватно по гостионици; „Седам Шваба“ су ликови из познате немачке народне приче. „Седам Шваба“; улица се помиње већ у вези са пожаром из 1818."
    }
   ]
  },
@@ -3233,7 +3258,7 @@
      "wp-lista"
     ],
     "status": "potvrdjeno",
-    "note": "Исти назив улица је носила и 1921–1941."
+    "note": "Исти назив улица је носила и 1921-1941."
    },
    {
     "name": "Georg Daxner Gasse",
@@ -3895,7 +3920,7 @@
   ]
  },
  "pancevo/maksima-gorkog": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -3919,7 +3944,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 13. априла 1851."
+    "note": "Назив по гостионици „Код пет шева“. Помиње се 13. априла 1851."
    }
   ]
  },
@@ -4365,7 +4390,7 @@
   ]
  },
  "pancevo/milorada-bate-mihailovica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -4462,7 +4487,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Анђеоска улица, вероватно по гостионици или кући „Код анђела“."
    },
    {
     "name": "Türken Gasse",
@@ -4473,7 +4499,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Помиње се 1855."
+    "note": "Немачки: Турска улица. Помиње се 1855."
    }
   ]
  },
@@ -4717,7 +4743,7 @@
   ]
  },
  "pancevo/mite-topalovica": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -4737,11 +4763,14 @@
     "name": "Кумановска",
     "from": 1944,
     "to": 1946,
-    "named_after": [],
+    "named_after": [
+     "Q2346983"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "По граду Куманову и Кумановској бици 1912."
    },
    {
     "name": "Anton Hauber Gasse",
@@ -4757,11 +4786,14 @@
     "name": "Кумановска",
     "from": 1921,
     "to": 1941,
-    "named_after": [],
+    "named_after": [
+     "Q2346983"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "По граду Куманову и Кумановској бици 1912."
    },
    {
     "name": "Баторијева",
@@ -4771,7 +4803,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Вероватно по угарској племићкој породици Батори."
    },
    {
     "name": "Báthory utcza / Bathori Gasse / Баторијева улица",
@@ -4781,7 +4814,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Вероватно по угарској племићкој породици Батори."
    },
    {
     "name": "Rosmarin Gasse",
@@ -4915,7 +4949,7 @@
   ]
  },
  "pancevo/mose-pijade": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -4939,7 +4973,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 29. јануара 1854."
+    "note": "Назив по пауну, вероватно по гостионици. Помиње се 29. јануара 1854."
    }
   ]
  },
@@ -5055,7 +5089,7 @@
   ]
  },
  "pancevo/njegoseva": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -5091,7 +5125,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Улица код затвора (Stockhaus је стари назив за затвор)."
    }
   ]
  },
@@ -5337,7 +5372,7 @@
   ]
  },
  "pancevo/oslobodjenja": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -5360,7 +5395,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 18. јуна 1922."
+    "note": "Пут који је водио ка Новом Селу. Помиње се 18. јуна 1922."
    }
   ]
  },
@@ -6184,7 +6219,7 @@
   ]
  },
  "pancevo/sabacka": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -6209,7 +6244,7 @@
      "wp-lista"
     ],
     "status": "potvrdjeno",
-    "note": "Крај периода није наведен у извору."
+    "note": "По граду Зрењанину. Крај периода није наведен у извору."
    },
    {
     "name": "Црвена",
@@ -6219,7 +6254,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Описни назив (Црвена улица)."
    }
   ]
  },
@@ -6315,7 +6351,7 @@
   ]
  },
  "pancevo/sekelja-iz-bukovine": {
-  "batch": 6,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -6341,7 +6377,7 @@
      "osm-old"
     ],
     "status": "nepotvrdjeno",
-    "note": "Одлуком из 2019. ова улица је добила назив као нова улица; ранији назив из OpenStreetMap-а вероватно је био незваничан."
+    "note": "Привремени назив: други пролаз из Улице братства и јединства. Одлуком из 2019. ова улица је добила назив као нова улица; ранији назив из OpenStreetMap-а вероватно је био незваничан."
    }
   ]
  },
@@ -6524,7 +6560,7 @@
   ]
  },
  "pancevo/sokace": {
-  "batch": 2,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -6559,7 +6595,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Уска улица."
    },
    {
     "name": "Вилзонова",
@@ -6577,21 +6614,27 @@
     "name": "Гизелина",
     "from": 1918,
     "to": 1921,
-    "named_after": [],
+    "named_after": [
+     "Q231871"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "По надвојвоткињи Гизели, ћерки цара Фрање Јосифа."
    },
    {
     "name": "Gizela utcza / Gizella Gasse / Гизелина улица",
     "from": 1891,
     "to": 1918,
-    "named_after": [],
+    "named_after": [
+     "Q231871"
+    ],
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "По надвојвоткињи Гизели, ћерки цара Фрање Јосифа."
    },
    {
     "name": "Jungfer Gasse",
@@ -6601,7 +6644,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Девојачка улица."
    }
   ]
  },
@@ -7132,7 +7176,7 @@
      "osm-naziv"
     ],
     "status": "nepotvrdjeno",
-    "note": "Назив по особи Светозар Шемић; ко је била ова особа још није истражено."
+    "note": "Улица носи име особе: Светозар Шемић. Више података о овој особи још немамо."
    }
   ]
  },
@@ -7318,7 +7362,7 @@
   ]
  },
  "pancevo/trg-kralja-petra-i": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -7343,7 +7387,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Као Велика пијаца помиње се од 1851. до 1927, као Главни трг 1890."
+    "note": "Главни градски трг, на коме је била велика пијаца. Као Велика пијаца помиње се од 1851. до 1927, као Главни трг 1890."
    }
   ]
  },
@@ -7365,7 +7409,7 @@
   ]
  },
  "pancevo/trg-slobode": {
-  "batch": 5,
+  "batch": 9,
   "history_status": "partial",
   "periods": [
    {
@@ -7469,12 +7513,14 @@
     "name": "Parade Platz / Coronini Platz",
     "from": null,
     "to": null,
-    "named_after": [],
+    "named_after": [
+     "Q112400"
+    ],
     "sources": [
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 18. октобра 1857."
+    "note": "Немачки: Парадни трг (за војне смотре); касније по генералу Јохану Баптисту Коронинију. Помиње се 18. октобра 1857."
    },
    {
     "name": "Kleiner Platz",
@@ -7485,7 +7531,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Мали трг; у званичним документима први пут се помиње 1822."
+    "note": "Немачки: Мали трг. Мали трг; у званичним документима први пут се помиње 1822."
    }
   ]
  },
@@ -7656,7 +7702,7 @@
   ]
  },
  "pancevo/veljka-petrovica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -7681,7 +7727,7 @@
      "wp-lista"
     ],
     "status": "nepotvrdjeno",
-    "note": "Према извору, назив је коришћен пре 1980."
+    "note": "Привремени назив: други ред (улица) у насељу Стрелиште. Према извору, назив је коришћен пре 1980."
    }
   ]
  },
@@ -7857,7 +7903,7 @@
   ]
  },
  "pancevo/vojvode-petra-bojovica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -7881,12 +7927,12 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се у предрачуну за калдрмисање из 1835."
+    "note": "Немачки: Господска улица. Помиње се у предрачуну за калдрмисање из 1835."
    }
   ]
  },
  "pancevo/vojvode-radomira-putnika": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -7923,12 +7969,12 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се у предрачуну за калдрмисање из 1835."
+    "note": "Немачки: Царска улица. Помиње се у предрачуну за калдрмисање из 1835."
    }
   ]
  },
  "pancevo/vojvode-zivojina-misica": {
-  "batch": 2,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -7954,7 +8000,7 @@
      "wp-lista"
     ],
     "status": "potvrdjeno",
-    "note": "Крај периода није наведен у извору."
+    "note": "По Народном фронту Југославије, политичкој организацији после Другог светског рата. Крај периода није наведен у извору."
    },
    {
     "name": "Војводе Мишића",
@@ -7991,7 +8037,7 @@
      "wp-lista"
     ],
     "status": "potvrdjeno",
-    "note": "Период 1921–1941 није наведен у извору."
+    "note": "Период 1921-1941 није наведен у извору."
    },
    {
     "name": "Deák utcza / Deak Gasse / Деакова улица",
@@ -8013,7 +8059,8 @@
     "sources": [
      "wp-lista"
     ],
-    "status": "potvrdjeno"
+    "status": "potvrdjeno",
+    "note": "Немачки: Рачја улица (по раку), вероватно по гостионици."
    }
   ]
  },
@@ -8168,7 +8215,7 @@
   ]
  },
  "pancevo/zarka-zrenjanina": {
-  "batch": 5,
+  "batch": 8,
   "history_status": "partial",
   "periods": [
    {
@@ -8193,7 +8240,7 @@
      "staropancevo"
     ],
     "status": "potvrdjeno",
-    "note": "Помиње се 1871, 1872. и 1923."
+    "note": "Улица која води ка Старчеву. Помиње се 1871, 1872. и 1923."
    }
   ]
  },
@@ -8452,7 +8499,7 @@
      "sl-34-2019"
     ],
     "status": "nepotvrdjeno",
-    "note": "Вероватно по сликару, вајару и писцу Зорану Петровићу (1921–1996) из Сакула, професору Факултета ликовних уметности, чија дела чува и Народни музеј Панчево."
+    "note": "Вероватно по сликару, вајару и писцу Зорану Петровићу (1921-1996) из Сакула, професору Факултета ликовних уметности, чија дела чува и Народни музеј Панчево."
    }
   ]
  },

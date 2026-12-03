@@ -1,16 +1,16 @@
 {
   "osm": {
-    "title": "OpenStreetMap — ознака name:etymology:wikidata",
+    "title": "OpenStreetMap - ознака name:etymology:wikidata",
     "url": "https://www.openstreetmap.org/copyright",
     "type": "osm"
   },
   "osm-naziv": {
-    "title": "OpenStreetMap — назив улице",
+    "title": "OpenStreetMap - назив улице",
     "url": "https://www.openstreetmap.org/copyright",
     "type": "osm"
   },
   "wikidata": {
-    "title": "Wikidata — поклапање назива улице са особом/појмом (проверено ручно)",
+    "title": "Wikidata - поклапање назива улице са особом/појмом (проверено ручно)",
     "url": "https://www.wikidata.org",
     "type": "wikidata"
   },
@@ -43,7 +43,7 @@
     "type": "clanak"
   },
   "osm-old": {
-    "title": "OpenStreetMap — ознака old_name",
+    "title": "OpenStreetMap - ознака old_name",
     "url": "https://www.openstreetmap.org/copyright",
     "type": "osm"
   },
@@ -62,7 +62,7 @@
     "type": "clanak"
   },
   "staropancevo": {
-    "title": "ArhiVesnik — pančevačke vesti iz daleke prošlosti",
+    "title": "ArhiVesnik - pančevačke vesti iz daleke prošlosti",
     "author": "Staro Pančevo",
     "url": "https://staropancevo.rs/a",
     "type": "web"

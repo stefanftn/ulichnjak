@@ -16,9 +16,9 @@ RESEARCH = ROOT / 'research/novi-sad'
 BATCH = 1
 
 SOURCES = {
-    'osm': {'title': 'OpenStreetMap — ознака name:etymology:wikidata', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
-    'osm-naziv': {'title': 'OpenStreetMap — назив улице', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
-    'wikidata': {'title': 'Wikidata — поклапање назива улице са особом/појмом (проверено ручно)', 'url': 'https://www.wikidata.org', 'type': 'wikidata'},
+    'osm': {'title': 'OpenStreetMap - ознака name:etymology:wikidata', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
+    'osm-naziv': {'title': 'OpenStreetMap - назив улице', 'url': 'https://www.openstreetmap.org/copyright', 'type': 'osm'},
+    'wikidata': {'title': 'Wikidata - поклапање назива улице са особом/појмом (проверено ручно)', 'url': 'https://www.wikidata.org', 'type': 'wikidata'},
 }
 
 # Hand-checked Wikidata matches (street -> QID, optional note)
@@ -83,7 +83,7 @@ def main():
             per.update(named_after=[], sources=['osm-naziv'], status='nepotvrdjeno', note=DESC[name])
         elif name in queries:
             per.update(named_after=[], sources=['osm-naziv'], status='nepotvrdjeno',
-                       note=f'Назив по особи {queries[name]}; ко је била ова особа још није истражено.')
+                       note=f'Улица носи име особе: {queries[name]}. Више података о овој особи још немамо.')
             unknown.append(name)
         else:
             print('NO DECISION:', name)
