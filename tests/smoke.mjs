@@ -100,6 +100,33 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       await page.fill('#search', plate2.slice(0, 4));
       await page.waitForSelector('#searchResults li[data-id]', { timeout: 5000 }).catch(() => fail(`${label}: search returned nothing for "${plate2.slice(0, 4)}"`));
 
+      // Pins: zoomed in on a street with a known namesake, pins appear and a click opens the street card
+      await page.fill('#search', '');
+      await page.keyboard.press('Escape');
+      const named = await page.evaluate(() => window.__ulichnjak.namedStreetPoint());
+      if (named) {
+        await page.evaluate(({ pt }) => window.__ulichnjak.zoomTo(pt, 15), named);
+        await page.waitForFunction(() => window.__ulichnjak.pinCount() > 0, null, { timeout: 8000 })
+          .catch(() => fail(`${label}: no pins at zoom 17`));
+        // the pin closest to the middle of the screen (others may sit under the search bar)
+        const pinId = await page.evaluate(() => {
+          const cx = innerWidth / 2, cy = innerHeight / 2;
+          const all = [...document.querySelectorAll('.street-pin')].map((e) => { const r = e.getBoundingClientRect(); return [Math.hypot(r.x - cx, r.y - cy), e.dataset.id]; });
+          return all.sort((a, b) => a[0] - b[0])[0]?.[1] ?? null;
+        });
+        if (pinId) {
+          await page.click(`.street-pin[data-id="${pinId}"]`);
+          await page.waitForSelector('#card:not([hidden]) .street-plate', { timeout: 5000 }).catch(() => fail(`${label}: clicking a pin did not open the card`));
+          await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-pins.png`) });
+          await page.click('#card .card-close');
+        }
+        // the pins button hides and shows them
+        await page.click('#pinsToggle');
+        await page.waitForFunction(() => window.__ulichnjak.pinCount() === 0, null, { timeout: 3000 }).catch(() => fail(`${label}: pins button did not hide the pins`));
+        await page.click('#pinsToggle');
+        await page.waitForFunction(() => window.__ulichnjak.pinCount() > 0, null, { timeout: 5000 }).catch(() => fail(`${label}: pins button did not show the pins again`));
+      }
+
       // "Oko mene": a GPS position on a street opens that street's card with the "you are here" badge
       await page.fill('#search', '');
       const pt = await page.evaluate((id) => { window.__ulichnjak.select(id); return null; }, first)
