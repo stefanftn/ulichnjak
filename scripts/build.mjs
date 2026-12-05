@@ -113,6 +113,9 @@ for (const { id } of cities) {
 
 fs.writeFileSync(path.join(out, 'data', 'cities.json'), JSON.stringify(cities.map((c) => (cityBbox[c.id] ? { ...c, bbox: cityBbox[c.id] } : c)), null, 2));
 
+// Optional generated data the app reads: make sure it exists (avoids 404s before the first fetch)
+for (const f of ['wikidata_labels.json']) if (!fs.existsSync(path.join(out, 'data', f))) fs.writeFileSync(path.join(out, 'data', f), '{}');
+
 let version = Date.now().toString(36);
 try { version = execSync('git rev-parse --short HEAD', { cwd: root }).toString().trim(); } catch { /* not a git checkout */ }
 const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8').replace('__VERSION__', version);

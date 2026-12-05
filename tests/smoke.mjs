@@ -155,6 +155,10 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       await page.fill('#statSearch', 'zene');
       if (await page.locator('.stat-block:visible').count() < 1) fail(`${label}: statistics search found nothing for "zene"`);
       await page.fill('#statSearch', '');
+      // a section can be closed and every street link in the statistics opens the map
+      await page.click('.stat-section > summary');
+      if (await page.evaluate(() => document.querySelector('.stat-section').open)) fail(`${label}: statistics section did not close`);
+      await page.click('.stat-section > summary');
       await page.click('.tab[data-tab="kviz"]');
       await page.click('.quiz[data-i="0"] .btn-check');
       await page.waitForSelector('.quiz[data-i="0"] .reveal:not([hidden]) .btn-map', { timeout: 3000 }).catch(() => fail(`${label}: quiz answer was not revealed`));

@@ -88,6 +88,7 @@ data/
   people/<id>.json            osobe i pojmovi, ZAJEDNIČKI za sve gradove
   categories.json             zatvoren spisak kategorija (ne izmišljaj nove bez potrebe)
   wikidata_cache.json         GENERISANO — Wikidata podaci za sve pomenute Q-ID-jeve
+  wikidata_labels.json        GENERISANO — nazivi zanimanja, nagrada, mesta rođenja, država (za statistiku)
   extracts/<id>.json          GENERISANO — uvodni pasus članka sa sr.wikipedia (CC BY-SA, prikazuje se uz navod izvora)
   cities/<grad>/
     city.json                 podešavanja grada
@@ -230,6 +231,10 @@ Redosled batch-eva za grad:
 
 - Vrsta pojma po kome je ulica nazvana (`namesakeKind` u `app.js`): osoba (Wikidata pol ili Q5), mesto, događaj ili ostalo (po `instance_of` i ključnim rečima u opisu), opisni naziv (nema `named_after`). Lokalne osobe iz `data/people/L-*.json`.
 - Brojke važe za ulice na mapi i za ono što je istraženo; stranica to i kaže.
+- Statistike su podeljene u sekcije (Osobe, Zanimanja i zasluge, Poreklo osoba, Mesta i pojmovi, Promene naziva, Geografija ulica, Imena i jezik, Poređenje gradova, Izvori, Na današnji dan, Tvoja ulica) u `statSections()`; svaka sekcija se zatvara, ima navigaciju na vrhu i dugme „Na vrh“. Stefan je izabrao koje statistike ulaze (spisak od 100 predloga).
+- Dodatni Wikidata podaci (fetch-city): `occupations`, `awards`, `member_of`, `birthplace`, `citizenship`, `country`, `coord`, `born_date`/`died_date`, `nicknames` u `wikidata_cache.json`; nazivi tih pojmova i koordinate mesta rođenja u `data/wikidata_labels.json` (GENERISANO).
+- Build u `streets_index.json` dodaje dužinu ulice (`len`, m) i parove ulica koje se seku (`crossings`).
+- Zanimanja se grupišu po ključnim rečima u nazivima zanimanja (`OCC`), opisni nazivi po korenima reči (`DESC`); stari strani nazivi po prevodu iz `note`.
 
 ## Provera (pre nego što se grana proglasi spremnom)
 

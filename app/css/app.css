@@ -338,3 +338,35 @@ body { font-family: var(--sans); color: var(--ink); background: var(--bg); overf
 .stat-filter .btn-map { margin: 0; height: 32px; padding: 0 14px; font-size: 13px; }
 .stat-empty { color: var(--muted); text-align: center; padding: 20px; }
 .stats-intro { color: var(--muted); font-size: 15px; margin: 4px 4px 14px; }
+
+/* Stats sections */
+.sec-nav { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }
+.sec-nav::-webkit-scrollbar { display: none; }
+.sec-nav button { flex: none; height: 34px; padding: 0 14px; border: 0; border-radius: 17px; background: var(--surface); color: var(--primary); font: 700 13px var(--sans); cursor: pointer; box-shadow: 0 1px 4px rgba(24, 38, 44, .08); }
+.sec-nav button[data-toggle-all] { background: var(--primary-soft); color: var(--muted); }
+.stat-section { margin: 18px 0 0; }
+.stat-section[hidden] { display: none; }
+.stat-section > summary {
+  display: flex; align-items: center; gap: 10px; padding: 6px 4px 10px; cursor: pointer; list-style: none;
+  font-size: 20px; font-weight: 800; letter-spacing: -.2px; scroll-margin-top: 80px;
+}
+.stat-section > summary::-webkit-details-marker { display: none; }
+.stat-section > summary::after { content: "−"; margin-left: auto; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--surface); color: var(--primary); font-size: 18px; }
+.stat-section:not([open]) > summary::after { content: "+"; }
+.stat-section { scroll-margin-top: 80px; }
+.sec-count { font-size: 12px; font-weight: 700; color: var(--muted); background: var(--surface); padding: 2px 8px; border-radius: 10px; }
+.tiles + .stat-section { margin-top: 22px; }
+.stat-list { margin: 0; padding-left: 22px; font-size: 14.5px; line-height: 1.6; }
+.stat-list li { margin: 2px 0; }
+.muted { color: var(--muted); font-size: 13px; }
+.link { padding: 0; border: 0; background: none; color: var(--primary); font: inherit; font-weight: 700; cursor: pointer; text-align: left; }
+.link:hover { text-decoration: underline; }
+.stat-line .link { font-weight: 600; }
+.world-map { height: 300px; border-radius: 14px; overflow: hidden; background: var(--primary-soft); }
+.mine-name { margin: 0 0 8px; font-size: 18px; }
+.mine-facts { margin: 0; padding-left: 18px; font-size: 14.5px; line-height: 1.7; }
+.to-top {
+  position: fixed; z-index: 3; right: 16px; bottom: calc(20px + env(safe-area-inset-bottom)); height: 44px; padding: 0 18px;
+  border: 0; border-radius: 22px; background: var(--primary); color: #fff; font: 700 14px var(--sans); box-shadow: var(--shadow); cursor: pointer;
+}
+.to-top[hidden] { display: none; }
