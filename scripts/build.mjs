@@ -41,6 +41,37 @@ fs.writeFileSync(path.join(extractsDir, 'index.json'), JSON.stringify(fs.readdir
 
 // Derived per-city data
 const cities = readJson(path.join(root, 'data', 'cities.json'));
+
+// Street length in meters (sum of all segments)
+function lineLength(g) {
+  const lines = g.type === 'LineString' ? [g.coordinates] : g.coordinates;
+  let m = 0;
+  for (const l of lines) for (let i = 1; i < l.length; i++) {
+    const [x1, y1] = l[i - 1], [x2, y2] = l[i];
+    const k = Math.cos(((y1 + y2) / 2) * Math.PI / 180);
+    m += Math.hypot((x2 - x1) * k, y2 - y1) * 111320;
+  }
+  return m;
+}
+// Pairs of streets that share a point (OSM ways meet in shared nodes)
+function crossings(fc) {
+  const at = new Map();
+  for (const f of fc.features) {
+    const lines = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates;
+    for (const l of lines) for (const c of l) {
+      const k = c[0].toFixed(6) + ',' + c[1].toFixed(6);
+      if (!at.has(k)) at.set(k, new Set());
+      at.get(k).add(f.properties.street_id);
+    }
+  }
+  const pairs = new Set();
+  for (const ids of at.values()) {
+    if (ids.size < 2) continue;
+    const a = [...ids].sort();
+    for (let i = 0; i < a.length; i++) for (let j = i + 1; j < a.length; j++) pairs.add(a[i] + '|' + a[j]);
+  }
+  return [...pairs].map((p) => p.split('|'));
+}
 const cityBbox = {}; // written into the built cities.json, used by "Oko mene" to find the user's city
 for (const { id } of cities) {
   const dir = path.join(out, 'data', 'cities', id);
@@ -51,12 +82,13 @@ for (const { id } of cities) {
     id: f.properties.street_id,
     name: f.properties.osm_name,
     bbox: bboxOf(f.geometry.coordinates),
+    len: Math.round(lineLength(f.geometry)),
     ...(f.properties.highway ? { highway: f.properties.highway } : {}),
     ...(f.properties.osm_etymology_wikidata ? { etym: f.properties.osm_etymology_wikidata } : {}),
     ...(f.properties.osm_old_names ? { old: f.properties.osm_old_names } : {}),
   }));
   const all = bboxOf(list.map((s) => [[s.bbox[0], s.bbox[1]], [s.bbox[2], s.bbox[3]]]));
-  fs.writeFileSync(path.join(dir, 'streets_index.json'), JSON.stringify({ bbox: all, streets: list }));
+  fs.writeFileSync(path.join(dir, 'streets_index.json'), JSON.stringify({ bbox: all, streets: list, crossings: crossings(streets) }));
   cityBbox[id] = all;
 
   const city = readJson(path.join(dir, 'city.json'));
