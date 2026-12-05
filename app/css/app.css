@@ -310,3 +310,31 @@ body { font-family: var(--sans); color: var(--ink); background: var(--bg); overf
 .filter-list .cnt { font-weight: 800; color: var(--primary); }
 .filter-list .btn-map { margin: 0; height: 32px; padding: 0 14px; font-size: 13px; }
 .stats-note { color: var(--muted); font-size: 12.5px; margin: 14px 4px; }
+
+/* Stats tabs, search and blocks */
+.tabs { display: flex; gap: 6px; margin: 14px 0 12px; padding: 5px; background: var(--surface); border-radius: 18px; }
+.tab { flex: 1; height: 42px; border: 0; border-radius: 14px; background: transparent; font: 700 15px var(--sans); color: var(--muted); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--primary); color: #fff; }
+.tab-panel[hidden] { display: none; }
+.stat-search { position: relative; margin-bottom: 12px; }
+.stat-search svg { position: absolute; left: 14px; top: 13px; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 2.2; stroke-linecap: round; }
+.stat-search input { width: 100%; height: 44px; padding: 0 14px 0 40px; border: 0; border-radius: 14px; background: var(--surface); font: 15px var(--sans); color: var(--ink); }
+.stat-search input:focus { outline: 2px solid var(--primary-2); }
+.stat-block { background: var(--surface); border-radius: 20px; padding: 16px 18px; margin-bottom: 12px; animation: fade-in .25s ease-out both; }
+.stat-block[hidden] { display: none; }
+.stat-block h3 { margin: 0 0 12px; font-size: 16.5px; }
+.stat-line { margin: 10px 0 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.stat-big { margin: 0; font-size: 15px; line-height: 1.5; }
+.stat-big b { font-size: 28px; color: var(--primary); margin-right: 4px; }
+.stat-filter { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.stat-filter summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 700; color: var(--primary); }
+.stat-filter summary::-webkit-details-marker { display: none; }
+.stat-filter summary::before { content: "+"; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--primary-soft); }
+.stat-filter[open] summary::before { content: "-"; }
+.stat-filter ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.stat-filter li { display: flex; align-items: center; gap: 10px; padding: 7px 0; font-size: 14px; }
+.stat-filter li > span:first-child { flex: 1; }
+.stat-filter .cnt { font-weight: 800; color: var(--primary); }
+.stat-filter .btn-map { margin: 0; height: 32px; padding: 0 14px; font-size: 13px; }
+.stat-empty { color: var(--muted); text-align: center; padding: 20px; }
+.stats-intro { color: var(--muted); font-size: 15px; margin: 4px 4px 14px; }

@@ -147,10 +147,15 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
 
       // Statistics page: quiz answer, then "show on map" applies a filter
       await page.click('#statsBtn');
-      await page.waitForSelector('#statsView:not([hidden]) .quiz', { timeout: 10000 }).catch(() => fail(`${label}: statistics page did not open`));
+      await page.waitForSelector('#statsView:not([hidden]) .stat-block', { timeout: 10000 }).catch(() => fail(`${label}: statistics page did not open`));
       const statsText = await page.innerText('#statsView');
       if (/[\u0400-\u04FF]/.test(statsText)) fail(`${label}: Cyrillic on the statistics page near "${statsText.match(/.{0,20}[\u0400-\u04FF].{0,20}/)[0]}"`);
       if (/[\u2013\u2014]/.test(statsText)) fail(`${label}: long dash on the statistics page`);
+      // statistics tab: search narrows the blocks, a block's filter opens on demand
+      await page.fill('#statSearch', 'zene');
+      if (await page.locator('.stat-block:visible').count() < 1) fail(`${label}: statistics search found nothing for "zene"`);
+      await page.fill('#statSearch', '');
+      await page.click('.tab[data-tab="kviz"]');
       await page.click('.quiz[data-i="0"] .btn-check');
       await page.waitForSelector('.quiz[data-i="0"] .reveal:not([hidden]) .btn-map', { timeout: 3000 }).catch(() => fail(`${label}: quiz answer was not revealed`));
       await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-stats.png`), fullPage: true });

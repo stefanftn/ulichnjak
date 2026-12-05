@@ -49,7 +49,7 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 | 1 | Mapa grada + klik na ulicu → kartica sa poreklom i istorijom naziva | tehnička osnova gotova, istraživanje Pančeva u toku |
 | 2 | Kartica osobe (biografija, slika, sve ulice po toj osobi u svim gradovima) | — |
 | 3 | Vremenski klizač (mapa prikazuje nazive važeće u izabranoj godini) | — |
-| 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | grana `feature/stats`: posebna stranica „Ulice u brojkama“ (dugme sa grafikonom u traci, `#view=stats`): kviz (prvo pogađaš, pa vidiš tačan odgovor), sve brojke, filteri koji se prikazuju na mapi (`#filter=<id>`, ostale ulice sive, čip sa brojem i ×) |
+| 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | grana `feature/stats`: posebna stranica „Ulice u brojkama“ (dugme sa grafikonom u traci, `#view=stats`) sa dva taba: „Statistike“ (pretraga, blokovi; ispod svakog bloka sklopljen „Filter za mapu“) i „Kviz“ (`&tab=kviz`; prvo pogađaš, pa vidiš tačan odgovor), filteri koji se prikazuju na mapi (`#filter=<id>`, ostale ulice sive, čip sa brojem i ×) |
 | 5 | Tematske šetnje (ruta na mapi + tekst) | — |
 | 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | gotovo (u `main`): dugme „Oko mene“, plava tačka, najbliža ulica do 60 m otvara karticu sa oznakom „Ovde si sada“, praćenje dok hodaš (provera na ~15 m), sam prelazi u drugi grad (bbox iz build-ovanog `cities.json`) |
 

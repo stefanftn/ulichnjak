@@ -56,13 +56,14 @@ function years(p, former = false) {
 // ---------- URL state: #city=<id>&street=<street_id> ----------
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
-  return { city: p.get('city'), street: p.get('street'), view: p.get('view'), filter: p.get('filter') };
+  return { city: p.get('city'), street: p.get('street'), view: p.get('view'), filter: p.get('filter'), tab: p.get('tab') };
 }
 function writeHash() {
   const p = new URLSearchParams();
   if (state.city) p.set('city', state.city.id);
   if (state.selected) p.set('street', state.selected);
   if (state.view) p.set('view', state.view);
+  if (state.view && state.statsTab === 'kviz') p.set('tab', 'kviz');
   if (state.filter) p.set('filter', state.filter.id);
   history.replaceState(null, '', '#' + p.toString());
 }
@@ -518,6 +519,7 @@ document.getElementById('aboutClose').addEventListener('click', () => document.g
   await switchCity(wanted, { street: fromHash.street });
   document.getElementById('loading').hidden = true;
   if (fromHash.filter) await applyFilter(fromHash.filter);
+  if (fromHash.tab === 'kviz') state.statsTab = 'kviz';
   if (fromHash.view === 'stats') await openStats();
 })().catch((e) => {
   console.error(e);
@@ -567,6 +569,7 @@ function makeFilters(facts, otherQs) {
   const F = [
     { id: 'zene', label: 'Улице назване по женама', test: (f) => f.kind === 'osoba' && f.gender === 'z' },
     { id: 'muskarci', label: 'Улице назване по мушкарцима', test: (f) => f.kind === 'osoba' && f.gender === 'm' },
+    { id: 'osobe', label: 'Улице назване по људима', test: (f) => f.kind === 'osoba' },
     { id: 'mesta', label: 'Улице назване по местима и крајевима', test: (f) => f.kind === 'mesto' },
     { id: 'dogadjaji', label: 'Улице назване по догађајима', test: (f) => f.kind === 'dogadjaj' },
     { id: 'opisni', label: 'Улице са описним називима', test: (f) => f.kind === 'opisni' },
@@ -674,27 +677,84 @@ function renderQuiz(q, i) {
   </article>`;
 }
 
+// Statistics tab: blocks with a title, numbers/bars and an optional (collapsed) filter for the map
+function statBlocks(S) {
+  const F = Object.fromEntries(S.filters.map((f) => [f.id, f]));
+  const fl = (...ids) => ids.map((id) => F[id]).filter(Boolean);
+  const kindRows = Object.entries(S.kinds).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ key: k, label: KIND_LABEL[k], value: v }));
+  const centRows = Object.entries(S.centuries).sort((a, b) => a[0] - b[0]).map(([c, v]) => ({ key: +c, label: `${roman(+c)} век`, value: v }));
+  const otherName = state.cities.filter((c) => c.id !== state.city.id).map((c) => c.name).join(', ');
+  const B = [
+    { id: 'pregled', title: 'Преглед', keys: 'укупно улица број', html: `<div class="tiles">
+        <div class="tile"><b>${S.total}</b><span>${T('улица на мапи')}</span></div>
+        <div class="tile"><b>${S.persons}</b><span>${T('по људима')}</span></div>
+        <div class="tile"><b>${S.women}</b><span>${T('по женама')}</span></div>
+        <div class="tile"><b>${S.renamed}</b><span>${T('са ранијим називом')}</span></div></div>`, filters: [] },
+    { id: 'pol', title: 'Жене и мушкарци', keys: 'пол жене мушкарци жена мушкарац', html: bars([
+        { key: 'z', label: 'Жене', value: S.women }, { key: 'm', label: 'Мушкарци', value: S.men }]) +
+        `<p class="stat-line">${T(`Жене чине ${S.womenPct}% улица названих по људима.`)}</p>`, filters: fl('zene', 'muskarci') },
+    { id: 'vrsta', title: 'По чему су улице назване', keys: 'врста особе места догађаји описни појмови', html: bars(kindRows),
+      filters: fl('osobe', 'mesta', 'dogadjaji', 'opisni') },
+    { id: 'vek', title: 'У ком веку су рођени', keys: 'век рођење године епоха', html: bars(centRows),
+      filters: S.filters.filter((f) => f.id.startsWith('vek')) },
+    { id: 'promena', title: 'Улице које су мењале име', keys: 'промена имена стари називи преименовање историја', html:
+        `<p class="stat-big"><b>${S.renamed}</b> ${T(`од ${S.total} улица (${S.renamedPct}%) има бар један познат ранији назив.`)}</p>`, filters: fl('promena') },
+  ];
+  if (otherName && S.both.length) {
+    B.push({ id: 'oba', title: `Исте особе и у граду ${otherName}`, keys: 'оба града исте особе други град', html:
+      `<p class="stat-big"><b>${S.both.length}</b> ${T('особа има улицу и овде и у другом граду.')}</p>
+       <p class="stat-line">${T(S.both.slice(0, 12).map((q) => state.wd[q]?.label_sr || state.wd[q]?.label_en || q).join(', '))}…</p>`, filters: fl('oba') });
+  }
+  return B;
+}
+
+
 async function renderStats() {
   const S = await computeStats();
   document.getElementById('statsCity').textContent = t(state.city.name);
   const Q = quizCards(S);
+  const blocks = statBlocks(S);
+  const tab = state.statsTab || 'stat';
   statsBody.innerHTML = `
-    <section class="stats-intro"><p>${T('Прво погоди, па погледај праве бројке. Сваки одговор можеш да прикажеш на мапи.')}</p></section>
-    <section class="quiz-list">${Q.map(renderQuiz).join('')}</section>
-    <section class="stats-all">
-      <h2>${T('Све бројке')}</h2>
-      <div class="tiles">
-        <div class="tile"><b>${S.total}</b><span>${T('улица на мапи')}</span></div>
-        <div class="tile"><b>${S.persons}</b><span>${T('по људима')}</span></div>
-        <div class="tile"><b>${S.women}</b><span>${T('по женама')}</span></div>
-        <div class="tile"><b>${S.renamed}</b><span>${T('са ранијим називом')}</span></div>
-      </div>
-      <h3>${T('Филтери за мапу')}</h3>
-      <ul class="filter-list">${S.filters.map((f) => `<li><span>${T(f.label)}</span><span class="cnt">${f.count}</span>${mapBtn(f.id, 'На мапу')}</li>`).join('')}</ul>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" class="tab" data-tab="stat" aria-selected="${tab === 'stat'}">${T('Статистике')}</button>
+      <button type="button" role="tab" class="tab" data-tab="kviz" aria-selected="${tab === 'kviz'}">${T('Квиз')}</button>
+    </div>
+    <div class="tab-panel" data-panel="stat" ${tab === 'stat' ? '' : 'hidden'}>
+      <div class="stat-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="statSearch" type="search" placeholder="${T('Претражи статистике…')}" aria-label="${T('Претражи статистике')}"></div>
+      ${blocks.map((b) => `<article class="stat-block" data-search="${esc(norm(b.title + ' ' + b.keys))}">
+        <h3>${T(b.title)}</h3>${b.html}
+        ${b.filters.length ? `<details class="stat-filter"><summary>${T('Филтер за мапу')}</summary>
+          <ul>${b.filters.map((f) => `<li><span>${T(f.label)}</span><span class="cnt">${f.count}</span>${mapBtn(f.id, 'На мапу')}</li>`).join('')}</ul></details>` : ''}
+      </article>`).join('')}
+      <p class="stat-empty" hidden>${T('Нема статистике за ту претрагу.')}</p>
       <p class="stats-note">${T('Бројке важе за улице које су на мапи и за оно што је до сада истражено. Пол и врста појма долазе из Википодатака.')}</p>
-    </section>`;
+    </div>
+    <div class="tab-panel" data-panel="kviz" ${tab === 'kviz' ? '' : 'hidden'}>
+      <p class="stats-intro">${T('Прво погоди, па погледај праве бројке. Сваки одговор можеш да прикажеш на мапи.')}</p>
+      ${Q.map(renderQuiz).join('')}
+    </div>`;
   statsBody._quiz = Q;
 }
+
+function showTab(tab) {
+  state.statsTab = tab;
+  for (const b of statsBody.querySelectorAll('.tab')) b.setAttribute('aria-selected', String(b.dataset.tab === tab));
+  for (const p of statsBody.querySelectorAll('.tab-panel')) p.hidden = p.dataset.panel !== tab;
+  writeHash();
+}
+
+statsBody.addEventListener('input', (e) => {
+  if (e.target.id !== 'statSearch') return;
+  const q = norm(e.target.value.trim());
+  let shown = 0;
+  for (const b of statsBody.querySelectorAll('.stat-block')) {
+    b.hidden = !!q && !q.split(/\s+/).every((w) => b.dataset.search.includes(w));
+    if (!b.hidden) shown++;
+  }
+  statsBody.querySelector('.stat-empty').hidden = shown > 0;
+});
 
 function revealQuiz(card, guessText) {
   const q = statsBody._quiz[+card.dataset.i];
@@ -711,6 +771,7 @@ statsBody.addEventListener('input', (e) => {
   if (e.target.type === 'range') e.target.nextElementSibling.textContent = e.target.value + statsBody._quiz[+e.target.closest('.quiz').dataset.i].unit;
 });
 statsBody.addEventListener('click', (e) => {
+  if (e.target.closest('.tab')) { showTab(e.target.closest('.tab').dataset.tab); return; }
   const card = e.target.closest('.quiz');
   if (e.target.closest('.btn-map')) { applyFilter(e.target.closest('.btn-map').dataset.filter); closeStats(); return; }
   if (!card || card.classList.contains('done')) return;
