@@ -105,7 +105,7 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       await page.keyboard.press('Escape');
       const named = await page.evaluate(() => window.__ulichnjak.namedStreetPoint());
       if (named) {
-        await page.evaluate(({ pt }) => window.__ulichnjak.zoomTo(pt, 17), named);
+        await page.evaluate(({ pt }) => window.__ulichnjak.zoomTo(pt, 15), named);
         await page.waitForFunction(() => window.__ulichnjak.pinCount() > 0, null, { timeout: 8000 })
           .catch(() => fail(`${label}: no pins at zoom 17`));
         // the pin closest to the middle of the screen (others may sit under the search bar)
@@ -120,6 +120,11 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
           await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-pins.png`) });
           await page.click('#card .card-close');
         }
+        // the pins button hides and shows them
+        await page.click('#pinsToggle');
+        await page.waitForFunction(() => window.__ulichnjak.pinCount() === 0, null, { timeout: 3000 }).catch(() => fail(`${label}: pins button did not hide the pins`));
+        await page.click('#pinsToggle');
+        await page.waitForFunction(() => window.__ulichnjak.pinCount() > 0, null, { timeout: 5000 }).catch(() => fail(`${label}: pins button did not show the pins again`));
       }
 
       // "Oko mene": a GPS position on a street opens that street's card with the "you are here" badge

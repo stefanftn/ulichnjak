@@ -2,7 +2,8 @@ import { toLatin } from './translit.js';
 
 /* global maplibregl, pmtiles */
 const BASEMAP = 'https://tiles.openfreemap.org/styles/positron';
-const COLORS = { history: '#2f86a6', current: '#f0a030', none: '#b3bcc2', selected: '#e4472b' };
+// One street colour (turquoise); the selected street is orange
+const COLORS = { street: '#1fb5ad', hover: '#13857f', selected: '#ff8a00' };
 const MOBILE_MAX = 700;
 
 const state = {
@@ -110,6 +111,16 @@ const map = new maplibregl.Map({
 });
 // Compass: shows the map rotation; a click turns the map back to north-up
 map.addControl(new maplibregl.NavigationControl({ showCompass: true, visualizePitch: true }), 'top-right');
+// Show/hide namesake photos on streets (below the compass)
+map.addControl({
+  onAdd() {
+    const div = document.createElement('div');
+    div.className = 'maplibregl-ctrl maplibregl-ctrl-group';
+    div.innerHTML = '<button id="pinsToggle" type="button" class="pins-toggle" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M12 14.5V21"/><circle cx="12" cy="8" r="1.8"/><path d="M8.8 12.2c.7-1.4 1.8-2.1 3.2-2.1s2.5.7 3.2 2.1"/></svg></button>';
+    return div;
+  },
+  onRemove() {},
+}, 'top-right');
 
 const baseLabelLayers = [];
 function rememberBaseLabels() {
@@ -153,21 +164,21 @@ function addCityLayers() {
     map.addSource('streets', { type: 'geojson', data: `${base}streets.geojson`, promoteId: 'street_id' });
   }
   const layerSrc = isVector() ? { source: 'streets', 'source-layer': 'streets' } : { source: 'streets' };
-  const st = ['coalesce', ['feature-state', 'st'], 'none'];
   // Zoom must be the outermost interpolate (MapLibre allows only one), state goes inside
   const mult = ['case',
     ['boolean', ['feature-state', 'selected'], false], 3,
     ['boolean', ['feature-state', 'hover'], false], 2.6,
-    ['match', st, 'history', 2, 'current', 1.7, 1.2]];
+    1.6];
   map.addLayer({
     id: 'streets-line', type: 'line', ...layerSrc,
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: {
       'line-color': ['case',
         ['boolean', ['feature-state', 'selected'], false], COLORS.selected,
-        ['match', st, 'history', COLORS.history, 'current', COLORS.current, COLORS.none]],
+        ['boolean', ['feature-state', 'hover'], false], COLORS.hover,
+        COLORS.street],
       'line-width': ['interpolate', ['linear'], ['zoom'], 12, ['*', mult, 0.6], 14, ['*', mult, 1.2], 16, ['*', mult, 2.6], 18, ['*', mult, 6]],
-      'line-opacity': ['match', st, 'none', 0.75, 0.95],
+      'line-opacity': 0.9,
     },
   }, firstSymbol);
   // Wide invisible layer so streets are easy to hit with a finger
@@ -372,7 +383,6 @@ function runSearch() {
   activeIdx = top.length ? 0 : -1;
   resultsEl.innerHTML = top.length
     ? top.map((h, i) => `<li role="option" data-id="${esc(h.it.id)}" aria-selected="${i === 0}">
-        <span class="dot" style="background:${COLORS[streetStatus(h.it.id)]}"></span>
         <span>${T(h.it.current)}${h.old ? ` <small style="color:var(--muted)">(${T('раније')}: ${T(h.old)})</small>` : ''}</span></li>`).join('')
     : `<li class="empty">${T('Нема резултата')}</li>`;
   resultsEl.hidden = false;
@@ -433,7 +443,6 @@ function applyScript() {
   }
   renderCityPicker();
   if (map.isStyleLoaded() && baseLabelLayers.length) applyBaseLabels();
-  updateStats();
   if (state.selected) renderCard();
   if (!resultsEl.hidden) runSearch();
 }
@@ -472,12 +481,6 @@ document.getElementById('cardClose').addEventListener('click', closeCard);
 })();
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.activeElement !== searchEl) closeCard(); });
 
-function updateStats() {
-  if (!state.index) return;
-  const total = state.index.streets.length;
-  const done = state.index.streets.filter((s) => streetStatus(s.id) !== 'none').length;
-  document.getElementById('stats').textContent = t(`${done} од ${total} улица истражено`);
-}
 
 // Transliterates every text node under el, remembering the Cyrillic original
 function translitTree(el) {
@@ -517,9 +520,9 @@ document.getElementById('aboutClose').addEventListener('click', () => document.g
 
 // Hooks for automated tests (tests/smoke.mjs)
 // ---------- Pins: when zoomed in, streets in view show a photo of their namesake ----------
-const PIN_MIN_ZOOM = 15.5;
+const PIN_MIN_ZOOM = 14.5;
 const PIN_MAX = 30;
-const PIN_GAP = 54; // px between pins
+const PIN_GAP = 74; // px between pins (photo + name)
 const pins = new Map(); // street_id -> maplibregl.Marker
 
 function pinInfo(id) {
@@ -532,6 +535,14 @@ function pinInfo(id) {
   return { image: w?.image || null, name, initials, street: cur.name, person: !!w?.gender || q.startsWith('L-') };
 }
 
+// "Јован Јовановић Змај" -> "Jovan Jovanović Zmaj"; long names keep the last two words
+function shortName(name) {
+  const clean = name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  if (clean.length <= 22) return clean;
+  const w = clean.split(/\s+/);
+  return w.length > 2 ? w.slice(-2).join(' ') : clean.slice(0, 21) + '…';
+}
+
 function makePin(id, info) {
   const el = document.createElement('button');
   el.type = 'button';
@@ -539,16 +550,24 @@ function makePin(id, info) {
   el.dataset.id = id;
   el.title = `${t(info.street)}: ${t(info.name)}`;
   el.setAttribute('aria-label', el.title);
+  const short = shortName(t(info.name));
   el.innerHTML = info.image
     ? `<img alt="" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(info.image)}?width=96" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${esc(info.initials)}'}))">`
     : info.person ? `<span>${esc(info.initials)}</span>`
       : '<span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-6-5.6-6-10a6 6 0 0 1 12 0c0 4.4-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></span>';
+  // name label under the photo
+  const label = document.createElement('div');
+  label.className = 'pin-label';
+  label.textContent = short;
+  label.addEventListener('click', (e) => { e.stopPropagation(); selectStreet(id, { fly: false }); });
   el.addEventListener('click', (e) => { e.stopPropagation(); selectStreet(id, { fly: false }); });
   // MapLibre positions the wrapper with a CSS transform, so the pin itself can scale freely
   const wrap = document.createElement('div');
   wrap.className = 'pin-wrap';
   wrap.appendChild(el);
-  return new maplibregl.Marker({ element: wrap, anchor: 'bottom', offset: [0, -9] });
+  wrap.appendChild(label);
+  // the pin's tip (bottom of the photo) sits on the street; the label hangs below it
+  return new maplibregl.Marker({ element: wrap, anchor: 'top', offset: [0, -53] });
 }
 
 function clearPins() {
@@ -558,15 +577,31 @@ function clearPins() {
 
 // Screen areas covered by the search bar and the card (no pins there)
 function underPanels(p) {
-  for (const sel of ['.topbar .bar', '#card:not([hidden])']) {
+  for (const sel of ['.topbar .bar', '#card:not([hidden])', '.maplibregl-ctrl-top-right', '#nearMe']) {
     const r = document.querySelector(sel)?.getBoundingClientRect();
     if (r && p.x > r.left - 24 && p.x < r.right + 24 && p.y > r.top && p.y < r.bottom + 50) return true;
   }
   return false;
 }
 
+const pinsBtn = document.getElementById('pinsToggle');
+let pinsOn = loadPref('pins') !== 'off';
+function renderPinsBtn() {
+  pinsBtn.setAttribute('aria-pressed', String(pinsOn));
+  pinsBtn.title = t(pinsOn ? 'Сакриј слике на улицама' : 'Прикажи слике на улицама');
+  pinsBtn.setAttribute('aria-label', pinsBtn.title);
+}
+pinsBtn.addEventListener('click', () => {
+  pinsOn = !pinsOn;
+  savePref('pins', pinsOn ? 'on' : 'off');
+  renderPinsBtn();
+  if (pinsOn && map.getZoom() < PIN_MIN_ZOOM) toast('Слике се виде када увеличаш мапу.', 2500);
+  updatePins();
+});
+renderPinsBtn();
+
 function updatePins() {
-  if (!map.getLayer('streets-line') || map.getZoom() < PIN_MIN_ZOOM) { clearPins(); return; }
+  if (!pinsOn || !map.getLayer('streets-line') || map.getZoom() < PIN_MIN_ZOOM) { clearPins(); return; }
   const c = map.getCanvas();
   const center = { x: c.clientWidth / 2, y: c.clientHeight / 2 };
   // One candidate point per street: the middle of its longest piece on screen

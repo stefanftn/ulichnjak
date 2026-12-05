@@ -61,21 +61,7 @@ body { font-family: var(--sans); color: var(--ink); background: var(--bg); overf
 .search-results .empty { color: var(--muted); cursor: default; }
 .search-results .empty:hover { background: none; }
 
-/* Legend as chips */
-.legend {
-  position: fixed; z-index: 5; left: 12px; bottom: 24px; display: flex; flex-wrap: wrap; gap: 6px; max-width: var(--panel-w);
-}
-.chip {
-  display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 12px; border-radius: 16px;
-  background: var(--surface); box-shadow: 0 2px 8px rgba(24, 38, 44, .12); font-size: 13px; font-weight: 600; white-space: nowrap;
-}
-.chip .dot { width: 10px; height: 10px; border-radius: 50%; }
-.sw-history { background: var(--history); }
-.sw-current { background: var(--current); }
-.sw-none { background: var(--none); }
-.chip-stats { background: var(--primary); color: #fff; }
-.chip-stats:empty { display: none; }
-body.card-open .legend { display: none; }
+
 
 /* Street card: floating panel on desktop, bottom sheet on phones */
 .card {
@@ -165,6 +151,16 @@ body.card-open .legend { display: none; }
 .loading[hidden] { display: none; }
 
 /* Street pins: photo of the namesake on streets in view (zoomed in) */
+.pin-wrap { display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+.pin-wrap > * { pointer-events: auto; }
+.pin-label {
+  margin-top: 12px; max-width: 120px; padding: 2px 8px; border-radius: 10px; background: rgba(255, 255, 255, .94);
+  color: var(--ink); font: 700 11.5px/1.3 var(--sans); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  box-shadow: 0 1px 4px rgba(24, 38, 44, .2); cursor: pointer;
+}
+.pins-toggle svg { width: 22px; height: 22px; fill: none; stroke: #333; stroke-width: 1.8; stroke-linecap: round; }
+.pins-toggle[aria-pressed="true"] svg { stroke: var(--primary); }
+.pins-toggle[aria-pressed="true"] { background: var(--primary-soft) !important; }
 .street-pin {
   position: relative; width: 44px; height: 44px; padding: 0; border: 3px solid #fff; border-radius: 50%;
   background: var(--primary); box-shadow: 0 4px 12px rgba(24, 38, 44, .3); cursor: pointer; overflow: visible;
@@ -180,8 +176,8 @@ body.card-open .legend { display: none; }
 }
 .pin-wrap:hover, .pin-wrap:has(.selected) { z-index: 3; }
 .street-pin:hover { transform: scale(1.12); }
-.street-pin.selected { border-color: var(--selected); transform: scale(1.18); }
-.street-pin.selected::after { border-top-color: var(--selected); }
+.street-pin.selected { border-color: #ff8a00; transform: scale(1.18); }
+.street-pin.selected::after { border-top-color: #ff8a00; }
 @keyframes pin-in { from { opacity: 0; transform: translateY(6px) scale(.6); } to { opacity: 1; transform: none; } }
 
 /* "Oko mene" button and toast */
@@ -220,10 +216,8 @@ body.card-open .legend { display: none; }
   .brand-city { display: none; }
   .city-picker { max-width: 120px; }
   .maplibregl-ctrl-top-right { top: calc(72px + env(safe-area-inset-top)); right: 0; }
-  .near-me { right: 10px; bottom: 64px; }
+  .near-me { right: 10px; bottom: 30px; }
   body.card-open .near-me { display: none; }
-  .legend { left: 10px; right: 10px; bottom: 20px; max-width: none; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .legend::-webkit-scrollbar { display: none; }
   .card {
     top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 58vh; border-radius: 24px 24px 0 0;
     padding-bottom: env(safe-area-inset-bottom); animation: card-in-up .3s cubic-bezier(.2, .8, .2, 1);

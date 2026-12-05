@@ -217,10 +217,13 @@ Redosled batch-eva za grad:
 - Osoba po kojoj se ulica danas zove: slika, godine i pasus teksta. Stari nazivi: ko je osoba (kratko, sa „Više“) ili šta naziv znači (`note`).
 - Nigde se ne koristi duga crta (— ili –), samo obična `-`; test to proverava.
 
-## Pinovi i kompas
+## Boje ulica, pinovi i kompas
 
-- Od zuma 15.5 ulice u vidokrugu dobijaju pin sa slikom osobe/pojma po kome se danas zovu (slika sa Commons-a iz `wikidata_cache.json`; bez slike: inicijali za osobe, ikonica za mesta i pojmove).
-- Najviše 30 pinova, najmanje 54 px razmaka, prednost imaju pinovi sa slikom i oni bliže sredini ekrana; nema pinova ispod pretrage i kartice. Klik na pin otvara karticu ulice.
+- Sve ulice su iste tirkizne boje (`#1fb5ad`), izabrana je narandžasta (`#ff8a00`). Nema legende ni boja po statusu istraženosti (Stefanova odluka).
+
+- Od zuma 14.5 ulice u vidokrugu dobijaju pin sa slikom osobe/pojma po kome se danas zovu i imenom ispod (slika sa Commons-a iz `wikidata_cache.json`; bez slike: inicijali za osobe, ikonica za mesta i pojmove).
+- Dugme ispod kompasa pali/gasi pinove (pamti se u pregledaču).
+- Najviše 30 pinova, najmanje 74 px razmaka, prednost imaju pinovi sa slikom i oni bliže sredini ekrana; nema pinova ispod pretrage, kartice i dugmadi. Klik na pin otvara karticu ulice.
 - Kompas (gore desno) pokazuje rotaciju mape; klik vraća sever gore.
 
 ## Provera (pre nego što se grana proglasi spremnom)
