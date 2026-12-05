@@ -347,9 +347,12 @@ body { font-family: var(--sans); color: var(--ink); background: var(--bg); overf
 .stat-section { margin: 18px 0 0; }
 .stat-section[hidden] { display: none; }
 .stat-section > summary {
-  display: flex; align-items: center; gap: 10px; padding: 6px 4px 10px; cursor: pointer; list-style: none;
+  display: flex; align-items: center; gap: 10px; padding: 10px 4px; cursor: pointer; list-style: none;
   font-size: 20px; font-weight: 800; letter-spacing: -.2px; scroll-margin-top: 80px;
+  /* stays at the top while scrolling through the section, so it can be closed from anywhere */
+  position: sticky; top: var(--head-h, 72px); z-index: 1; background: var(--bg);
 }
+.stat-section[open] > summary { box-shadow: 0 6px 8px -8px rgba(24, 38, 44, .25); }
 .stat-section > summary::-webkit-details-marker { display: none; }
 .stat-section > summary::after { content: "−"; margin-left: auto; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--surface); color: var(--primary); font-size: 18px; }
 .stat-section:not([open]) > summary::after { content: "+"; }

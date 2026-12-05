@@ -160,7 +160,16 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
       if (await page.evaluate(() => document.querySelector('.stat-section').open)) fail(`${label}: statistics section did not close`);
       await page.click('.stat-section > summary');
       await page.click('.tab[data-tab="kviz"]');
-      await page.click('.quiz[data-i="0"] .btn-check');
+      const quizText = await page.innerText('.tab-panel[data-panel="kviz"]');
+      if (/[\u0400-\u04FF]/.test(quizText)) fail(`${label}: Cyrillic in the quiz near "${quizText.match(/.{0,20}[\u0400-\u04FF].{0,20}/)[0]}"`);
+      const nQuiz = await page.locator('.quiz').count();
+      if (nQuiz < 10) fail(`${label}: only ${nQuiz} quiz questions (expected at least 10)`);
+      // answer every question: choices by clicking the first option, sliders with "Proveri"
+      for (let k = 0; k < nQuiz; k++) {
+        const c = page.locator(`.quiz[data-i="${k}"]`);
+        if (await c.locator('.btn-check').count()) await c.locator('.btn-check').click(); else await c.locator('.choice').first().click();
+        if (!(await c.locator('.reveal:not([hidden])').count())) fail(`${label}: quiz question ${k + 1} did not reveal the answer`);
+      }
       await page.waitForSelector('.quiz[data-i="0"] .reveal:not([hidden]) .btn-map', { timeout: 3000 }).catch(() => fail(`${label}: quiz answer was not revealed`));
       await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-stats.png`), fullPage: true });
       await page.click('.quiz[data-i="0"] .btn-map');

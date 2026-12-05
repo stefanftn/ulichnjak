@@ -679,13 +679,78 @@ function quizCards(S) {
       q: `Колико људи има улицу и овде и у граду ${otherName}?`,
       reveal: `${S.both.length}. На пример: ${S.both.slice(0, 6).map((q) => state.wd[q]?.label_sr || state.wd[q]?.label_en || q).join(', ')}.`, filter: 'oba' });
   }
+  const A = S.qa;
+  if (A) {
+    // choice options: the right answer plus some others, in alphabetical order so the answer is not always first
+    const opts = (answer, others) => [...new Set([answer, ...others])].filter((x) => x != null).slice(0, 4).sort((x, y) => String(x).localeCompare(String(y)));
+    const occ = [...A.occBlocks].sort((x, y) => y.ids.length - x.ids.length);
+    if (occ[0]?.ids.length) {
+      Q.push({ id: 'zanimanje', type: 'choice', options: opts(occ[0].id, occ.slice(1, 6).map((o) => o.id).filter((_, k) => k % 2 === 0 || k === 1)), answer: occ[0].id,
+        labels: Object.fromEntries(OCC.map(([id, l]) => [id, l])), q: 'Којим занимањем се бавило највише људи по којима се зову улице?',
+        reveal: bars(occ.slice(0, 6).map((o) => ({ key: o.id, label: o.label, value: o.ids.length })), { highlight: occ[0].id }), filter: 'occ-' + occ[0].id });
+    }
+    if (A.byBorn.length >= 20) {
+      const b = A.byBorn;
+      const o = b[0];
+      Q.push({ id: 'najstariji', type: 'choice', options: opts(o.q, [b[6]?.q, b[12]?.q, b[19]?.q]), answer: o.q,
+        labels: Object.fromEntries([o, b[6], b[12], b[19]].filter(Boolean).map((f) => [f.q, lbl(f.q)])), q: 'Ко је најстарија особа (најраније рођена) по којој се зове улица?',
+        reveal: `${lbl(o.q)}, ${fy(o.born)}. Следе: ${b.slice(1, 4).map((f) => `${lbl(f.q)} (${fy(f.born)})`).join(', ')}.`, filter: 'najstariji' });
+    }
+    if (A.lived.length) {
+      Q.push({ id: 'vek-zivota', type: 'slider', min: 30, max: 90, unit: ' год.', answer: A.avg, q: 'Колико су у просеку живели људи по којима се зову улице?',
+        reveal: `У просеку ${A.avg} година (${A.lived.length} особа са познатим годинама рођења и смрти).`, filter: 'mladi' });
+    }
+    if (A.withLen.length) {
+      const L = A.withLen[0];
+      Q.push({ id: 'najduza', type: 'slider', max: 20, unit: ' km', answer: Math.round(L.len / 1000), q: 'Колико је дугачка најдужа улица у граду?',
+        reveal: `${A.nameOf(L.id)}: ${(L.len / 1000).toFixed(1)} km. Најкраћа има само ${A.withLen[A.withLen.length - 1].len} m.`, filter: 'najduze' });
+    }
+    if (A.most.length >= 4 && state.names[A.most[0].id].periods.length > 2) {
+      const m = A.most;
+      Q.push({ id: 'preimenovana', type: 'choice', options: opts(m[0].id, [m[2].id, m[3].id, m[m.length - 1].id]), answer: m[0].id,
+        labels: Object.fromEntries(m.map((f) => [f.id, A.nameOf(f.id)])), q: 'Која улица је највише пута мењала име?',
+        reveal: `${A.nameOf(m[0].id)}: ${state.names[m[0].id].periods.length} назива (${state.names[m[0].id].periods.map((p) => p.name).join(' ← ')}).`, filter: 'najvise-promena' });
+    }
+    if (A.first.length >= 6) {
+      const f = A.first;
+      Q.push({ id: 'ime', type: 'choice', options: opts(f[0][0], [f[3][0], f[5][0], f[f.length - 1][0]]), answer: f[0][0],
+        labels: Object.fromEntries(f.map(([n]) => [n, n])), q: 'Које је најчешће име људи по којима се зову улице?',
+        reveal: bars(f.slice(0, 6).map(([n, ids]) => ({ key: n, label: n, value: ids.length })), { highlight: f[0][0] }), filter: 'ime-' + norm(f[0][0]) });
+    }
+    if (A.heroes.length) {
+      Q.push({ id: 'heroji', type: 'slider', max: Math.max(50, Math.ceil((A.heroes.length * 2) / 10) * 10), unit: '', answer: A.heroes.length,
+        q: 'Колико улица носи име народног хероја?', reveal: `${A.heroes.length} (према Википодацима, вероватно и више).`, filter: 'heroji' });
+    }
+    if (A.nobel.length) {
+      Q.push({ id: 'nobel', type: 'slider', max: 10, unit: '', answer: A.nobel.length, q: 'Колико добитника Нобелове награде има улицу у овом граду?',
+        reveal: `${A.nobel.length}: ${A.nobel.map((id) => lbl(S.facts.find((f) => f.id === id).q)).join(', ')}.`, filter: 'nobel' });
+    }
+    if (A.withBp.length) {
+      Q.push({ id: 'rodjeni', type: 'slider', max: 100, unit: '%', answer: Math.round((100 * A.local.length) / A.withBp.length),
+        q: 'Колики део људи по којима се зову улице је рођен баш у овом граду?',
+        reveal: `${A.local.length} од ${A.withBp.length} особа са познатим местом рођења (${Math.round((100 * A.local.length) / A.withBp.length)}%).`, filter: 'rodjeni-ovde' });
+    }
+    if (A.withCoord.length >= 8) {
+      const w = A.withCoord;
+      Q.push({ id: 'daleko', type: 'choice', options: opts(w[0].id, [w[3].id, w[6].id, w[w.length - 2].id]), answer: w[0].id,
+        labels: Object.fromEntries(w.map((f) => [f.id, A.nameOf(f.id)])), q: 'Која улица носи име најудаљенијег места?',
+        reveal: list(w.slice(0, 5).map((f) => `${T(A.nameOf(f.id))} <span class="muted">${f.km} km</span>`)), filter: 'daleko' });
+    }
+    const langRows = [['sr', 'Српски'], ['hu', 'Мађарски'], ['de', 'Немачки']].filter(([k]) => A.langs[k]);
+    if (langRows.length >= 2) {
+      const topLang = langRows.reduce((x, y) => (A.langs[y[0]] > A.langs[x[0]] ? y : x))[0];
+      Q.push({ id: 'jezik', type: 'choice', options: ['sr', 'hu', 'de'], answer: topLang, labels: { sr: 'Српском', hu: 'Мађарском', de: 'Немачком' },
+        q: 'На ком језику је било највише старих назива улица (колико знамо)?',
+        reveal: bars(langRows.map(([k, l]) => ({ key: k, label: l, value: A.langs[k] })), { highlight: topLang }), filter: 'strani-nazivi' });
+    }
+  }
   return Q;
 }
 
 function renderQuiz(q, i) {
   const input = q.type === 'slider'
-    ? `<div class="guess"><input type="range" min="0" max="${q.max}" value="${Math.round(q.max / 2)}" aria-label="${T('Твоја процена')}"><output>${Math.round(q.max / 2)}${q.unit}</output></div>`
-    : `<div class="choices">${q.options.map((o) => `<button type="button" class="choice" data-v="${o}">${T(q.labels[o])}</button>`).join('')}</div>`;
+    ? `<div class="guess"><input type="range" min="${q.min || 0}" max="${q.max}" value="${Math.round(((q.min || 0) + q.max) / 2)}" aria-label="${T('Твоја процена')}"><output>${Math.round(((q.min || 0) + q.max) / 2)}${T(q.unit)}</output></div>`
+    : `<div class="choices">${q.options.map((o) => `<button type="button" class="choice" data-v="${esc(o)}">${T(q.labels[o])}</button>`).join('')}</div>`;
   return `<article class="quiz" data-i="${i}">
     <div class="quiz-n">${T('Питање')} ${i + 1}</div>
     <h3>${T(q.q)}</h3>
@@ -1040,6 +1105,8 @@ function statSections(S) {
       ${cross.length ? `<li>${T('Сече се са')}: ${cross.slice(0, 10).map((id) => streetLink(id)).join(', ')}</li>` : ''}
     </ul>`;
   }
+  // values the quiz reuses
+  S.qa = { byBorn, avg, lived, occBlocks, heroes, nobel, local, withBp, withLen, most, first: top(first), withCoord, langs, nameOf };
   sec.push({ id: 'tvoja', title: 'Твоја улица', blocks: [{ title: state.here ? 'Улица у којој си' : 'Последња изабрана улица', keys: 'твоја улица око мене где сам', html: mineHtml }] });
   return sec;
 }
@@ -1047,10 +1114,10 @@ function statSections(S) {
 async function renderStats() {
   const S = await computeStats();
   document.getElementById('statsCity').textContent = t(state.city.name);
-  const Q = quizCards(S);
   S.extra.clear();
   const sections = statSections(S);
   S.sections = sections;
+  const Q = quizCards(S);
   const tab = state.statsTab || 'stat';
   const block = (b) => `<article class="stat-block" data-search="${esc(norm(b.title + ' ' + (b.keys || '')))}">
     <h3>${T(b.title)}</h3>${b.html}
@@ -1085,6 +1152,7 @@ async function renderStats() {
     </div>
     <button type="button" class="to-top" hidden aria-label="${T('На врх')}">↑ ${T('На врх')}</button>`;
   statsBody._quiz = Q;
+  statsView.style.setProperty('--head-h', document.querySelector('.stats-head').offsetHeight + 'px');
   initWorldMaps();
 }
 
@@ -1122,6 +1190,10 @@ function showTab(tab) {
 }
 
 statsBody.addEventListener('input', (e) => {
+  if (e.target.type === 'range') {
+    e.target.nextElementSibling.textContent = e.target.value + t(statsBody._quiz[+e.target.closest('.quiz').dataset.i].unit);
+    return;
+  }
   if (e.target.id !== 'statSearch') return;
   const q = norm(e.target.value.trim());
   let shown = 0;
@@ -1136,6 +1208,12 @@ statsBody.addEventListener('input', (e) => {
   }
   statsBody.querySelector('.stat-empty').hidden = shown > 0;
 });
+statsBody.addEventListener('toggle', (e) => {
+  const sec = e.target;
+  if (!sec.classList?.contains('stat-section') || sec.open) return;
+  const head = document.querySelector('.stats-head').offsetHeight;
+  if (sec.getBoundingClientRect().top < head) statsView.scrollTop += sec.getBoundingClientRect().top - head;
+}, true);
 statsView.addEventListener('scroll', () => {
   const b = statsBody.querySelector('.to-top');
   if (b) b.hidden = statsView.scrollTop < 600;
@@ -1144,7 +1222,7 @@ statsView.addEventListener('scroll', () => {
 function revealQuiz(card, guessText) {
   const q = statsBody._quiz[+card.dataset.i];
   const r = card.querySelector('.reveal');
-  const ans = q.type === 'slider' ? `${q.answer}${q.unit}` : T(q.labels[q.answer]);
+  const ans = q.type === 'slider' ? `${q.answer}${T(q.unit)}` : T(q.labels[q.answer]);
   r.innerHTML = `<div class="answer"><span>${T('Твој одговор')}: <b>${guessText}</b></span><span>${T('Тачно')}: <b>${ans}</b></span></div>
     <div class="reveal-text">${q.reveal.startsWith('<') ? q.reveal : T(q.reveal)}</div>${q.filter ? mapBtn(q.filter) : ''}`;
   r.hidden = false;
@@ -1172,7 +1250,7 @@ statsBody.addEventListener('click', (e) => {
   if (!card || card.classList.contains('done')) return;
   if (e.target.closest('.btn-check')) {
     const input = card.querySelector('input');
-    revealQuiz(card, input.value + statsBody._quiz[+card.dataset.i].unit);
+    revealQuiz(card, input.value + t(statsBody._quiz[+card.dataset.i].unit));
   } else if (e.target.closest('.choice')) {
     const b = e.target.closest('.choice');
     const q = statsBody._quiz[+card.dataset.i];
