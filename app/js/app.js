@@ -108,7 +108,8 @@ const map = new maplibregl.Map({
   zoom: 12,
   attributionControl: { compact: true, customAttribution: `<a href="#" id="aboutLink">${toLatin('О пројекту и изворима')}</a>` },
 });
-map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+// Compass: shows the map rotation; a click turns the map back to north-up
+map.addControl(new maplibregl.NavigationControl({ showCompass: true, visualizePitch: true }), 'top-right');
 
 const baseLabelLayers = [];
 function rememberBaseLabels() {
@@ -132,6 +133,7 @@ function applyStatusStates() {
 }
 
 function removeCityLayers() {
+  clearPins();
   for (const id of ['streets-hit', 'streets-line', 'boundary']) if (map.getLayer(id)) map.removeLayer(id);
   for (const id of ['streets', 'boundary']) if (map.getSource(id)) map.removeSource(id);
 }
@@ -207,6 +209,8 @@ function selectStreet(id, { fly = true } = {}) {
   if (state.selected) map.setFeatureState(featureRef(state.selected), { selected: false });
   state.selected = id;
   map.setFeatureState(featureRef(id), { selected: true });
+  for (const [pid, m] of pins) m.getElement().firstChild.classList.toggle('selected', pid === id);
+  setTimeout(schedulePins, 50); // the card may now cover some pins
   if (fly) {
     const mobile = window.innerWidth <= MOBILE_MAX;
     map.fitBounds([[s.bbox[0], s.bbox[1]], [s.bbox[2], s.bbox[3]]], {
@@ -225,6 +229,7 @@ function closeCard() {
   card.hidden = true;
   card.classList.remove('expanded');
   document.body.classList.remove('card-open');
+  schedulePins();
   writeHash();
 }
 
@@ -511,6 +516,108 @@ document.getElementById('aboutClose').addEventListener('click', () => document.g
 });
 
 // Hooks for automated tests (tests/smoke.mjs)
+// ---------- Pins: when zoomed in, streets in view show a photo of their namesake ----------
+const PIN_MIN_ZOOM = 15.5;
+const PIN_MAX = 30;
+const PIN_GAP = 54; // px between pins
+const pins = new Map(); // street_id -> maplibregl.Marker
+
+function pinInfo(id) {
+  const cur = state.names[id]?.periods?.[0];
+  const q = cur?.named_after?.[0];
+  if (!q) return null;
+  const w = state.wd[q];
+  const name = w?.label_sr || w?.label_en || cur.name;
+  const initials = t(name).replace(/[^\p{L}\s]/gu, '').split(/\s+/).filter(Boolean).slice(0, 2).map((x) => x[0]).join('').toUpperCase();
+  return { image: w?.image || null, name, initials, street: cur.name, person: !!w?.gender || q.startsWith('L-') };
+}
+
+function makePin(id, info) {
+  const el = document.createElement('button');
+  el.type = 'button';
+  el.className = 'street-pin';
+  el.dataset.id = id;
+  el.title = `${t(info.street)}: ${t(info.name)}`;
+  el.setAttribute('aria-label', el.title);
+  el.innerHTML = info.image
+    ? `<img alt="" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(info.image)}?width=96" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${esc(info.initials)}'}))">`
+    : info.person ? `<span>${esc(info.initials)}</span>`
+      : '<span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-6-5.6-6-10a6 6 0 0 1 12 0c0 4.4-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></span>';
+  el.addEventListener('click', (e) => { e.stopPropagation(); selectStreet(id, { fly: false }); });
+  // MapLibre positions the wrapper with a CSS transform, so the pin itself can scale freely
+  const wrap = document.createElement('div');
+  wrap.className = 'pin-wrap';
+  wrap.appendChild(el);
+  return new maplibregl.Marker({ element: wrap, anchor: 'bottom', offset: [0, -9] });
+}
+
+function clearPins() {
+  for (const m of pins.values()) m.remove();
+  pins.clear();
+}
+
+// Screen areas covered by the search bar and the card (no pins there)
+function underPanels(p) {
+  for (const sel of ['.topbar .bar', '#card:not([hidden])']) {
+    const r = document.querySelector(sel)?.getBoundingClientRect();
+    if (r && p.x > r.left - 24 && p.x < r.right + 24 && p.y > r.top && p.y < r.bottom + 50) return true;
+  }
+  return false;
+}
+
+function updatePins() {
+  if (!map.getLayer('streets-line') || map.getZoom() < PIN_MIN_ZOOM) { clearPins(); return; }
+  const c = map.getCanvas();
+  const center = { x: c.clientWidth / 2, y: c.clientHeight / 2 };
+  // One candidate point per street: the middle of its longest piece on screen
+  const best = new Map();
+  for (const f of map.queryRenderedFeatures({ layers: ['streets-line'] })) {
+    const id = f.properties.street_id;
+    if (!state.names[id]?.periods?.[0]?.named_after?.length) continue;
+    const lines = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates;
+    for (const line of lines) {
+      const pts = line.map((x) => map.project(x));
+      let len = 0;
+      for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+      if (len < 40 || (best.get(id)?.len ?? 0) >= len) continue;
+      let half = len / 2, i = 1;
+      for (; i < pts.length; i++) {
+        const d = Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+        if (half <= d) break;
+        half -= d;
+      }
+      i = Math.min(i, pts.length - 1);
+      const a = pts[i - 1], b = pts[i], d = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+      const p = { x: a.x + ((b.x - a.x) * half) / d, y: a.y + ((b.y - a.y) * half) / d };
+      if (p.x < 20 || p.y < 60 || p.x > c.clientWidth - 20 || p.y > c.clientHeight - 10) continue;
+      if (underPanels(p)) continue;
+      best.set(id, { id, len, p });
+    }
+  }
+  // Pins with a photo first, then the ones closer to the middle of the screen; no two pins too close
+  const cand = [...best.values()].map((x) => ({ ...x, info: pinInfo(x.id) })).filter((x) => x.info);
+  cand.sort((a, b) => (!!b.info.image - !!a.info.image) || (b.id === state.selected) - (a.id === state.selected)
+    || Math.hypot(a.p.x - center.x, a.p.y - center.y) - Math.hypot(b.p.x - center.x, b.p.y - center.y));
+  const chosen = [];
+  for (const x of cand) {
+    if (chosen.length >= PIN_MAX) break;
+    if (chosen.some((y) => Math.hypot(x.p.x - y.p.x, x.p.y - y.p.y) < PIN_GAP)) continue;
+    chosen.push(x);
+  }
+  const keep = new Set(chosen.map((x) => x.id));
+  for (const [id, m] of pins) if (!keep.has(id)) { m.remove(); pins.delete(id); }
+  for (const x of chosen) {
+    const lngLat = map.unproject([x.p.x, x.p.y]);
+    let m = pins.get(x.id);
+    if (!m) { m = makePin(x.id, x.info).setLngLat(lngLat).addTo(map); pins.set(x.id, m); } else m.setLngLat(lngLat);
+    m.getElement().firstChild.classList.toggle('selected', x.id === state.selected);
+  }
+}
+let pinTimer = null;
+const schedulePins = () => { clearTimeout(pinTimer); pinTimer = setTimeout(updatePins, 120); };
+map.on('moveend', schedulePins);
+map.on('idle', () => { if (!pins.size && map.getZoom() >= PIN_MIN_ZOOM) schedulePins(); });
+
 // ---------- "Oko mene": where am I and why is this street called like that ----------
 const nearMeBtn = document.getElementById('nearMe');
 const toastEl = document.getElementById('toast');
@@ -655,6 +762,16 @@ nearMeBtn.addEventListener('click', () => (near.watch != null ? stopNearMe() : s
 map.on('dragstart', () => { near.follow = false; });
 
 window.__ulichnjak = {
+  pinCount: () => pins.size,
+  // a point on a rendered street that has a known namesake (for the pin test)
+  namedStreetPoint() {
+    const f = map.queryRenderedFeatures({ layers: ['streets-line'] })
+      .find((x) => state.names[x.properties.street_id]?.periods?.[0]?.named_after?.length);
+    if (!f) return null;
+    const line = f.geometry.type === 'LineString' ? f.geometry.coordinates : f.geometry.coordinates[0];
+    return { pt: line[Math.floor(line.length / 2)] };
+  },
+  zoomTo: (lngLat, zoom) => map.jumpTo({ center: lngLat, zoom }),
   // a point in the middle of a rendered segment of the street (for the "Oko mene" test)
   pointOnStreet(id) {
     const f = map.queryRenderedFeatures({ layers: ['streets-line'] }).find((x) => x.properties.street_id === id);

@@ -164,6 +164,26 @@ body.card-open .legend { display: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .loading[hidden] { display: none; }
 
+/* Street pins: photo of the namesake on streets in view (zoomed in) */
+.street-pin {
+  position: relative; width: 44px; height: 44px; padding: 0; border: 3px solid #fff; border-radius: 50%;
+  background: var(--primary); box-shadow: 0 4px 12px rgba(24, 38, 44, .3); cursor: pointer; overflow: visible;
+  animation: pin-in .25s cubic-bezier(.2, .8, .2, 1); transition: transform .15s ease;
+}
+.street-pin::after {
+  content: ""; position: absolute; left: 50%; bottom: -9px; transform: translateX(-50%);
+  border: 6px solid transparent; border-top: 7px solid #fff; border-bottom: 0;
+}
+.street-pin img, .street-pin span {
+  display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; object-fit: cover;
+  color: #fff; font: 800 14px var(--sans); letter-spacing: .3px;
+}
+.pin-wrap:hover, .pin-wrap:has(.selected) { z-index: 3; }
+.street-pin:hover { transform: scale(1.12); }
+.street-pin.selected { border-color: var(--selected); transform: scale(1.18); }
+.street-pin.selected::after { border-top-color: var(--selected); }
+@keyframes pin-in { from { opacity: 0; transform: translateY(6px) scale(.6); } to { opacity: 1; transform: none; } }
+
 /* "Oko mene" button and toast */
 .near-me {
   position: fixed; z-index: 6; right: 12px; bottom: 34px; display: inline-flex; align-items: center; gap: 8px;
