@@ -145,6 +145,22 @@ for (const viewport of [{ width: 1280, height: 800, name: 'desktop' }, { width: 
         if (await page.isVisible('#nearMe')) await page.click('#nearMe');
       }
 
+      // Statistics page: quiz answer, then "show on map" applies a filter
+      await page.click('#statsBtn');
+      await page.waitForSelector('#statsView:not([hidden]) .quiz', { timeout: 10000 }).catch(() => fail(`${label}: statistics page did not open`));
+      const statsText = await page.innerText('#statsView');
+      if (/[\u0400-\u04FF]/.test(statsText)) fail(`${label}: Cyrillic on the statistics page near "${statsText.match(/.{0,20}[\u0400-\u04FF].{0,20}/)[0]}"`);
+      if (/[\u2013\u2014]/.test(statsText)) fail(`${label}: long dash on the statistics page`);
+      await page.click('.quiz[data-i="0"] .btn-check');
+      await page.waitForSelector('.quiz[data-i="0"] .reveal:not([hidden]) .btn-map', { timeout: 3000 }).catch(() => fail(`${label}: quiz answer was not revealed`));
+      await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-stats.png`), fullPage: true });
+      await page.click('.quiz[data-i="0"] .btn-map');
+      await page.waitForFunction(() => window.__ulichnjak.filter?.count >= 0, null, { timeout: 5000 }).catch(() => fail(`${label}: filter from the quiz was not applied`));
+      if (!(await page.isVisible('#filterChip'))) fail(`${label}: filter chip not shown on the map`);
+      await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}-filter.png`) });
+      await page.click('#filterChip button');
+      if (await page.evaluate(() => window.__ulichnjak.filter)) fail(`${label}: filter was not removed`);
+
       await page.screenshot({ path: path.join(outDir, `${city}-${viewport.name}.png`) });
       const relevant = errors.filter((e) => !/favicon|Failed to load resource.*(204|commons)/i.test(e));
       if (relevant.length) fail(`${label}: console errors:\n  ${relevant.join('\n  ')}`);

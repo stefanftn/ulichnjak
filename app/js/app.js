@@ -3,7 +3,7 @@ import { toLatin } from './translit.js';
 /* global maplibregl, pmtiles */
 const BASEMAP = 'https://tiles.openfreemap.org/styles/positron';
 // One street colour (turquoise); the selected street is orange
-const COLORS = { street: '#1fb5ad', hover: '#13857f', selected: '#ff8a00' };
+const COLORS = { street: '#1fb5ad', hover: '#13857f', selected: '#ff8a00', dim: '#c3cdd0' };
 const MOBILE_MAX = 700;
 
 const state = {
@@ -56,12 +56,14 @@ function years(p, former = false) {
 // ---------- URL state: #city=<id>&street=<street_id> ----------
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
-  return { city: p.get('city'), street: p.get('street') };
+  return { city: p.get('city'), street: p.get('street'), view: p.get('view'), filter: p.get('filter') };
 }
 function writeHash() {
   const p = new URLSearchParams();
   if (state.city) p.set('city', state.city.id);
   if (state.selected) p.set('street', state.selected);
+  if (state.view) p.set('view', state.view);
+  if (state.filter) p.set('filter', state.filter.id);
   history.replaceState(null, '', '#' + p.toString());
 }
 
@@ -176,9 +178,10 @@ function addCityLayers() {
       'line-color': ['case',
         ['boolean', ['feature-state', 'selected'], false], COLORS.selected,
         ['boolean', ['feature-state', 'hover'], false], COLORS.hover,
+        ['boolean', ['feature-state', 'dim'], false], COLORS.dim,
         COLORS.street],
       'line-width': ['interpolate', ['linear'], ['zoom'], 12, ['*', mult, 0.6], 14, ['*', mult, 1.2], 16, ['*', mult, 2.6], 18, ['*', mult, 6]],
-      'line-opacity': 0.9,
+      'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.5, 0.9],
     },
   }, firstSymbol);
   // Wide invisible layer so streets are easy to hit with a finger
@@ -420,6 +423,7 @@ cityPicker.addEventListener('change', () => switchCity(cityPicker.value, { anima
 
 async function switchCity(cityId, { animate = false, street = null } = {}) {
   if (state.selected) closeCard();
+  if (state.filter) clearFilter();
   state.ready = false;
   await loadCityData(cityId);
   savePref('city', cityId);
@@ -513,10 +517,263 @@ document.getElementById('aboutClose').addEventListener('click', () => document.g
   rememberBaseLabels();
   await switchCity(wanted, { street: fromHash.street });
   document.getElementById('loading').hidden = true;
+  if (fromHash.filter) await applyFilter(fromHash.filter);
+  if (fromHash.view === 'stats') await openStats();
 })().catch((e) => {
   console.error(e);
   document.getElementById('loading').textContent = 'Greška pri učitavanju: ' + e.message;
 });
+
+// ---------- Statistics page: quiz, numbers and filters that go back to the map ----------
+const PLACE_TYPES = new Set(['Q4022', 'Q515', 'Q486972', 'Q8502', 'Q1549591', 'Q46831', 'Q82794', 'Q1620908', 'Q7930989', 'Q532', 'Q3957',
+  'Q44613', 'Q23397', 'Q6256', 'Q3624078', 'Q56061', 'Q123705', 'Q5119', 'Q2221906', 'Q23442', 'Q1093829', 'Q15284', 'Q747074', 'Q3024240']);
+const EVENT_TYPES = new Set(['Q178561', 'Q13418847', 'Q1197685', 'Q124734', 'Q198', 'Q1190554', 'Q645883', 'Q180684']);
+const PLACE_WORDS = /насеље|град|село|река|планин|општин|регион|област|острв|језер|манастир|држава|варош|котар|city|town|village|river|mountain|municipal|region|island|lake|country|monastery/i;
+const EVENT_WORDS = /битка|рат |устан|празник|ослобођењ|battle|uprising|war\b|holiday|revolution/i;
+
+// What a namesake is: { kind: 'osoba'|'mesto'|'dogadjaj'|'ostalo', gender, born }
+function namesakeKind(q) {
+  const w = state.wd[q];
+  const p = state.localPeople?.[q];
+  if (p) return { kind: p.type === 'osoba' ? 'osoba' : 'ostalo', gender: p.gender || null, born: p.born ?? null };
+  if (!w) return { kind: 'ostalo', gender: null, born: null };
+  if (w.gender || (w.instance_of || []).includes('Q5')) return { kind: 'osoba', gender: w.gender || null, born: w.born ?? null };
+  const types = w.instance_of || [];
+  const desc = `${w.description_sr || ''} ${w.description_en || ''}`;
+  if (types.some((x) => EVENT_TYPES.has(x)) || EVENT_WORDS.test(desc)) return { kind: 'dogadjaj', gender: null, born: null };
+  if (types.some((x) => PLACE_TYPES.has(x)) || PLACE_WORDS.test(desc)) return { kind: 'mesto', gender: null, born: null };
+  return { kind: 'ostalo', gender: null, born: null };
+}
+
+// Facts per street of the current city (only streets on the map)
+function streetFacts() {
+  const out = [];
+  for (const s of state.index.streets) {
+    const e = state.names[s.id];
+    const cur = e?.periods?.[0];
+    const q = cur?.named_after?.[0];
+    const k = q ? namesakeKind(q) : { kind: e ? 'opisni' : 'nepoznato', gender: null, born: null };
+    const century = k.born ? Math.floor((k.born - 1) / 100) + 1 : null;
+    out.push({ id: s.id, q, ...k, century, renamed: (e?.periods?.length || 0) > 1 });
+  }
+  return out;
+}
+
+const KIND_LABEL = { osoba: 'Особе', mesto: 'Места и крајеви', dogadjaj: 'Догађаји', ostalo: 'Остали појмови', opisni: 'Описни називи (дрвеће, занати, правци…)' };
+const roman = (n) => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'][n] || String(n);
+
+// Filters that can be shown on the map
+function makeFilters(facts, otherQs) {
+  const F = [
+    { id: 'zene', label: 'Улице назване по женама', test: (f) => f.kind === 'osoba' && f.gender === 'z' },
+    { id: 'muskarci', label: 'Улице назване по мушкарцима', test: (f) => f.kind === 'osoba' && f.gender === 'm' },
+    { id: 'mesta', label: 'Улице назване по местима и крајевима', test: (f) => f.kind === 'mesto' },
+    { id: 'dogadjaji', label: 'Улице назване по догађајима', test: (f) => f.kind === 'dogadjaj' },
+    { id: 'opisni', label: 'Улице са описним називима', test: (f) => f.kind === 'opisni' },
+    { id: 'promena', label: 'Улице које су мењале име', test: (f) => f.renamed },
+  ];
+  if (otherQs.size) F.push({ id: 'oba', label: 'Особе које имају улицу и у другом граду', test: (f) => f.kind === 'osoba' && otherQs.has(f.q) });
+  for (const c of [...new Set(facts.map((f) => f.century).filter(Boolean))].sort((a, b) => a - b)) {
+    F.push({ id: 'vek' + c, label: `Особе рођене у ${roman(c)} веку`, test: (f) => f.kind === 'osoba' && f.century === c });
+  }
+  for (const f of F) f.count = facts.filter(f.test).length;
+  return F.filter((f) => f.count > 0);
+}
+
+const statsView = document.getElementById('statsView');
+const statsBody = document.getElementById('statsBody');
+const filterChip = document.getElementById('filterChip');
+let statsCache = null;
+
+async function otherCityQs() {
+  const qs = new Set();
+  for (const c of state.cities) {
+    if (c.id === state.city.id) continue;
+    const names = await getJson(`data/cities/${c.id}/names.json`, {});
+    for (const e of Object.values(names)) for (const q of e.periods?.[0]?.named_after || []) qs.add(q);
+  }
+  return qs;
+}
+
+async function loadLocalPeople() {
+  if (state.localPeople) return;
+  state.localPeople = {};
+  if (!state.peopleIndex) state.peopleIndex = new Set(await getJson('data/people/index.json', []));
+  await Promise.all([...state.peopleIndex].map(async (id) => { state.localPeople[id] = await getJson(`data/people/${encodeURIComponent(id)}.json`, null); }));
+}
+
+async function computeStats() {
+  if (statsCache?.city === state.city.id) return statsCache;
+  await loadLocalPeople();
+  const facts = streetFacts();
+  const otherQs = await otherCityQs();
+  const persons = facts.filter((f) => f.kind === 'osoba');
+  const women = persons.filter((f) => f.gender === 'z').length;
+  const kinds = {};
+  for (const f of facts) if (KIND_LABEL[f.kind]) kinds[f.kind] = (kinds[f.kind] || 0) + 1;
+  const centuries = {};
+  for (const f of persons) if (f.century) centuries[f.century] = (centuries[f.century] || 0) + 1;
+  const both = new Set(persons.filter((f) => otherQs.has(f.q)).map((f) => f.q));
+  statsCache = {
+    city: state.city.id, facts, total: facts.length, persons: persons.length, women, men: persons.filter((f) => f.gender === 'm').length,
+    womenPct: persons.length ? Math.round((100 * women) / persons.length) : 0,
+    renamed: facts.filter((f) => f.renamed).length, kinds, centuries, both: [...both], otherQs,
+    filters: makeFilters(facts, otherQs),
+  };
+  statsCache.renamedPct = Math.round((100 * statsCache.renamed) / statsCache.total);
+  return statsCache;
+}
+
+function bars(rows, { highlight } = {}) {
+  const max = Math.max(...rows.map((r) => r.value), 1);
+  return `<div class="bars">${rows.map((r) => `<div class="bar-row${r.key === highlight ? ' hi' : ''}">
+    <span class="bar-label">${T(r.label)}</span>
+    <span class="bar-track"><span class="bar-fill" style="width:${(100 * r.value) / max}%"></span></span>
+    <span class="bar-val">${r.value}</span></div>`).join('')}</div>`;
+}
+const mapBtn = (fid, label = 'Прикажи на мапи') => `<button class="btn-map" type="button" data-filter="${fid}">${T(label)}</button>`;
+
+function quizCards(S) {
+  const otherName = state.cities.filter((c) => c.id !== state.city.id).map((c) => c.name).join(', ');
+  const kindRows = Object.entries(S.kinds).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ key: k, label: KIND_LABEL[k], value: v }));
+  const topKind = kindRows[0]?.key;
+  const centRows = Object.entries(S.centuries).sort((a, b) => a[0] - b[0]).map(([c, v]) => ({ key: +c, label: `${roman(+c)} век`, value: v }));
+  const topCent = centRows.reduce((a, b) => (b.value > (a?.value ?? -1) ? b : a), null)?.key;
+  const Q = [
+    { id: 'zene', type: 'slider', max: 50, unit: '%', answer: S.womenPct,
+      q: 'Шта мислиш, колики део улица названих по људима носи име жене?',
+      reveal: `${S.women} од ${S.persons} улица названих по људима носи име жене (${S.womenPct}%). Мушкарци: ${S.men}.`, filter: 'zene' },
+    { id: 'vrsta', type: 'choice', options: ['osoba', 'mesto', 'opisni', 'dogadjaj'].filter((k) => S.kinds[k]), answer: topKind,
+      q: 'По чему је названо највише улица?', labels: KIND_LABEL,
+      reveal: bars(kindRows, { highlight: topKind }), filter: { osoba: 'muskarci', mesto: 'mesta', opisni: 'opisni', dogadjaj: 'dogadjaji' }[topKind] },
+    { id: 'vek', type: 'choice', options: centRows.map((r) => r.key).filter((c) => c >= 14).slice(-5), answer: topCent,
+      q: 'У ком веку је рођено највише људи по којима се зову улице?', labels: Object.fromEntries(centRows.map((r) => [r.key, r.label])),
+      reveal: bars(centRows, { highlight: topCent }), filter: 'vek' + topCent },
+    { id: 'promena', type: 'slider', max: 100, unit: '%', answer: S.renamedPct,
+      q: 'Колики део улица је, колико знамо, некада носио друго име?',
+      reveal: `За ${S.renamed} од ${S.total} улица (${S.renamedPct}%) знамо бар један ранији назив. Стварни број је вероватно већи, истраживање још траје.`, filter: 'promena' },
+  ];
+  if (otherName && S.both.length) {
+    Q.push({ id: 'oba', type: 'slider', max: Math.max(50, Math.ceil((S.both.length * 2) / 50) * 50), unit: '', answer: S.both.length,
+      q: `Колико људи има улицу и овде и у граду ${otherName}?`,
+      reveal: `${S.both.length}. На пример: ${S.both.slice(0, 6).map((q) => state.wd[q]?.label_sr || state.wd[q]?.label_en || q).join(', ')}.`, filter: 'oba' });
+  }
+  return Q;
+}
+
+function renderQuiz(q, i) {
+  const input = q.type === 'slider'
+    ? `<div class="guess"><input type="range" min="0" max="${q.max}" value="${Math.round(q.max / 2)}" aria-label="${T('Твоја процена')}"><output>${Math.round(q.max / 2)}${q.unit}</output></div>`
+    : `<div class="choices">${q.options.map((o) => `<button type="button" class="choice" data-v="${o}">${T(q.labels[o])}</button>`).join('')}</div>`;
+  return `<article class="quiz" data-i="${i}">
+    <div class="quiz-n">${T('Питање')} ${i + 1}</div>
+    <h3>${T(q.q)}</h3>
+    ${input}
+    ${q.type === 'slider' ? `<button type="button" class="btn-check">${T('Провери')}</button>` : ''}
+    <div class="reveal" hidden></div>
+  </article>`;
+}
+
+async function renderStats() {
+  const S = await computeStats();
+  document.getElementById('statsCity').textContent = t(state.city.name);
+  const Q = quizCards(S);
+  statsBody.innerHTML = `
+    <section class="stats-intro"><p>${T('Прво погоди, па погледај праве бројке. Сваки одговор можеш да прикажеш на мапи.')}</p></section>
+    <section class="quiz-list">${Q.map(renderQuiz).join('')}</section>
+    <section class="stats-all">
+      <h2>${T('Све бројке')}</h2>
+      <div class="tiles">
+        <div class="tile"><b>${S.total}</b><span>${T('улица на мапи')}</span></div>
+        <div class="tile"><b>${S.persons}</b><span>${T('по људима')}</span></div>
+        <div class="tile"><b>${S.women}</b><span>${T('по женама')}</span></div>
+        <div class="tile"><b>${S.renamed}</b><span>${T('са ранијим називом')}</span></div>
+      </div>
+      <h3>${T('Филтери за мапу')}</h3>
+      <ul class="filter-list">${S.filters.map((f) => `<li><span>${T(f.label)}</span><span class="cnt">${f.count}</span>${mapBtn(f.id, 'На мапу')}</li>`).join('')}</ul>
+      <p class="stats-note">${T('Бројке важе за улице које су на мапи и за оно што је до сада истражено. Пол и врста појма долазе из Википодатака.')}</p>
+    </section>`;
+  statsBody._quiz = Q;
+}
+
+function revealQuiz(card, guessText) {
+  const q = statsBody._quiz[+card.dataset.i];
+  const r = card.querySelector('.reveal');
+  const ans = q.type === 'slider' ? `${q.answer}${q.unit}` : T(q.labels[q.answer]);
+  r.innerHTML = `<div class="answer"><span>${T('Твој одговор')}: <b>${guessText}</b></span><span>${T('Тачно')}: <b>${ans}</b></span></div>
+    <div class="reveal-text">${q.reveal.startsWith('<') ? q.reveal : T(q.reveal)}</div>${q.filter ? mapBtn(q.filter) : ''}`;
+  r.hidden = false;
+  card.classList.add('done');
+  for (const el of card.querySelectorAll('input, .choice, .btn-check')) el.disabled = true;
+}
+
+statsBody.addEventListener('input', (e) => {
+  if (e.target.type === 'range') e.target.nextElementSibling.textContent = e.target.value + statsBody._quiz[+e.target.closest('.quiz').dataset.i].unit;
+});
+statsBody.addEventListener('click', (e) => {
+  const card = e.target.closest('.quiz');
+  if (e.target.closest('.btn-map')) { applyFilter(e.target.closest('.btn-map').dataset.filter); closeStats(); return; }
+  if (!card || card.classList.contains('done')) return;
+  if (e.target.closest('.btn-check')) {
+    const input = card.querySelector('input');
+    revealQuiz(card, input.value + statsBody._quiz[+card.dataset.i].unit);
+  } else if (e.target.closest('.choice')) {
+    const b = e.target.closest('.choice');
+    const q = statsBody._quiz[+card.dataset.i];
+    for (const c of card.querySelectorAll('.choice')) c.classList.toggle('right', c.dataset.v === String(q.answer));
+    b.classList.add('picked');
+    revealQuiz(card, b.textContent);
+  }
+});
+
+async function openStats() {
+  if (state.selected) closeCard();
+  statsView.hidden = false;
+  document.body.classList.add('stats-open');
+  statsBody.innerHTML = `<p class="stats-loading">${T('Рачунам…')}</p>`;
+  state.view = 'stats';
+  writeHash();
+  await renderStats();
+  statsView.scrollTop = 0;
+}
+function closeStats() {
+  statsView.hidden = true;
+  document.body.classList.remove('stats-open');
+  state.view = null;
+  writeHash();
+}
+document.getElementById('statsBtn').addEventListener('click', openStats);
+document.getElementById('statsBack').addEventListener('click', closeStats);
+
+// Map filter: matching streets stay turquoise, the rest fades out; pins only on matching streets
+async function applyFilter(fid) {
+  const S = await computeStats();
+  const f = S.filters.find((x) => x.id === fid);
+  if (!f) return;
+  const match = new Set(S.facts.filter(f.test).map((x) => x.id));
+  state.filter = { id: fid, label: f.label, match };
+  for (const s of state.index.streets) map.setFeatureState(featureRef(s.id), { dim: !match.has(s.id) });
+  filterChip.innerHTML = `<span>${T(f.label)}: <b>${match.size}</b></span><button type="button" aria-label="${T('Уклони филтер')}">×</button>`;
+  filterChip.hidden = false;
+  writeHash();
+  // show all matching streets
+  const bb = [180, 90, -180, -90];
+  for (const s of state.index.streets) {
+    if (!match.has(s.id)) continue;
+    bb[0] = Math.min(bb[0], s.bbox[0]); bb[1] = Math.min(bb[1], s.bbox[1]); bb[2] = Math.max(bb[2], s.bbox[2]); bb[3] = Math.max(bb[3], s.bbox[3]);
+  }
+  if (match.size) map.fitBounds([[bb[0], bb[1]], [bb[2], bb[3]]], { padding: { top: 120, bottom: 60, left: 40, right: 60 }, maxZoom: 16, duration: 600 });
+  updatePins();
+}
+function clearFilter() {
+  if (!state.filter) return;
+  state.filter = null;
+  if (state.index) for (const s of state.index.streets) map.setFeatureState(featureRef(s.id), { dim: false });
+  filterChip.hidden = true;
+  writeHash();
+  updatePins();
+}
+filterChip.addEventListener('click', (e) => { if (e.target.closest('button')) clearFilter(); });
 
 // Hooks for automated tests (tests/smoke.mjs)
 // ---------- Pins: when zoomed in, streets in view show a photo of their namesake ----------
@@ -609,6 +866,7 @@ function updatePins() {
   for (const f of map.queryRenderedFeatures({ layers: ['streets-line'] })) {
     const id = f.properties.street_id;
     if (!state.names[id]?.periods?.[0]?.named_after?.length) continue;
+    if (state.filter && !state.filter.match.has(id)) continue;
     const lines = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates;
     for (const line of lines) {
       const pts = line.map((x) => map.project(x));
@@ -797,6 +1055,7 @@ nearMeBtn.addEventListener('click', () => (near.watch != null ? stopNearMe() : s
 map.on('dragstart', () => { near.follow = false; });
 
 window.__ulichnjak = {
+  get filter() { return state.filter ? { id: state.filter.id, count: state.filter.match.size } : null; },
   pinCount: () => pins.size,
   // a point on a rendered street that has a known namesake (for the pin test)
   namedStreetPoint() {

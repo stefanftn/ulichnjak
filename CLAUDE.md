@@ -49,9 +49,9 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 | 1 | Mapa grada + klik na ulicu → kartica sa poreklom i istorijom naziva | tehnička osnova gotova, istraživanje Pančeva u toku |
 | 2 | Kartica osobe (biografija, slika, sve ulice po toj osobi u svim gradovima) | — |
 | 3 | Vremenski klizač (mapa prikazuje nazive važeće u izabranoj godini) | — |
-| 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | — |
+| 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | grana `feature/stats`: posebna stranica „Ulice u brojkama“ (dugme sa grafikonom u traci, `#view=stats`): kviz (prvo pogađaš, pa vidiš tačan odgovor), sve brojke, filteri koji se prikazuju na mapi (`#filter=<id>`, ostale ulice sive, čip sa brojem i ×) |
 | 5 | Tematske šetnje (ruta na mapi + tekst) | — |
-| 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | gotovo na grani `feature/location`: dugme „Oko mene“, plava tačka, najbliža ulica do 60 m otvara karticu sa oznakom „Ovde si sada“, praćenje dok hodaš (provera na ~15 m), sam prelazi u drugi grad (bbox iz build-ovanog `cities.json`) |
+| 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | gotovo (u `main`): dugme „Oko mene“, plava tačka, najbliža ulica do 60 m otvara karticu sa oznakom „Ovde si sada“, praćenje dok hodaš (provera na ~15 m), sam prelazi u drugi grad (bbox iz build-ovanog `cities.json`) |
 
 ## Gradovi
 
@@ -225,6 +225,11 @@ Redosled batch-eva za grad:
 - Dugme ispod kompasa pali/gasi pinove (pamti se u pregledaču).
 - Najviše 30 pinova, najmanje 74 px razmaka, prednost imaju pinovi sa slikom i oni bliže sredini ekrana; nema pinova ispod pretrage, kartice i dugmadi. Klik na pin otvara karticu ulice.
 - Kompas (gore desno) pokazuje rotaciju mape; klik vraća sever gore.
+
+## Statistika
+
+- Vrsta pojma po kome je ulica nazvana (`namesakeKind` u `app.js`): osoba (Wikidata pol ili Q5), mesto, događaj ili ostalo (po `instance_of` i ključnim rečima u opisu), opisni naziv (nema `named_after`). Lokalne osobe iz `data/people/L-*.json`.
+- Brojke važe za ulice na mapi i za ono što je istraženo; stranica to i kaže.
 
 ## Provera (pre nego što se grana proglasi spremnom)
 
