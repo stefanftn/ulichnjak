@@ -550,7 +550,7 @@ function makePin(id, info) {
   el.dataset.id = id;
   el.title = `${t(info.street)}: ${t(info.name)}`;
   el.setAttribute('aria-label', el.title);
-  const short = shortName(t(info.name));
+  const short = shortName(t(info.street)); // label under the pin: the street's name
   el.innerHTML = info.image
     ? `<img alt="" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(info.image)}?width=96" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${esc(info.initials)}'}))">`
     : info.person ? `<span>${esc(info.initials)}</span>`

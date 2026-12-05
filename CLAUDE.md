@@ -221,7 +221,7 @@ Redosled batch-eva za grad:
 
 - Sve ulice su iste tirkizne boje (`#1fb5ad`), izabrana je narandžasta (`#ff8a00`). Nema legende ni boja po statusu istraženosti (Stefanova odluka).
 
-- Od zuma 14.5 ulice u vidokrugu dobijaju pin sa slikom osobe/pojma po kome se danas zovu i imenom ispod (slika sa Commons-a iz `wikidata_cache.json`; bez slike: inicijali za osobe, ikonica za mesta i pojmove).
+- Od zuma 14.5 ulice u vidokrugu dobijaju pin sa slikom osobe/pojma po kome se danas zovu i imenom ulice ispod (slika sa Commons-a iz `wikidata_cache.json`; bez slike: inicijali za osobe, ikonica za mesta i pojmove).
 - Dugme ispod kompasa pali/gasi pinove (pamti se u pregledaču).
 - Najviše 30 pinova, najmanje 74 px razmaka, prednost imaju pinovi sa slikom i oni bliže sredini ekrana; nema pinova ispod pretrage, kartice i dugmadi. Klik na pin otvara karticu ulice.
 - Kompas (gore desno) pokazuje rotaciju mape; klik vraća sever gore.
