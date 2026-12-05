@@ -49,9 +49,9 @@ Web aplikacija (PWA, radi i na telefonu) sa mapom grada. Klikom na ulicu korisni
 | 1 | Mapa grada + klik na ulicu → kartica sa poreklom i istorijom naziva | tehnička osnova gotova, istraživanje Pančeva u toku |
 | 2 | Kartica osobe (biografija, slika, sve ulice po toj osobi u svim gradovima) | — |
 | 3 | Vremenski klizač (mapa prikazuje nazive važeće u izabranoj godini) | — |
-| 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | — |
+| 4 | Filteri po kategorijama + statistika (npr. žene/muškarci) | grana `feature/stats`: posebna stranica „Ulice u brojkama“ (dugme sa grafikonom u traci, `#view=stats`) sa dva taba: „Statistike“ (pretraga, blokovi; ispod svakog bloka sklopljen „Filter za mapu“) i „Kviz“ (`&tab=kviz`; prvo pogađaš, pa vidiš tačan odgovor), filteri koji se prikazuju na mapi (`#filter=<id>`, ostale ulice sive, čip sa brojem i ×) |
 | 5 | Tematske šetnje (ruta na mapi + tekst) | — |
-| 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | gotovo na grani `feature/location`: dugme „Oko mene“, plava tačka, najbliža ulica do 60 m otvara karticu sa oznakom „Ovde si sada“, praćenje dok hodaš (provera na ~15 m), sam prelazi u drugi grad (bbox iz build-ovanog `cities.json`) |
+| 6 | „Oko mene“ (GPS: u kojoj si ulici i zašto se tako zove) | gotovo (u `main`): dugme „Oko mene“, plava tačka, najbliža ulica do 60 m otvara karticu sa oznakom „Ovde si sada“, praćenje dok hodaš (provera na ~15 m), sam prelazi u drugi grad (bbox iz build-ovanog `cities.json`) |
 
 ## Gradovi
 
@@ -88,6 +88,7 @@ data/
   people/<id>.json            osobe i pojmovi, ZAJEDNIČKI za sve gradove
   categories.json             zatvoren spisak kategorija (ne izmišljaj nove bez potrebe)
   wikidata_cache.json         GENERISANO — Wikidata podaci za sve pomenute Q-ID-jeve
+  wikidata_labels.json        GENERISANO — nazivi zanimanja, nagrada, mesta rođenja, država (za statistiku)
   extracts/<id>.json          GENERISANO — uvodni pasus članka sa sr.wikipedia (CC BY-SA, prikazuje se uz navod izvora)
   cities/<grad>/
     city.json                 podešavanja grada
@@ -225,6 +226,16 @@ Redosled batch-eva za grad:
 - Dugme ispod kompasa pali/gasi pinove (pamti se u pregledaču).
 - Najviše 30 pinova, najmanje 74 px razmaka, prednost imaju pinovi sa slikom i oni bliže sredini ekrana; nema pinova ispod pretrage, kartice i dugmadi. Klik na pin otvara karticu ulice.
 - Kompas (gore desno) pokazuje rotaciju mape; klik vraća sever gore.
+
+## Statistika
+
+- Vrsta pojma po kome je ulica nazvana (`namesakeKind` u `app.js`): osoba (Wikidata pol ili Q5), mesto, događaj ili ostalo (po `instance_of` i ključnim rečima u opisu), opisni naziv (nema `named_after`). Lokalne osobe iz `data/people/L-*.json`.
+- Brojke važe za ulice na mapi i za ono što je istraženo; stranica to i kaže.
+- Kviz (`quizCards`) ima 16 pitanja; vrednosti uzima iz `S.qa` koje puni `statSections()`. Pitanja bez dovoljno podataka za dati grad se preskaču. Test proverava da ih je bar 10 i da se svako može odgovoriti.
+- Statistike su podeljene u sekcije (Osobe, Zanimanja i zasluge, Poreklo osoba, Mesta i pojmovi, Promene naziva, Geografija ulica, Imena i jezik, Poređenje gradova, Izvori, Na današnji dan, Tvoja ulica) u `statSections()`; svaka sekcija se zatvara, naslov sekcije ostaje zalepljen na vrhu dok si u njoj (može da se zatvori odatle), navigacija na vrhu i dugme „Na vrh“. Stefan je izabrao koje statistike ulaze (spisak od 100 predloga).
+- Dodatni Wikidata podaci (fetch-city): `occupations`, `awards`, `member_of`, `birthplace`, `citizenship`, `country`, `coord`, `born_date`/`died_date`, `nicknames` u `wikidata_cache.json`; nazivi tih pojmova i koordinate mesta rođenja u `data/wikidata_labels.json` (GENERISANO).
+- Build u `streets_index.json` dodaje dužinu ulice (`len`, m) i parove ulica koje se seku (`crossings`).
+- Zanimanja se grupišu po ključnim rečima u nazivima zanimanja (`OCC`), opisni nazivi po korenima reči (`DESC`); stari strani nazivi po prevodu iz `note`.
 
 ## Provera (pre nego što se grana proglasi spremnom)
 

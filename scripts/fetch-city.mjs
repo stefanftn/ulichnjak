@@ -171,6 +171,11 @@ async function fetchWikidata(qids) {
       const claim = (p) => e.claims?.[p]?.[0]?.mainsnak?.datavalue?.value;
       const year = (p) => { const t = claim(p)?.time; return t ? Number(t.slice(0, 5)) : null; };
       const gender = claim('P21')?.id;
+      const ids = (p) => (e.claims?.[p] || []).map((c) => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
+      // full date only when Wikidata knows the day (precision 11)
+      const date = (p) => { const v = claim(p); return v?.time && v.precision >= 11 ? v.time.slice(1, 11) : null; };
+      const coord = claim('P625');
+      const nick = (e.claims?.P1449 || []).map((c) => c.mainsnak?.datavalue?.value?.text).filter(Boolean);
       cache[q] = {
         label_sr: e.labels?.sr?.value || null,
         label_en: e.labels?.en?.value || null,
@@ -180,6 +185,11 @@ async function fetchWikidata(qids) {
         born: year('P569'), died: year('P570'),
         gender: gender === 'Q6581097' ? 'm' : gender === 'Q6581072' ? 'z' : null,
         image: claim('P18') || null,
+        born_date: date('P569'), died_date: date('P570'),
+        occupations: ids('P106'), awards: ids('P166'), member_of: ids('P463'),
+        birthplace: ids('P19')[0] || null, citizenship: ids('P27'), country: ids('P17')[0] || null,
+        coord: coord ? [Math.round(coord.longitude * 1e4) / 1e4, Math.round(coord.latitude * 1e4) / 1e4] : null,
+        nicknames: nick,
         wikipedia_sr: e.sitelinks?.srwiki ? `https://sr.wikipedia.org/wiki/${encodeURIComponent(e.sitelinks.srwiki.title.replace(/ /g, '_'))}` : null,
         fetched: new Date().toISOString().slice(0, 10),
       };
@@ -188,6 +198,47 @@ async function fetchWikidata(qids) {
   }
   writeJson(cacheFile, Object.fromEntries(Object.entries(cache).sort()));
   console.log(`Wikidata: ${Object.keys(cache).length} items in cache`);
+  await fetchLabels(cache);
+}
+
+// Labels (and for places: coordinates and country) of the items the cache points to:
+// occupations, awards, memberships, birthplaces, citizenships, countries -> data/wikidata_labels.json (GENERATED)
+async function fetchLabels(cache) {
+  const file = path.join(root, 'data', 'wikidata_labels.json');
+  const labels = readJson(file, {});
+  const want = new Set();
+  for (const e of Object.values(cache)) {
+    for (const k of ['occupations', 'awards', 'member_of', 'citizenship']) for (const q of e[k] || []) want.add(q);
+    for (const k of ['birthplace', 'country']) if (e[k]) want.add(e[k]);
+  }
+  const todo = [...want].filter((q) => !labels[q]);
+  for (let i = 0; i < todo.length; i += 50) {
+    const batch = todo.slice(i, i + 50);
+    const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels|claims&languages=sr|en&ids=${batch.join('|')}`;
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (!res.ok) { console.warn('Wikidata labels HTTP', res.status); continue; }
+    const json = await res.json();
+    for (const [q, e] of Object.entries(json.entities || {})) {
+      if (e.missing !== undefined) continue;
+      const c = e.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+      labels[q] = {
+        sr: e.labels?.sr?.value || null, en: e.labels?.en?.value || null,
+        coord: c ? [Math.round(c.longitude * 1e4) / 1e4, Math.round(c.latitude * 1e4) / 1e4] : null,
+        country: e.claims?.P17?.[0]?.mainsnak?.datavalue?.value?.id || null,
+      };
+    }
+    await sleep(500);
+  }
+  // countries of birthplaces need labels too
+  const more = [...new Set(Object.values(labels).map((x) => x.country).filter((q) => q && !labels[q]))];
+  for (let i = 0; i < more.length; i += 50) {
+    const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=sr|en&ids=${more.slice(i, i + 50).join('|')}`;
+    const json = await (await fetch(url, { headers: { 'User-Agent': UA } })).json();
+    for (const [q, e] of Object.entries(json.entities || {})) labels[q] = { sr: e.labels?.sr?.value || null, en: e.labels?.en?.value || null, coord: null, country: q };
+    await sleep(500);
+  }
+  writeJson(file, Object.fromEntries(Object.entries(labels).sort()));
+  console.log(`Wikidata labels: ${Object.keys(labels).length}`);
 }
 
 const names = readJson(path.join(cityDir, 'names.json'), {});

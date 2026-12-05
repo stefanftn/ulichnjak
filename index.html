@@ -22,7 +22,11 @@
         <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
         <input id="search" type="search" autocomplete="off" spellcheck="false" data-tp="Пронађи улицу…" placeholder="Пронађи улицу…" aria-label="Pretraga ulica">
       </div>
+      <button id="statsBtn" class="icon-btn" type="button" data-ta="Статистика и квиз" aria-label="Statistika i kviz">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
+      </button>
     </div>
+    <div id="filterChip" class="filter-chip" hidden></div>
     <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
   </header>
 
@@ -32,6 +36,16 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
     <span data-t="Око мене">Око мене</span>
   </button>
+  <section id="statsView" class="stats-view" hidden aria-label="Statistika">
+    <header class="stats-head">
+      <button id="statsBack" class="back-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span data-t="Мапа">Мапа</span></button>
+      <div>
+        <h1 data-t="Улице у бројкама">Улице у бројкама</h1>
+        <p id="statsCity"></p>
+      </div>
+    </header>
+    <div id="statsBody" class="stats-body"></div>
+  </section>
   <div id="toast" class="toast" role="status" hidden></div>
 
   <aside id="card" class="card" hidden aria-live="polite">
